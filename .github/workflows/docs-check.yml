@@ -17,6 +17,8 @@ jobs:
           test -f README.md
           test -f docs/odoo20-ai-clinical-gated-note.md
           test -f docs/openeducat-bbb-ui-workflows.md
+          test -f docs/cleanbite-bbb-ui-workflows-branded.md
+          test -f docs/cleanbite-bbb-ui-mock/index.html
           test -f docs/images/openeducat-bbb/bbb_setting.png
           test -f docs/images/openeducat-bbb/bbb_setting_save.png
           test -f docs/images/openeducat-bbb/bbb_session_meeting.png
@@ -24,4 +26,9 @@ jobs:
           test -f docs/images/openeducat-bbb/bbb_wizard.png
           test -f docs/images/openeducat-bbb/bbb_attendee.png
           test -f docs/images/openeducat-bbb/bbb_email.png
+          test -f docs/images/cleanbite-bbb-ui-mock/01-cb-1-settings-focus.png
+          test -f docs/images/cleanbite-bbb-ui-mock/04-cb-4-appointments.png
+          test -f docs/images/cleanbite-bbb-ui-mock/06-cb-6-wizard.png
+          test -f docs/images/cleanbite-bbb-ui-mock/08-cb-8-email.png
+          test -f docs/images/cleanbite-bbb-ui-mock/10-cb-10-followup.png
           echo "Docs and images present."

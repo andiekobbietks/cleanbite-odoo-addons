@@ -55,8 +55,71 @@ No AI/LLM model runs by default. The first demo is Odoo modules plus PostgreSQL.
 - Clinical records/AI/special-category data = separate gated phase (human review, DPIA, access controls, audit log, Clinical Lead sign-off, Phil SRO go/no-go).
 - Third-party/Odoo core components keep their own licences; track exact versions in SBOM.
 
+## Before and after (BBB consultation flow)
+
+Same flow, two views. First = generic OpenEduCat reference. Second = CleanBite branded mock with synthetic data (fake names/contact/notes). Synthetic data only.
+
+### 1. Configure BBB server
+
+**Before (generic OpenEduCat)**
+![Generic BBB settings](docs/images/openeducat-bbb/bbb_setting.png)
+
+**After (CleanBite branded mock, synthetic)**
+![CleanBite BBB settings](docs/images/cleanbite-bbb-ui-mock/01-cb-1-settings-focus.png)
+
+**After (saved state)**
+![CleanBite BBB settings saved](docs/images/cleanbite-bbb-ui-mock/03-cb-3-settings-saved.png)
+
+### 2. Open appointment and create meeting
+
+**Before (generic OpenEduCat)**
+![Generic session selection](docs/images/openeducat-bbb/bbb_session_meeting.png)
+
+**After (CleanBite branded mock, synthetic)**
+![CleanBite appointments](docs/images/cleanbite-bbb-ui-mock/04-cb-4-appointments.png)
+
+**After (appointment detail, create meeting button)**
+![CleanBite create meeting](docs/images/cleanbite-bbb-ui-mock/05-cb-5-create-button.png)
+
+### 3. Meeting wizard
+
+**Before (generic OpenEduCat)**
+![Generic BBB wizard](docs/images/openeducat-bbb/bbb_wizard.png)
+
+**After (CleanBite branded mock, synthetic)**
+![CleanBite BBB wizard](docs/images/cleanbite-bbb-ui-mock/06-cb-6-wizard.png)
+
+### 4. Invitation links and email
+
+**Before (generic OpenEduCat links)**
+![Generic BBB attendee links](docs/images/openeducat-bbb/bbb_attendee.png)
+
+**After (CleanBite branded mock, synthetic links)**
+![CleanBite BBB invitations](docs/images/cleanbite-bbb-ui-mock/07-cb-7-invitations.png)
+
+**Before (generic OpenEduCat email)**
+![Generic BBB email](docs/images/openeducat-bbb/bbb_email.png)
+
+**After (CleanBite branded mock, synthetic email)**
+![CleanBite BBB email](docs/images/cleanbite-bbb-ui-mock/08-cb-8-email.png)
+
+### 5. Live consultation and follow-up
+
+**Before (generic):** OpenEduCat docs show create/join flow; live room/follow-up captured as CleanBite mock states below.
+
+**After (CleanBite branded mock, live room, synthetic)**
+![CleanBite live consultation](docs/images/cleanbite-bbb-ui-mock/09-cb-9-live.png)
+
+**After (CleanBite branded mock, follow-up note, synthetic)**
+![CleanBite follow-up](docs/images/cleanbite-bbb-ui-mock/10-cb-10-followup.png)
+
+Full detail: `docs/cleanbite-bbb-ui-workflows-branded.md`
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
+- `docs/cleanbite-bbb-ui-workflows-branded.md` - Generic then CleanBite branded flow (synthetic data), with before/after mapping.
+- `docs/cleanbite-bbb-ui-mock/index.html` - local HTML mock used to generate CleanBite branded screenshots.
 - `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
+- `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
