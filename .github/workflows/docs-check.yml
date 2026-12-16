@@ -19,6 +19,7 @@ jobs:
           test -f docs/openeducat-bbb-ui-workflows.md
           test -f docs/cleanbite-bbb-ui-workflows-branded.md
           test -f docs/cleanbite-bbb-ui-mock/index.html
+          test -f docs/cleanbite-bbb-ui-mock/openeducat-style.html
           test -f docs/images/openeducat-bbb/bbb_setting.png
           test -f docs/images/openeducat-bbb/bbb_setting_save.png
           test -f docs/images/openeducat-bbb/bbb_session_meeting.png
@@ -27,8 +28,9 @@ jobs:
           test -f docs/images/openeducat-bbb/bbb_attendee.png
           test -f docs/images/openeducat-bbb/bbb_email.png
           test -f docs/images/cleanbite-bbb-ui-mock/01-cb-1-settings-focus.png
-          test -f docs/images/cleanbite-bbb-ui-mock/04-cb-4-appointments.png
-          test -f docs/images/cleanbite-bbb-ui-mock/06-cb-6-wizard.png
-          test -f docs/images/cleanbite-bbb-ui-mock/08-cb-8-email.png
-          test -f docs/images/cleanbite-bbb-ui-mock/10-cb-10-followup.png
+          test -f docs/images/cleanbite-bbb-ui-mock/11-oe-1-settings.png
+          test -f docs/images/cleanbite-bbb-ui-mock/12-oe-2-appointments.png
+          test -f docs/images/cleanbite-bbb-ui-mock/13-oe-3-create.png
+          test -f docs/images/cleanbite-bbb-ui-mock/14-oe-4-wizard.png
+          test -f docs/images/cleanbite-bbb-ui-mock/15-oe-5-followup.png
           echo "Docs and images present."

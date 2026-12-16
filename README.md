@@ -57,61 +57,52 @@ No AI/LLM model runs by default. The first demo is Odoo modules plus PostgreSQL.
 
 ## Before and after (BBB consultation flow)
 
-Same flow, two views. First = generic OpenEduCat reference. Second = CleanBite branded mock with synthetic data (fake names/contact/notes). Synthetic data only.
+Same flow, two views. First = generic OpenEduCat reference. Second = CleanBite version using an Odoo/OpenEduCat-style backend layout (faithful to the OpenEduCat/Odoo screenshots) with CleanBite branding and synthetic data (fake names/contact/notes). Synthetic data only.
 
 ### 1. Configure BBB server
 
 **Before (generic OpenEduCat)**
 ![Generic BBB settings](docs/images/openeducat-bbb/bbb_setting.png)
 
-**After (CleanBite branded mock, synthetic)**
-![CleanBite BBB settings](docs/images/cleanbite-bbb-ui-mock/01-cb-1-settings-focus.png)
-
-**After (saved state)**
-![CleanBite BBB settings saved](docs/images/cleanbite-bbb-ui-mock/03-cb-3-settings-saved.png)
+**After (CleanBite, Odoo/OpenEduCat-style layout, synthetic)**
+![CleanBite Odoo style settings](docs/images/cleanbite-bbb-ui-mock/11-oe-1-settings.png)
 
 ### 2. Open appointment and create meeting
 
 **Before (generic OpenEduCat)**
 ![Generic session selection](docs/images/openeducat-bbb/bbb_session_meeting.png)
 
-**After (CleanBite branded mock, synthetic)**
-![CleanBite appointments](docs/images/cleanbite-bbb-ui-mock/04-cb-4-appointments.png)
+**After (CleanBite appointments list, Odoo/OpenEduCat-style layout, synthetic)**
+![CleanBite Odoo style appointments](docs/images/cleanbite-bbb-ui-mock/12-oe-2-appointments.png)
 
-**After (appointment detail, create meeting button)**
-![CleanBite create meeting](docs/images/cleanbite-bbb-ui-mock/05-cb-5-create-button.png)
+**After (CleanBite appointment form, create meeting button, synthetic)**
+![CleanBite Odoo style create meeting](docs/images/cleanbite-bbb-ui-mock/13-oe-3-create.png)
 
 ### 3. Meeting wizard
 
 **Before (generic OpenEduCat)**
 ![Generic BBB wizard](docs/images/openeducat-bbb/bbb_wizard.png)
 
-**After (CleanBite branded mock, synthetic)**
-![CleanBite BBB wizard](docs/images/cleanbite-bbb-ui-mock/06-cb-6-wizard.png)
+**After (CleanBite, Odoo/OpenEduCat-style layout, synthetic)**
+![CleanBite Odoo style wizard](docs/images/cleanbite-bbb-ui-mock/14-oe-4-wizard.png)
 
 ### 4. Invitation links and email
 
 **Before (generic OpenEduCat links)**
 ![Generic BBB attendee links](docs/images/openeducat-bbb/bbb_attendee.png)
 
-**After (CleanBite branded mock, synthetic links)**
-![CleanBite BBB invitations](docs/images/cleanbite-bbb-ui-mock/07-cb-7-invitations.png)
-
 **Before (generic OpenEduCat email)**
 ![Generic BBB email](docs/images/openeducat-bbb/bbb_email.png)
 
-**After (CleanBite branded mock, synthetic email)**
-![CleanBite BBB email](docs/images/cleanbite-bbb-ui-mock/08-cb-8-email.png)
+**After (CleanBite invitations + follow-up, Odoo/OpenEduCat-style layout, synthetic)**
+![CleanBite Odoo style invitations and follow-up](docs/images/cleanbite-bbb-ui-mock/15-oe-5-followup.png)
 
-### 5. Live consultation and follow-up
+### 5. Prototype mock (kept)
 
-**Before (generic):** OpenEduCat docs show create/join flow; live room/follow-up captured as CleanBite mock states below.
-
-**After (CleanBite branded mock, live room, synthetic)**
-![CleanBite live consultation](docs/images/cleanbite-bbb-ui-mock/09-cb-9-live.png)
-
-**After (CleanBite branded mock, follow-up note, synthetic)**
-![CleanBite follow-up](docs/images/cleanbite-bbb-ui-mock/10-cb-10-followup.png)
+The earlier custom CleanBite prototype mock is kept for quick UI exploration:
+- `docs/cleanbite-bbb-ui-mock/index.html` (custom prototype)
+- `docs/cleanbite-bbb-ui-mock/openeducat-style.html` (Odoo/OpenEduCat-style layout prototype, synthetic)
+- Screenshots: `docs/images/cleanbite-bbb-ui-mock/`
 
 Full detail: `docs/cleanbite-bbb-ui-workflows-branded.md`
 

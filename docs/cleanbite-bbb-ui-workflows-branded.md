@@ -185,8 +185,21 @@ State change: meeting ended, attendance marked, dietitian enters follow-up note 
 | Live room | Run 1-to-1 telehealth consult | Mic/camera permission, waiting room, share screen, end confirm |
 | Follow-up | Capture admin outcome safely | Completed status, attendance, manual note save, audit trail |
 
+## Part C: Odoo/OpenEduCat-style layout mock (CleanBite branded, synthetic)
+
+This version keeps the same flow but uses an Odoo/OpenEduCat-style backend layout (top bar, settings form, list view, form view, wizard modal, invitations/follow-up) so it sits closer to the real OpenEduCat/Odoo UI shown in the generic screenshots. It is still a static HTML mock (not a running Odoo instance).
+
+- Mock HTML: `docs/cleanbite-bbb-ui-mock/openeducat-style.html`
+- Screenshots:
+  - `docs/images/cleanbite-bbb-ui-mock/11-oe-1-settings.png`
+  - `docs/images/cleanbite-bbb-ui-mock/12-oe-2-appointments.png`
+  - `docs/images/cleanbite-bbb-ui-mock/13-oe-3-create.png`
+  - `docs/images/cleanbite-bbb-ui-mock/14-oe-4-wizard.png`
+  - `docs/images/cleanbite-bbb-ui-mock/15-oe-5-followup.png`
+
 ## Notes / limits
 - Generic Part A images are OpenEduCat screenshots (reference only).
-- CleanBite Part B images are mockups, not a live Odoo/BBB deployment.
+- CleanBite Part B/C images are mockups, not a live Odoo/BBB deployment.
+- The Odoo/OpenEduCat-style mock follows the observed layout pattern from OpenEduCat/Odoo backend screenshots; it is not copied OpenEduCat Enterprise code.
 - Real cursor position in a live app should be captured with OS/browser screenshot tooling during a real demo run; these mockups include a visible cursor overlay to show intended click targets.
 - OpenEduCat Enterprise code is not copied into this repo. CleanBite implementation should be built in `cleanbite-odoo-addons` and checked for licence/SBOM.
