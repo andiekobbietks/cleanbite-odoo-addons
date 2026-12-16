@@ -113,4 +113,5 @@ Full detail: `docs/cleanbite-bbb-ui-workflows-branded.md`
 - `docs/cleanbite-bbb-ui-mock/index.html` - local HTML mock used to generate CleanBite branded screenshots.
 - `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
 - `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
+- `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
