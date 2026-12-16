@@ -106,11 +106,30 @@ The earlier custom CleanBite prototype mock is kept for quick UI exploration:
 
 Full detail: `docs/cleanbite-bbb-ui-workflows-branded.md`
 
+## Working frontend dummy (fake BBB backend)
+
+This is a local demo with a fake BBB-style API (not a real BBB server). It shows the workflow working end-to-end in the UI.
+
+**Before create (working frontend, synthetic data)**
+![Demo before create](docs/images/cleanbite-bbb-ui-mock/16-demo-before-create.png)
+
+**After create (fake BBB API response + join links)**
+![Demo after create](docs/images/cleanbite-bbb-ui-mock/17-demo-after-create.png)
+
+**Fake join room page (role-specific link)**
+![Demo join room](docs/images/cleanbite-bbb-ui-mock/18-demo-join-room-fake.png)
+
+Run locally:
+```bash
+python demo/cleanbite-bbb-demo/fake_bbb_api.py
+```
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
 - `docs/cleanbite-bbb-ui-workflows-branded.md` - Generic then CleanBite branded flow (synthetic data), with before/after mapping.
 - `docs/cleanbite-bbb-ui-mock/index.html` - local HTML mock used to generate CleanBite branded screenshots.
+- `demo/cleanbite-bbb-demo/` - working frontend dummy + fake BBB-style API backend (synthetic).
 - `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
 - `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).

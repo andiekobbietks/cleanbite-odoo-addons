@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CleanBite BBB demo (fake backend)</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#d9d9d9;font-family:"Segoe UI",Arial,sans-serif;color:#4c4c4c}
+    .top{background:#71639e;color:#fff;height:46px;display:flex;align-items:center;padding:0 12px;font-size:14px}
+    .top .menu{font-size:20px;margin-right:14px}.top .nav span{margin-right:16px}
+    .top .right{margin-left:auto;display:flex;gap:14px;align-items:center}
+    .cb-brand{display:flex;align-items:center;gap:8px;margin-right:18px}.cb-brand img{height:26px;background:#fff;border-radius:3px;padding:2px 4px}.cb-brand span{font-weight:700}
+    .avatar{width:28px;height:28px;background:#b0d163;color:#263b22;border-radius:3px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px}
+    .sub{background:#f8f8f8;border-bottom:1px solid #d8d8d8;padding:8px 14px;display:flex;align-items:center;gap:10px}
+    .btn{background:#fff;border:1px solid #c8c8c8;padding:7px 12px;border-radius:3px;font-size:13px;color:#4c4c4c;cursor:pointer}
+    .btn.primary{background:#017e84;border-color:#017e84;color:#fff}
+    .breadcrumb{margin-left:10px;color:#666;font-size:13px}
+    .sheet{max-width:1180px;margin:16px auto;background:#fff;border:1px solid #d3d3d3;min-height:640px;padding:20px 24px}
+    h1{font-size:28px;margin:0 0 14px 0;font-weight:500;color:#444}
+    h2{font-size:18px;margin:18px 0 10px 0;font-weight:500;color:#444}
+    .row{display:flex;gap:28px}.col{flex:1}
+    .label{font-size:13px;font-weight:600;color:#666;margin-bottom:4px}.field{margin-bottom:14px}
+    .value{font-size:14px;color:#333}
+    .banner{background:#e8f6e8;border:1px solid #b9d9b9;color:#2f5a16;padding:10px 12px;margin:12px 0;font-size:13px;display:none}
+    .banner.show{display:block}
+    table.list{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+    table.list th{background:#f8f8f8;border-bottom:1px solid #d8d8d8;padding:8px;text-align:left;color:#666}
+    table.list td{padding:9px 8px;border-bottom:1px solid #eee;word-break:break-word}
+    pre{background:#f7f7f7;border:1px solid #ddd;padding:12px;font-size:12px;overflow:auto;white-space:pre-wrap}
+    .small{font-size:12px;color:#777}
+    a{color:#017e84}
+    .pill{display:inline-block;background:#edf5df;color:#2f5a16;padding:4px 8px;border-radius:999px;font-size:12px;margin-right:6px}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="menu">☰</div>
+    <div class="cb-brand"><img src="/main-logo.png" alt="CleanBite"><span>CleanBite</span></div>
+    <div class="nav"><span>Dashboard</span><span>Appointments</span><span>Contacts</span></div>
+    <div class="right"><span>🕒</span><span>💬</span><div class="avatar">AO</div></div>
+  </div>
+  <div class="sub">
+    <button class="btn primary" id="createBtn">Create BigBlueButton Meeting</button>
+    <button class="btn" id="checkBtn">Check meeting status</button>
+    <div class="breadcrumb">Appointments / Jordan Mensah / Initial dietitian consultation (synthetic)</div>
+  </div>
+  <div class="sheet">
+    <div style="margin-bottom:10px">
+      <span class="pill">Working frontend dummy</span>
+      <span class="pill">Fake BBB backend API</span>
+      <span class="pill">Synthetic data only</span>
+    </div>
+    <h1>Initial dietitian consultation (synthetic)</h1>
+    <div class="row">
+      <div class="col">
+        <div class="field"><div class="label">Client</div><div class="value">Jordan Mensah</div></div>
+        <div class="field"><div class="label">Email</div><div class="value">jordan.mensah@example.test</div></div>
+        <div class="field"><div class="label">Phone</div><div class="value">+44 7700 900123</div></div>
+        <div class="field"><div class="label">Primary health goal</div><div class="value">Type 2 diabetes support</div></div>
+      </div>
+      <div class="col">
+        <div class="field"><div class="label">Dietitian (moderator)</div><div class="value">Amina Okafor</div></div>
+        <div class="field"><div class="label">Time</div><div class="value">Tue 22 Dec 2026, 10:00-10:45 (UK)</div></div>
+        <div class="field"><div class="label">BBB server (demo)</div><div class="value" id="serverUrl">http://127.0.0.1:8765/bigbluebutton/</div></div>
+        <div class="field"><div class="label">Meeting status</div><div class="value" id="status">No room created yet</div></div>
+      </div>
+    </div>
+
+    <div id="banner" class="banner"></div>
+
+    <h2>Invitations / join links</h2>
+    <table class="list">
+      <tr><th>Role</th><th>Name</th><th>Join link</th></tr>
+      <tr><td>Moderator</td><td>Amina Okafor</td><td id="modLink">Not created</td></tr>
+      <tr><td>Attendee</td><td>Jordan Mensah</td><td id="attLink">Not created</td></tr>
+    </table>
+
+    <h2>Fake BBB API response (matches BBB-style API shape)</h2>
+    <pre id="apiOut">No API call yet.</pre>
+    <p class="small">This demo uses a local fake backend (`fake_bbb_api.py`) that returns BBB-style XML responses for create/join/isMeetingRunning/getMeetingInfo. Replace the base URL with a real BBB server and real checksum logic for production.</p>
+  </div>
+
+<script>
+const meetingID = 'cleanbite-demo-001';
+const name = 'Initial dietitian consultation (synthetic)';
+const attendeePW = 'cb-attend-4291';
+const moderatorPW = 'cb-mod-8830';
+const api = '/bigbluebutton/api';
+
+function esc(s){ return String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'); }
+function show(msg){ const b=document.getElementById('banner'); b.textContent=msg; b.classList.add('show'); }
+
+async function createMeeting(){
+  const url = `${api}/create?name=${encodeURIComponent(name)}&meetingID=${encodeURIComponent(meetingID)}&attendeePW=${attendeePW}&moderatorPW=${moderatorPW}&checksum=fake-demo-checksum`;
+  const res = await fetch(url);
+  const text = await res.text();
+  document.getElementById('apiOut').textContent = 'GET ' + url + '\n\n' + text;
+  document.getElementById('status').textContent = 'Room created (fake BBB)';
+  const mod = `${api}/join?meetingID=${encodeURIComponent(meetingID)}&fullName=${encodeURIComponent('Amina Okafor')}&password=${moderatorPW}&role=moderator&checksum=fake-demo-checksum`;
+  const att = `${api}/join?meetingID=${encodeURIComponent(meetingID)}&fullName=${encodeURIComponent('Jordan Mensah')}&password=${attendeePW}&role=attendee&checksum=fake-demo-checksum`;
+  document.getElementById('modLink').innerHTML = `<a href="${mod}" target="_blank">${location.origin}${mod}</a>`;
+  document.getElementById('attLink').innerHTML = `<a href="${att}" target="_blank">${location.origin}${att}</a>`;
+  show('Meeting created via fake BBB API. Join links ready (synthetic).');
+}
+
+async function checkMeeting(){
+  const url = `${api}/isMeetingRunning?meetingID=${encodeURIComponent(meetingID)}&checksum=fake-demo-checksum`;
+  const res = await fetch(url);
+  const text = await res.text();
+  document.getElementById('apiOut').textContent = 'GET ' + url + '\n\n' + text;
+  show('Meeting status checked via fake BBB API.');
+}
+
+document.getElementById('createBtn').addEventListener('click', createMeeting);
+document.getElementById('checkBtn').addEventListener('click', checkMeeting);
+</script>
+</body>
+</html>

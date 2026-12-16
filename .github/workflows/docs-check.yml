@@ -33,4 +33,7 @@ jobs:
           test -f docs/images/cleanbite-bbb-ui-mock/13-oe-3-create.png
           test -f docs/images/cleanbite-bbb-ui-mock/14-oe-4-wizard.png
           test -f docs/images/cleanbite-bbb-ui-mock/15-oe-5-followup.png
+          test -f demo/cleanbite-bbb-demo/fake_bbb_api.py
+          test -f demo/cleanbite-bbb-demo/index.html
+          test -f docs/images/cleanbite-bbb-ui-mock/17-demo-after-create.png
           echo "Docs and images present."
