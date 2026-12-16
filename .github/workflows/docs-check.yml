@@ -1,0 +1,27 @@
+name: Docs Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  docs-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check required docs and images
+        run: |
+          set -e
+          test -f README.md
+          test -f docs/odoo20-ai-clinical-gated-note.md
+          test -f docs/openeducat-bbb-ui-workflows.md
+          test -f docs/images/openeducat-bbb/bbb_setting.png
+          test -f docs/images/openeducat-bbb/bbb_setting_save.png
+          test -f docs/images/openeducat-bbb/bbb_session_meeting.png
+          test -f docs/images/openeducat-bbb/bbb_create_bbb.png
+          test -f docs/images/openeducat-bbb/bbb_wizard.png
+          test -f docs/images/openeducat-bbb/bbb_attendee.png
+          test -f docs/images/openeducat-bbb/bbb_email.png
+          echo "Docs and images present."

@@ -57,3 +57,6 @@ No AI/LLM model runs by default. The first demo is Odoo modules plus PostgreSQL.
 
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
+- `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
+- `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
+- `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
