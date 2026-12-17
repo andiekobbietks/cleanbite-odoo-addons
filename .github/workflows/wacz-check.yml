@@ -1,0 +1,29 @@
+name: WACZ Check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "docs/sources/**"
+      - "scripts/build_wacz.py"
+      - ".github/workflows/wacz-check.yml"
+
+jobs:
+  build-wacz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild WACZ from captured DOM files
+        run: python scripts/build_wacz.py
+
+      - name: Verify WACZ contents
+        run: |
+          test -f docs/sources/external-links/cleanbite-captured-pages.wacz
+          python -c "import zipfile; z=zipfile.ZipFile('docs/sources/external-links/cleanbite-captured-pages.wacz'); print(z.namelist()); assert 'data.warc.gz' in z.namelist(); assert 'index.yaml' in z.namelist()"

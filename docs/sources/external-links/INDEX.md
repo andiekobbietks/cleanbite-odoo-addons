@@ -48,3 +48,20 @@ Finite limits of this .wacz file:
 - It covers only the two Chrome captures (BBB 4.0 install page, Moodle forum thread) plus their assets, not all 14 archived pages.
 - It was built from rendered DOM captures plus separately fetched assets, not from a full browser network crawl, so later API calls a live page might make are not inside it.
 - Structure was self-verified by the builder (gzip members and CDX offsets). Browser replay with ReplayWeb.page was not tested in the capture session. The HTML folder copies remain the tested way to read these pages offline.
+
+## Replay in the Codespace (pywb, power on/off)
+
+The WACZ file can be served by a local replay server (pywb) inside the GitHub Codespace. This is the recreated backend for captured resources: pywb answers requests by original URL from the WARC, so runtime asset fetches resolve inside the archive instead of breaking on rewritten paths.
+
+    bash scripts/run_replay_server.sh
+
+It copies the .wacz into a pywb collection under `.codespace/pywb/`, starts pywb on port 8080 in the background (log at `/tmp/pywb.log`), and prints replay URLs:
+
+- http://127.0.0.1:8080/archive/20261217000000/https://docs.bigbluebutton.org/administration/install/
+- http://127.0.0.1:8080/archive/20261217000000/https://moodle.org/mod/forum/discuss.php?d=352068
+
+In the Codespace VS Code window, open the forwarded port 8080 from the Ports tab and browse those paths. Power off: `pkill -f wayback`, or stop the Codespace. Power on again: rerun the script (pywb is already installed in the Codespace user site after first run).
+
+First run also initialises the pywb collection and indexes the WARC (192 response records indexed, measured in the Codespace on 2026-12-17; replay URLs returned HTTP 200 with article content when queried with the `id_` raw-content modifier). Port 8080 still needs forwarding in the VS Code Ports tab (the CLI cannot forward a new port on this Codespace; verified 404 from the ports API).
+
+GitHub Actions workflow `.github/workflows/wacz-check.yml` rebuilds and verifies the WACZ from the committed DOM captures on push. It is a rebuild check, not hosting. Note: account Actions runs were already blocked by GitHub billing/spending limits in this repo (see earlier docs-check runs), so the workflow cannot go green until that account setting is fixed.
