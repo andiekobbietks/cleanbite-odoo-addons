@@ -102,7 +102,11 @@ Why it is happening (documented):
 - Moodle news (2024-03-27): from 2024-04-22, Blindside free-tier hosting for Moodle still existed but required per-administrator credentials obtained through the Registration Portal. The announcement states the offer itself was unchanged at that time; it does not state a reason.
 - The Registration Portal now sells tiered hosting (table below), which is consistent with folding the anonymous legacy test server into account-based hosting.
 
-Why (inferred, labelled as inference): an anonymous, open, publicly shared server with a published secret is expensive to carry, easy to abuse, and impossible to attribute. Moving users to registered accounts fixes attribution and cost recovery. No official statement of motive was found in the sources fetched for this dossier.
+Why (inference, ranked. Judgement, not a Blindside quotation): no official statement of motive was found in the sources fetched for this dossier (Moodle announcement 2024-03-27, portal pages fetched 2026-12-17, and search results checked the same day). Ranked inferred reasons:
+1. Cost control (high confidence as a contributing factor): an anonymous pool carried public load from 2011 to 2026 with a secret published since 2012. Anyone could create unlimited meetings on Blindside's AWS bill. Registered accounts make usage attributable and rationable.
+2. Abuse control and accountability (high confidence): with no accounts there is no per-user quota, ban or audit trail. The portal Free tier limits themselves are evidence of rationing: 1 concurrent session, 5 users, 30 minutes (fetched 2026-12-17).
+3. Productisation (medium-high confidence): the portal sells Starter at $49.95 per month as listed and Enhanced by contact. A free registered tier is the funnel into paid tiers, and ending the anonymous legacy endpoint removes the free unregistered alternative.
+4. Capacity and liability protection (medium confidence): shared public pools were reported overloaded in 2024 community posts, and an open server with known passwords carries reputational and security risk that accounts and quotas reduce.
 
 Registration Portal tiers (fetched 2026-12-17 from https://registration-portal.blindsidenetworks.com/tiers):
 - Free ($0): 1 concurrent session, 5 users per session, 30 minute sessions, no recordings listed, webcams moderator only, self-service support.
