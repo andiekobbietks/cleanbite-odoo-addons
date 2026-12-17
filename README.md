@@ -214,6 +214,17 @@ Note: join links point to `127.0.0.1:8765`, the fake BBB API running inside the 
 **Step 5: Follow-up note entered, then Mark Completed**
 ![Follow-up note entered after meeting creation](docs/images/cleanbite-consultation-flow/10-completed.png)
 
+**Step 6: Attendee opens the attendee join link (fake BBB room)**
+![Attendee join page on the fake BBB server](docs/images/cleanbite-consultation-flow/12-attendee-join.png)
+
+**Step 7: Moderator opens the moderator join link (fake BBB room)**
+![Moderator join page on the fake BBB server](docs/images/cleanbite-consultation-flow/13-moderator-join.png)
+
+**Fake BBB demo home page (same demo server, port 8765)**
+![Fake BBB demo home page](docs/images/cleanbite-consultation-flow/11-demo-root.png)
+
+Note: Steps 6 and 7 are fake join pages served by `demo/cleanbite-bbb-demo/fake_bbb_api.py` inside the Codespace. They prove the role-specific link flow end to end. A real BigBlueButton server replaces this page with the live video room.
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.

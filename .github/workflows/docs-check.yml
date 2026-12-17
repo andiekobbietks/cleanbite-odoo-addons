@@ -43,4 +43,5 @@ jobs:
           test -f scripts/codespace_fix.py
           test -f docs/images/cleanbite-consultation-flow/07-wizard.png
           test -f docs/images/cleanbite-consultation-flow/08-after-create.png
+          test -f docs/images/cleanbite-consultation-flow/12-attendee-join.png
           echo "Docs and images present."
