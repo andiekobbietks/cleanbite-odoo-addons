@@ -193,6 +193,27 @@ Count: 20 modules. Regenerate the list any time with `scripts/list_enterprise_st
 
 Note: hiding applies when `cleanbite_bbb` is installed or upgraded. A later base module upgrade or a full database rebuild can bring the stubs back, in which case re-running the `cleanbite_bbb` upgrade hides them again.
 
+## CleanBite consultation flow in Odoo (live screenshots)
+
+Real screenshots from the demo Codespace (Odoo 19, synthetic data only). Flow: open appointment, create BBB meeting, join links created, follow-up note, mark completed.
+
+**Step 1: Open the synthetic appointment (CleanBite fields and header buttons)**
+![Appointment form with CleanBite group](docs/images/cleanbite-consultation-flow/02-form-hash.png)
+
+**Step 2: CleanBite client fields and follow-up section**
+![Appointment form scrolled to CleanBite group](docs/images/cleanbite-consultation-flow/06-form-scrolled.png)
+
+**Step 3: Create BBB Meeting wizard**
+![Create BBB Meeting wizard](docs/images/cleanbite-consultation-flow/07-wizard.png)
+
+**Step 4: Room ready, join links created, invite noted in chatter**
+![Meeting created with moderator and attendee join links](docs/images/cleanbite-consultation-flow/08-after-create.png)
+
+Note: join links point to `127.0.0.1:8765`, the fake BBB API running inside the Codespace. A real BBB server uses its public URL instead.
+
+**Step 5: Follow-up note entered, then Mark Completed**
+![Follow-up note entered after meeting creation](docs/images/cleanbite-consultation-flow/10-completed.png)
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
@@ -202,5 +223,6 @@ Note: hiding applies when `cleanbite_bbb` is installed or upgraded. A later base
 - `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
 - `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
 - `docs/images/odoo-enterprise-upgrade/` - Apps list screenshots before and after hiding Enterprise Upgrade cards.
+- `docs/images/cleanbite-consultation-flow/` - Live Odoo screenshots of the CleanBite consultation flow (synthetic data).
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.

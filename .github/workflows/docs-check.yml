@@ -41,4 +41,6 @@ jobs:
           test -f docs/images/odoo-enterprise-upgrade/after-01.png
           test -f scripts/list_enterprise_stubs.py
           test -f scripts/codespace_fix.py
+          test -f docs/images/cleanbite-consultation-flow/07-wizard.png
+          test -f docs/images/cleanbite-consultation-flow/08-after-create.png
           echo "Docs and images present."
