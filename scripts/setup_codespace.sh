@@ -10,10 +10,10 @@ echo "[1/5] System deps for Odoo"
 sudo apt-get update
 sudo apt-get install -y git python3-venv python3-dev build-essential libpq-dev libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev libjpeg-dev libffi-dev
 
-echo "[2/5] Clone Odoo 19 (shallow, sparse) if missing"
+echo "[2/5] Clone Odoo 19 (shallow) if missing"
 if [ ! -d "${WORK_DIR}/odoo/.git" ]; then
-  git clone --depth 1 --branch 19.0 --filter=blob:none --sparse https://github.com/odoo/odoo.git "${WORK_DIR}/odoo"
-  git -C "${WORK_DIR}/odoo" sparse-checkout set odoo addons/mail addons/calendar addons/contacts addons/crm addons/sms addons/web addons/base_setup addons/website addons/im_livechat
+  rm -rf "${WORK_DIR}/odoo"
+  git clone --depth 1 --branch 19.0 https://github.com/odoo/odoo.git "${WORK_DIR}/odoo"
 else
   echo "Odoo repo already present"
 fi
