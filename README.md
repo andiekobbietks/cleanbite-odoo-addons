@@ -150,6 +150,49 @@ Run locally:
 python demo/cleanbite-bbb-demo/fake_bbb_api.py
 ```
 
+## Enterprise "Upgrade" apps hidden in this demo
+
+Community Odoo lists Enterprise stub apps with a teal **Upgrade** button. They are not installed and not needed for this demo. The `cleanbite_bbb` addon hides all 20 of them (`application = False`) in `addons/cleanbite_bbb/data/hide_enterprise_upgrades.xml`.
+
+Full list, measured in the demo database on 2026-12-17 (licence `OEEL-1`, `application = true` before hiding):
+
+| Technical name | App name shown |
+|---|---|
+| `accountant` | Accounting |
+| `appointment` | Appointments |
+| `helpdesk` | Helpdesk |
+| `hr_appraisal` | Appraisal |
+| `industry_fsm` | Field Service |
+| `knowledge` | Knowledge |
+| `marketing_automation` | Marketing Automation |
+| `mrp_plm` | Product Lifecycle Management (PLM) |
+| `mrp_workorder` | MRP II |
+| `planning` | Planning |
+| `quality_control` | Quality |
+| `sale_amazon` | Amazon Connector |
+| `sale_subscription` | Subscriptions |
+| `sign` | Sign |
+| `social` | Social Marketing |
+| `stock_barcode` | Barcode |
+| `timesheet_grid` | Timesheets |
+| `voip` | Phone |
+| `web_mobile` | Android & iPhone |
+| `web_studio` | Studio |
+
+Count: 20 modules. Regenerate the list any time with `scripts/list_enterprise_stubs.py` inside the Codespace.
+
+**Before hiding (Apps list with Upgrade buttons)**
+![Apps list before hiding, scroll position 1](docs/images/odoo-enterprise-upgrade/before-01.png)
+![Apps list before hiding, scroll position 2](docs/images/odoo-enterprise-upgrade/before-02.png)
+![Apps list before hiding, scroll position 3](docs/images/odoo-enterprise-upgrade/before-03.png)
+![Apps list before hiding, scroll position 4](docs/images/odoo-enterprise-upgrade/before-04.png)
+
+**After hiding (same Apps list, no Upgrade cards)**
+![Apps list after hiding, scroll position 1](docs/images/odoo-enterprise-upgrade/after-01.png)
+![Apps list after hiding, scroll position 2](docs/images/odoo-enterprise-upgrade/after-02.png)
+
+Note: hiding applies when `cleanbite_bbb` is installed or upgraded. A later base module upgrade or a full database rebuild can bring the stubs back, in which case re-running the `cleanbite_bbb` upgrade hides them again.
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
@@ -158,5 +201,6 @@ python demo/cleanbite-bbb-demo/fake_bbb_api.py
 - `demo/cleanbite-bbb-demo/` - working frontend dummy + fake BBB-style API backend (synthetic).
 - `docs/images/openeducat-bbb/` - reference screenshots used by the BBB workflow doc.
 - `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
+- `docs/images/odoo-enterprise-upgrade/` - Apps list screenshots before and after hiding Enterprise Upgrade cards.
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.

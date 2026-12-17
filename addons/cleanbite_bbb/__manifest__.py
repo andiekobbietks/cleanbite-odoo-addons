@@ -11,6 +11,7 @@
         "views/cleanbite_bbb_views.xml",
         "views/calendar_event_views.xml",
         "data/demo_data.xml",
+        "data/hide_enterprise_upgrades.xml",
     ],
     "installable": True,
     "application": True,

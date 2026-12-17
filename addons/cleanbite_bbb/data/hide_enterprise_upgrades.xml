@@ -1,0 +1,65 @@
+<odoo noupdate="0">
+  <!-- Hide Odoo Enterprise stub apps (OEEL-1) from the Apps list.
+       Source list measured in demo DB 2026-12-17: ir_module_module
+       where license='OEEL-1' and application=true (20 modules). -->
+  <record id="base.module_accountant" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_appointment" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_helpdesk" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_hr_appraisal" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_industry_fsm" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_knowledge" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_marketing_automation" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_mrp_plm" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_mrp_workorder" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_planning" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_quality_control" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_sale_amazon" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_sale_subscription" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_sign" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_social" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_stock_barcode" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_timesheet_grid" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_voip" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_web_mobile" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+  <record id="base.module_web_studio" model="ir.module.module">
+    <field name="application" eval="False"/>
+  </record>
+</odoo>

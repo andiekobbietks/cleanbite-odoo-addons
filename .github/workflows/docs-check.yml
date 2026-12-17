@@ -36,4 +36,9 @@ jobs:
           test -f demo/cleanbite-bbb-demo/fake_bbb_api.py
           test -f demo/cleanbite-bbb-demo/index.html
           test -f docs/images/cleanbite-bbb-ui-mock/17-demo-after-create.png
+          test -f addons/cleanbite_bbb/data/hide_enterprise_upgrades.xml
+          test -f docs/images/odoo-enterprise-upgrade/before-01.png
+          test -f docs/images/odoo-enterprise-upgrade/after-01.png
+          test -f scripts/list_enterprise_stubs.py
+          test -f scripts/codespace_fix.py
           echo "Docs and images present."
