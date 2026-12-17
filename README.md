@@ -242,6 +242,30 @@ Important limits: this public test server is for testing only, is open to anyone
 
 The default slide in these shots is the test server's own service notice. It is not CleanBite content.
 
+## Tooltip overlays across local repos (inventory 2026-12-17)
+
+71 candidate repos scanned (git, package.json or src present). 25 contain tooltip code. Scoring: 13-point feature checklist searched in tooltip-mentioning files (component file, CSS attr tooltip, floating/popper, Radix/provider, placement, delay, arrow, ARIA role/describedby, focus/keyboard, controlled open, hover/click, portal, title fallback). Counts are engine-computed, not estimates.
+
+| Rank | Repo | Score | Hits | Files | Best implementation found |
+|---|---|---:|---:|---:|---|
+| 1 | `C:\Users\Admin\opencode-v2` | 10/13 | 1,586 | 264 | `packages/ui/src/overlays/tooltip/` (Solid + Kobalte): Portal/Content, 400 ms open and 300 ms skip delays, controlled and uncontrolled modes, appearances, focus/expanded blocking logic, CSS and stories |
+| 2 | `C:\Users\Admin\wacrm-full` (Lovable-style CRM) | 10/13 | 144 | 19 | `src/components/ui/tooltip.tsx` (Radix, 2,912 bytes) plus custom `src/design-system/primitives/Tooltip.tsx` (presentational only: arrow and placement, no trigger logic) |
+| 3 | `C:\Users\Admin\vibeedge-studio\vibesdk` | 10/13* | 315* | 58* | `src/components/ui/tooltip.tsx` (Radix, 1,798 bytes) plus dependency-free `docs/javascripts/ve-tooltips.js` (`abbr[title]` upgrade pattern) |
+| 4 | `clinicdx-workspace-main` | 9/13 | 176 | 9 | Standard shadcn `tooltip.tsx` (1,310 bytes) with usage across components |
+| 5 | `orcanva` (editor app) | 9/13 | 168 | 16 | `components/ui/tooltip.tsx` (3,074 bytes) |
+| 6 | `react-video-editor` | 9/13 | 118 | 8 | `src/components/ui/tooltip.tsx` (2,170 bytes) |
+| 7 | `bookish-brand-kit` | 8/13 | 60 | 4 | Canonical thin shadcn wrapper `src/components/ui/tooltip.tsx` (1,310 bytes); completeness lives in the Radix library, not local code |
+
+*Vibesdk hits and file count include built `site/` HTML output, which inflates both. Excluding built output, its real source is the two files named above.
+
+Exclusions and caveats: this repo itself scored 9 in the raw scan only because archived third-party pages in `docs/sources/` contain tooltip code. That is not an authored implementation here and is excluded from the ranking. The OpenCode v2 score also reflects feature presence anywhere in a large monorepo, not only inside its tooltip component; reading the component confirms the dense features genuinely live there (see rank 1 note).
+
+Most dense and complete: **OpenCode v2** (`packages/ui/src/overlays/tooltip/`). Most reusable React pattern: **wacrm-full** Radix wrapper. Best dependency-free pattern for static HTML: **Vibesdk** `ve-tooltips.js`.
+
+Working overlay added to this repo's mock: `docs/cleanbite-bbb-ui-mock/index.html` now has 7 `data-tip` triggers (Save, Create BigBlueButton Meeting, Create Meeting, Copy link, Join consultation, Save note) with a CSS-only overlay (350 ms delayed fade, hover and keyboard-focus show, dark CleanBite colours). Verified by browser hover capture: tooltip text correct and computed opacity 1.
+
+![Tooltip overlay on hover over Create BigBlueButton Meeting](docs/images/cleanbite-consultation-flow/18-tooltip-overlay-hover.png)
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.

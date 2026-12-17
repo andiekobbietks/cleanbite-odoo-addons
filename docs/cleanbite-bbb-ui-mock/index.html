@@ -57,6 +57,10 @@ h3.page-title{margin:0 0 14px 0;font-size:28px;color:#2f3f39;font-weight:700}
 .btn-primary{background:var(--cb-green);color:#fff}
 .btn-secondary{background:#fff;color:#3e5447;border-color:#cfdac7}
 .btn-light{background:#edf5df;color:#2f5a16;border-color:#c9ddb0}
+/* Working tooltip overlay: CSS-only, hover + keyboard focus, 350ms delay. */
+[data-tip]{position:relative}
+[data-tip]::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(4px);background:#263b22;color:#ffffff;padding:6px 9px;border-radius:6px;font-size:12px;line-height:1.35;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s ease .35s,transform .15s ease .35s;z-index:60}
+[data-tip]:hover::after,[data-tip]:focus-visible::after{opacity:1;transform:translateX(-50%) translateY(0)}
 .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700}
 .badge-green{background:#e8f4d8;color:#2f5a16}
 .badge-amber{background:#fff4d6;color:#8a5a00}
@@ -138,7 +142,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
           <div class="col"><label class="label">BigBlueButton Secret Key</label><input class="input" value="" placeholder="Paste shared secret" /></div>
         </div>
         <p class="small" style="margin-top:10px">Used to create CleanBite video consultation rooms. Admin only.</p>
-        <div style="margin-top:16px"><span class="btn btn-primary">Save</span> <span class="btn btn-secondary">Discard</span></div>
+        <div style="margin-top:16px"><span class="btn btn-primary" tabindex="0" data-tip="Save BBB connection settings (synthetic demo)">Save</span> <span class="btn btn-secondary">Discard</span></div>
       </div>
     </div>
   </div>
@@ -177,7 +181,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
           <div class="col"><label class="label">BigBlueButton Secret Key</label><input class="input" value="••••••••••••••••" /></div>
         </div>
         <p class="small" style="margin-top:10px">Used to create CleanBite video consultation rooms. Admin only.</p>
-        <div style="margin-top:16px"><span class="btn btn-primary">Save</span> <span class="btn btn-secondary">Discard</span></div>
+        <div style="margin-top:16px"><span class="btn btn-primary" tabindex="0" data-tip="Save BBB connection settings (synthetic demo)">Save</span> <span class="btn btn-secondary">Discard</span></div>
       </div>
     </div>
   </div>
@@ -302,7 +306,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
           <div class="col"><div class="label">Dietitian</div><div>Amina Okafor</div></div>
         </div>
         <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
-          <span class="btn btn-primary">Create BigBlueButton Meeting</span>
+          <span class="btn btn-primary" tabindex="0" data-tip="Create a BigBlueButton room for this appointment">Create BigBlueButton Meeting</span>
           <span class="btn btn-secondary">Edit</span>
           <span class="small">No room created yet.</span>
         </div>
@@ -354,7 +358,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
         <div style="margin-top:10px"><label class="label">Welcome message</label><input class="input" value="Welcome to your CleanBite consultation. Your dietitian will admit you shortly." /></div>
         <div class="small" style="margin-top:10px">Recording: off by default (pilot). Use synthetic data only.</div>
       </div>
-      <div class="mfoot"><span class="btn btn-secondary">Cancel</span><span class="btn btn-primary">Create Meeting</span></div>
+      <div class="mfoot"><span class="btn btn-secondary">Cancel</span><span class="btn btn-primary" tabindex="0" data-tip="Create the meeting and generate role join links">Create Meeting</span></div>
     </div>
   </div>
 </div>
@@ -386,7 +390,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
         <div class="label">Moderator link (dietitian)</div>
         <div class="linkbox">https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=moderator</div>
         <div class="label">Attendee link (client)</div>
-        <div class="linkbox">https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=attendee <span style="float:right" class="btn btn-light">Copy link</span></div>
+        <div class="linkbox">https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=attendee <span style="float:right" class="btn btn-light" tabindex="0" data-tip="Copy the attendee join link">Copy link</span></div>
         <div class="small">Links are for this appointment only. Synthetic example.</div>
       </div>
       <div class="card">
@@ -428,7 +432,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
           <p>Hi Jordan,</p>
           <p>Your CleanBite dietitian consultation is booked for <strong>Tue 22 Dec 2026, 10:00-10:45 (UK)</strong>.</p>
           <p>Use the button below to join when it is time.</p>
-          <p><span class="join-btn">Join consultation</span></p>
+          <p><span class="join-btn" tabindex="0" data-tip="Join the consultation at the booked time (synthetic demo)">Join consultation</span></p>
           <p class="small">If you need help, reply to this email. This is a synthetic demo message.</p>
           <p style="margin-top:22px;color:#5f6f65">CleanBite<br/><span class="small">Culturally sensitive dietetic care</span></p>
         </div>
@@ -510,7 +514,7 @@ textarea.input{min-height:120px;resize:vertical;font-family:inherit}
         <h4>Dietitian follow-up note (human entered)</h4>
         <label class="label">Summary (synthetic)</label>
         <textarea class="input">Discussed Type 2 diabetes support goals. Agreed simple meal routine and follow-up appointment. Client confirmed preferred evening check-ins.</textarea>
-        <div style="margin-top:12px;display:flex;gap:10px"><span class="btn btn-primary">Save note</span><span class="btn btn-secondary">Back to appointments</span></div>
+        <div style="margin-top:12px;display:flex;gap:10px"><span class="btn btn-primary" tabindex="0" data-tip="Save the dietitian follow-up note (synthetic demo)">Save note</span><span class="btn btn-secondary">Back to appointments</span></div>
         <p class="small" style="margin-top:10px">Synthetic data only. Human review required before any real record use.</p>
       </div>
     </div>
