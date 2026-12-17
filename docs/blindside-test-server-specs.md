@@ -83,6 +83,31 @@ BigBlueButton product (separate from this server):
 3. For any pilot with real people: self-host BigBlueButton 4.0 on a dedicated Ubuntu 24.04 server (8 cores, 16 GB RAM minimum, domain + TLS, private secret), recording off by default, consent and retention rules before any recording, and apply BBB point-release security fixes promptly.
 4. Re-check this dossier before relying on test-install again. It may be retired without notice.
 
+## Retirement: why, and CleanBite options (added 2026-12-17)
+
+Why it is happening (documented):
+- The slide served inside every test-install meeting on 2026-12-17 says the service is being retired and directs users to the Blindside Networks Registration Portal to keep hosting meetings. No retirement date was stated in that slide or in the sources below. Retirement date: not found by searches on 2026-12-17.
+- Moodle news (2024-03-27): from 2024-04-22, Blindside free-tier hosting for Moodle still existed but required per-administrator credentials obtained through the Registration Portal. The announcement states the offer itself was unchanged at that time; it does not state a reason.
+- The Registration Portal now sells tiered hosting (table below), which is consistent with folding the anonymous legacy test server into account-based hosting.
+
+Why (inferred, labelled as inference): an anonymous, open, publicly shared server with a published secret is expensive to carry, easy to abuse, and impossible to attribute. Moving users to registered accounts fixes attribution and cost recovery. No official statement of motive was found in the sources fetched for this dossier.
+
+Registration Portal tiers (fetched 2026-12-17 from https://registration-portal.blindsidenetworks.com/tiers):
+- Free ($0): 1 concurrent session, 5 users per session, 30 minute sessions, no recordings listed, webcams moderator only, self-service support.
+- Starter ($49.95 per month as listed): 3 concurrent sessions, 25 users per session, 60 minute sessions, recordings kept 7 days with no download, webcams moderator only at low resolution, self-service support.
+- Enhanced (contact): custom concurrent sessions, up to 400 users per session, unlimited duration, permanent downloadable recordings, HD webcams for all, breakouts, analytics and lock settings, email support.
+
+Note: a separate older Moodle free-service page lists different limits (60 minutes, 25 users, recordings expire after 7 days and are not downloadable). That page describes the Moodle free service, not necessarily the current portal Free tier. Use the portal tiers table for portal sign-ups.
+
+CleanBite options when test-install goes away:
+1. Register on the Registration Portal (Free tier). Fastest path to keep real-room demos. Fits short joins under 30 minutes with up to 5 users. Effort estimate (judgement): about 15 minutes plus account verification.
+2. Registration Portal Starter ($49.95 per month as listed). Fits a 45 to 60 minute 1-to-1 consultation, 25 users, 3 concurrent sessions. Still hosted by Blindside; no server admin burden; still not suitable for real patient data without a proper agreement, retention terms and processing terms reviewed.
+3. Self-host BigBlueButton 4.0 on a dedicated Ubuntu 24.04 server (8 cores, 16 GB RAM, 500 GB disk if recording or 50 GB if not, own domain with TLS). Full control, private secret, recordings possible under CleanBite retention rules. You own patching and uptime. Effort estimate (judgement): 1 to 3 hours to first working server, plus ongoing admin.
+4. Stay on the fake BBB demo (`demo/cleanbite-bbb-demo/`) for product walkthroughs. Zero hosting cost, no real video. Already screenshot-documented in the README.
+5. Use Odoo Discuss video for the first 1-to-1 pilot and defer BigBlueButton until group sessions, whiteboard or managed recordings are actually needed.
+
+Recommended sequence for CleanBite (judgement): register a Free portal account now for short Phil demos; self-host before any pilot involving real people or recordings; keep test-install evidence as history only.
+
 ## Methods and sources
 
 Methods used 2026-12-17:
@@ -99,3 +124,6 @@ Key sources:
 - BBB security advisories: https://github.com/bigbluebutton/bigbluebutton/security/advisories
 - Blindside status: https://status.blindsidenetworks.com/
 - BBB 3.0.0 release (2025-02-28): https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.0
+- Registration Portal tiers (fetched 2026-12-17): https://registration-portal.blindsidenetworks.com/tiers
+- Moodle news on free-tier credentials from 2024-04-22 (2024-03-27): https://moodle.com/news/moodle-certified-integration-bigbluebutton-now-requires-credentials-for-their-free-tier-hosting
+- Moodle free service restrictions page (separate Moodle offer, different limits): https://bigbluebutton.org/free-bigbluebutton-service-for-moodle/
