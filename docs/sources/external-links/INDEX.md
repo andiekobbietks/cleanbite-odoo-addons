@@ -1,0 +1,27 @@
+# External source archive (offline copies)
+
+Fetched: 2026-12-17 08:34 UTC
+
+Original bytes as served, except the public demo secret is replaced with [REDACTED-PUBLIC-DEMO-SECRET] where present. Ephemeral Codespace forwarded links and this repo's own GitHub links are listed as skipped, not downloaded.
+
+- ARCHIVED `01-bigbluebutton-org-free-bigbluebutton-service-for-moodle-a12750f7.html` (121273 bytes) <https://bigbluebutton.org/free-bigbluebutton-service-for-moodle/> - Free BigBlueButton Service for Moodle - BigBlueButton - Open Source Web Conferencing
+- ARCHIVED `02-doc-openeducat-org-18-0-applications-Bigbluebutton-bbb-configure-html-50492d80.html` (122326 bytes) <https://doc.openeducat.org/18.0/applications/Bigbluebutton/bbb-configure.html> - How To Configure Bigbluebutton &#8212; Odoo 18.0 documentation
+- ARCHIVED `03-docs-bigbluebutton-org-3-0-administration-install-3edd676d.html` (76482 bytes) <https://docs.bigbluebutton.org/3.0/administration/install/> - Install BigBlueButton | BigBlueButton
+- ARCHIVED `04-docs-bigbluebutton-org-4-0-administration-install-9529b9db.html` (337 bytes) <https://docs.bigbluebutton.org/4.0/administration/install/>
+- SKIPPED (own repo): https://github.com/andiekobbietks/cleanbite-odoo-addons
+- ARCHIVED `06-github-com-bigbluebutton-bigbluebutton-releases-tag-v3-0-0-26a9f0bb.html` (193725 bytes) <https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.0> - Release v3.0.0 · bigbluebutton/bigbluebutton · GitHub
+- ARCHIVED `07-github-com-bigbluebutton-bigbluebutton-security-advisories-d465207b.html` (162571 bytes) <https://github.com/bigbluebutton/bigbluebutton/security/advisories> - Security Advisories · bigbluebutton/bigbluebutton · GitHub
+- ARCHIVED `08-github-com-bigbluebutton-greenlight-blob-master-gl-install-sh-632b2865.txt` (32862 bytes) <https://github.com/bigbluebutton/greenlight/blob/master/gl-install.sh>
+- ARCHIVED `09-github-com-openeducat-openeducat-erp-cd2c36fe.html` (288580 bytes) <https://github.com/openeducat/openeducat_erp> - GitHub - openeducat/openeducat_erp: Comprehensive Open Source ERP for Educational Institut
+- ARCHIVED `10-groups-google-com-g-bigbluebutton-dev-c-BUhg-Qip4P8-m-7DUWOQ7dNqQJ-3f3b239a.html` (1032039 bytes) <https://groups.google.com/g/bigbluebutton-dev/c/BUhg_Qip4P8/m/7DUWOQ7dNqQJ> - Update http://test-install.blindsidenetworks.com to latest version
+- FAILED (URLError): https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=attendee
+- FAILED (URLError): https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=moderator
+- FAILED (URLError): https://meet.cleanbite.example.test/bigbluebutton/
+- FAILED (URLError): https://meet.cleanbite.example.test/bigbluebutton/`
+- ARCHIVED `15-moodle-com-news-moodle-certified-integration-bigbluebutton-now-require-ec7e610c.html` (132535 bytes) <https://moodle.com/news/moodle-certified-integration-bigbluebutton-now-requires-credentials-for-their-free-tier-hosting> - Update: BigBlueButton now requires credentials for their free tier hosting
+- FAILED (HTTPError): https://moodle.org/mod/forum/discuss.php?d=352068
+- ARCHIVED `17-newdocs-openeducat-org-integrations-bigbluebutton-cf9011a9.html` (186205 bytes) <https://newdocs.openeducat.org/integrations/bigbluebutton/> - BigBlueButton Integration | OpenEduCat Documentation
+- ARCHIVED `18-openeducat-org-integrations-bigbluebutton-f7b32ebc.html` (207369 bytes) <https://openeducat.org/integrations/bigbluebutton/> - BigBlueButton Integration | OpenEduCat | OpenEduCat
+- ARCHIVED `19-registration-portal-blindsidenetworks-com-tiers-83b2cbdf.html` (8562 bytes) <https://registration-portal.blindsidenetworks.com/tiers> - Registration Portal
+- ARCHIVED `20-status-blindsidenetworks-com-4b6ebbfe.html` (104494 bytes) <https://status.blindsidenetworks.com/> - Blindside Networks Status
+- ARCHIVED `21-www-youtube-com-watch-v-hWygLjvk4eI-555b302a.json` (827 bytes) <https://www.youtube.com/watch?v=hWygLjvk4eI>

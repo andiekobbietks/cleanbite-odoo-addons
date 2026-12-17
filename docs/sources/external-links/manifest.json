@@ -1,0 +1,188 @@
+{
+  "fetched_utc": "2026-12-17T08:34:10.911016+00:00",
+  "sources": [
+    {
+      "url": "https://bigbluebutton.org/free-bigbluebutton-service-for-moodle/",
+      "status": "ARCHIVED",
+      "file": "01-bigbluebutton-org-free-bigbluebutton-service-for-moodle-a12750f7.html",
+      "bytes": 121273,
+      "sha256": "605c63034b81b54b88dce5cdf45fad5be4ec346ab7040c951241da356a2defc2",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://doc.openeducat.org/18.0/applications/Bigbluebutton/bbb-configure.html",
+      "status": "ARCHIVED",
+      "file": "02-doc-openeducat-org-18-0-applications-Bigbluebutton-bbb-configure-html-50492d80.html",
+      "bytes": 122326,
+      "sha256": "d7584c8a616052714c7592d6f97536dd7c286486e3231d346885d7d5ac16574b",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://docs.bigbluebutton.org/3.0/administration/install/",
+      "status": "ARCHIVED",
+      "file": "03-docs-bigbluebutton-org-3-0-administration-install-3edd676d.html",
+      "bytes": 76482,
+      "sha256": "722b82e79820b77205297ac4c276df4eea63c23883cb25058eda6f93e28f8a9d",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://docs.bigbluebutton.org/4.0/administration/install/",
+      "status": "ARCHIVED",
+      "file": "04-docs-bigbluebutton-org-4-0-administration-install-9529b9db.html",
+      "bytes": 337,
+      "sha256": "10bff3bb507b67524db68f37a090c1944a6d1897e8a6b7ba84587f917bbaf2dd",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://github.com/andiekobbietks/cleanbite-odoo-addons",
+      "status": "SKIPPED_OWN_REPO",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "Already in this git repository."
+    },
+    {
+      "url": "https://github.com/bigbluebutton/bigbluebutton/releases/tag/v3.0.0",
+      "status": "ARCHIVED",
+      "file": "06-github-com-bigbluebutton-bigbluebutton-releases-tag-v3-0-0-26a9f0bb.html",
+      "bytes": 193725,
+      "sha256": "44b11bb2dd0b8c196c9745a89fbb1589bad3f799ad7f1cf7da3b2e5505d9eadf",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://github.com/bigbluebutton/bigbluebutton/security/advisories",
+      "status": "ARCHIVED",
+      "file": "07-github-com-bigbluebutton-bigbluebutton-security-advisories-d465207b.html",
+      "bytes": 162571,
+      "sha256": "ac2720c8ce7c3e95d3652cccee76d0dd33e542ed0a3fd5a3d2bae796d1bb28be",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://github.com/bigbluebutton/greenlight/blob/master/gl-install.sh",
+      "status": "ARCHIVED",
+      "file": "08-github-com-bigbluebutton-greenlight-blob-master-gl-install-sh-632b2865.txt",
+      "bytes": 32862,
+      "sha256": "f10b1b8600fd88d3626adc2747f13f8ecf16302df8c0cc64bea406d7a1279719",
+      "note": "Fetched raw file content from GitHub. Demo secret redacted on save.",
+      "http": 200
+    },
+    {
+      "url": "https://github.com/openeducat/openeducat_erp",
+      "status": "ARCHIVED",
+      "file": "09-github-com-openeducat-openeducat-erp-cd2c36fe.html",
+      "bytes": 288580,
+      "sha256": "b0557d878f48eb0634756e1d3307ab3f0417ddf57b90b768430f7f998051fcdb",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://groups.google.com/g/bigbluebutton-dev/c/BUhg_Qip4P8/m/7DUWOQ7dNqQJ",
+      "status": "ARCHIVED",
+      "file": "10-groups-google-com-g-bigbluebutton-dev-c-BUhg-Qip4P8-m-7DUWOQ7dNqQJ-3f3b239a.html",
+      "bytes": 1032039,
+      "sha256": "b8fdf5f4faea441092e0fc7f7d1affb12a66e631670a7f7bef48e290875c78e4",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=attendee",
+      "status": "FAILED",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "URLError"
+    },
+    {
+      "url": "https://meet.cleanbite.example.test/b/ami-4k2-9dm?role=moderator",
+      "status": "FAILED",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "URLError"
+    },
+    {
+      "url": "https://meet.cleanbite.example.test/bigbluebutton/",
+      "status": "FAILED",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "URLError"
+    },
+    {
+      "url": "https://meet.cleanbite.example.test/bigbluebutton/`",
+      "status": "FAILED",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "URLError"
+    },
+    {
+      "url": "https://moodle.com/news/moodle-certified-integration-bigbluebutton-now-requires-credentials-for-their-free-tier-hosting",
+      "status": "ARCHIVED",
+      "file": "15-moodle-com-news-moodle-certified-integration-bigbluebutton-now-require-ec7e610c.html",
+      "bytes": 132535,
+      "sha256": "4e245e635b762a54cd0dde48c1f008495205201d648fccd6da867c1eca415e5b",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://moodle.org/mod/forum/discuss.php?d=352068",
+      "status": "FAILED",
+      "file": "",
+      "bytes": 0,
+      "sha256": "",
+      "note": "HTTPError"
+    },
+    {
+      "url": "https://newdocs.openeducat.org/integrations/bigbluebutton/",
+      "status": "ARCHIVED",
+      "file": "17-newdocs-openeducat-org-integrations-bigbluebutton-cf9011a9.html",
+      "bytes": 186205,
+      "sha256": "5c44e604abe61a36b166ff499749f0748ba1c8e3ce62ba781126cb4f6d67b051",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://openeducat.org/integrations/bigbluebutton/",
+      "status": "ARCHIVED",
+      "file": "18-openeducat-org-integrations-bigbluebutton-f7b32ebc.html",
+      "bytes": 207369,
+      "sha256": "9812ec6bb7a67f6003d2e38861e881e5ce2dbd26d580c6f56c91b6177054659b",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://registration-portal.blindsidenetworks.com/tiers",
+      "status": "ARCHIVED",
+      "file": "19-registration-portal-blindsidenetworks-com-tiers-83b2cbdf.html",
+      "bytes": 8562,
+      "sha256": "c54a387e8a7c83d819e5c5ee89d4dd55e95dee8285694522df221d226ade4cd0",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://status.blindsidenetworks.com/",
+      "status": "ARCHIVED",
+      "file": "20-status-blindsidenetworks-com-4b6ebbfe.html",
+      "bytes": 104494,
+      "sha256": "82a532751a788dc3f7433a244abaedcf816a69629ed6c0b5678eea8e9de6fe65",
+      "note": "",
+      "http": 200
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hWygLjvk4eI",
+      "status": "ARCHIVED",
+      "file": "21-www-youtube-com-watch-v-hWygLjvk4eI-555b302a.json",
+      "bytes": 827,
+      "sha256": "e5f06c59a421b65862370f35595be83acec4a5de66d45a542eed4b36c3a6926e",
+      "note": "Video page; saved oEmbed metadata JSON instead of the video page.",
+      "http": 200
+    }
+  ]
+}

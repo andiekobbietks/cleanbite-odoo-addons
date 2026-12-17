@@ -64,6 +64,18 @@ Weaknesses (measured or by design):
 
 Verdict: hardened enough for synthetic demos only. Not hardened enough for production, real people, recordings, or any personal or health data.
 
+### How this setup can be abused
+
+Yes, it can be abused easily. That is inherent to a public demo server, and it is the practical reason for the retirement and the move to registered credentials.
+
+1. Anyone can create meetings. The demo secret has been public in official scripts since 2012. Unlimited rooms can be created on Blindside's infrastructure at no cost to the creator.
+2. Anyone with a join link can join. There is no identity check; display names are self-typed, so impersonation of a dietitian or client takes seconds.
+3. Public example passwords are known. Common BBB examples use the same attendee and moderator passwords everywhere. Anyone who knows them can join as moderator, present, lock others out, or end the meeting through the API.
+4. In-room disruption and drain. Chat, whiteboard and screen-share abuse, plus bandwidth and CPU waste. The measured cap of 10 users limits one room, not the number of rooms.
+5. Product vulnerabilities can be probed by anyone. A public server is the easiest target for the continuously published BBB advisories, and its patch level cannot be confirmed from outside.
+
+Mitigations used in our demo: synthetic names and notes only, short-lived meetings, no recording, no personal data, and the meeting ended after capture. Mitigations required on a self-hosted CleanBite server: private random secret, per-meeting random moderator password, guest policy set to ask moderator, lock settings on, recording off by default, create-meeting API calls allowlisted to the Odoo server only, and prompt security patching.
+
 ## Breaches and vulnerabilities: what was found
 
 This server (test-install):

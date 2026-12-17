@@ -47,4 +47,6 @@ jobs:
           test -f docs/images/cleanbite-consultation-flow/15-real-bbb-attendee-room.png
           test -f docs/blindside-test-server-specs.md
           test -f scripts/probe_public.py
+          test -f docs/sources/external-links/INDEX.md
+          test -f docs/sources/external-links/manifest.json
           echo "Docs and images present."

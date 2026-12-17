@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <script src='https://cdn.baycloud.com/cl.js?cid=9be233bfe3004dc49e742fd0fa98642c&hN=registration-portal.blindsidenetworks.com'></script>
+    <title>Registration Portal</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="-Q4rkVQyYr0myot88tUhgO9VU_PrHX2X-hSPNp3EVYk8rDokMWoJNf3g1lvQFFcp9yH8eKF-FWsUatUQGKfsZw" />
+    
+
+    <link rel="stylesheet" href="/assets/application-336c1c8b571f05e1eda7fff983baa78fe57569cb83906da3977539e5c459b87c.css" data-turbo-track="reload" />
+    <script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "/assets/application-7e0fa92d4d8c050a8dba8748ae2eb543b6e82710d5a91336e1d878e28e0fdd44.js",
+    "@hotwired/turbo-rails": "/assets/turbo.min-dfd93b3092d1d0ff56557294538d069bdbb28977d3987cb39bc0dd892f32fc57.js",
+    "@hotwired/stimulus": "/assets/stimulus.min-dd364f16ec9504dfb72672295637a1c8838773b01c0b441bd41008124c407894.js",
+    "@hotwired/stimulus-loading": "/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js",
+    "@popperjs/core": "https://unpkg.com/@popperjs/core@2.11.2/dist/esm/index.js",
+    "bootstrap": "https://ga.jspm.io/npm:bootstrap@5.2.3/dist/js/bootstrap.esm.js",
+    "controllers/application": "/assets/controllers/application-368d98631bccbf2349e0d4f8269afb3fe9625118341966de054759d96ea86c7e.js",
+    "controllers/credentials_controller": "/assets/controllers/credentials_controller-83dbe3624a86889f1113b73b8ddf8af8170cdd63625cce6e85c8e9a6b7229d1a.js",
+    "controllers": "/assets/controllers/index-2db729dddcc5b979110e98de4b6720f83f91a123172e87281d5a58410fc43806.js",
+    "controllers/search_controller": "/assets/controllers/search_controller-da5184389c2a4c1c2ff239b8f3ee4e76d4b7305fcc30fca09726cc84e979de39.js",
+    "controllers/signup_controller": "/assets/controllers/signup_controller-58b929e7b43742f54ec1f514f4970ff67cd993ef6d1f9c2eada0c70637c45230.js",
+    "controllers/tier_selection_controller": "/assets/controllers/tier_selection_controller-9b4f69d8e1ac67ad0c8ae2a409c73ec063450ae18904706d1db8ae782367c234.js"
+  }
+}</script>
+<link rel="modulepreload" href="/assets/application-7e0fa92d4d8c050a8dba8748ae2eb543b6e82710d5a91336e1d878e28e0fdd44.js">
+<link rel="modulepreload" href="/assets/turbo.min-dfd93b3092d1d0ff56557294538d069bdbb28977d3987cb39bc0dd892f32fc57.js">
+<link rel="modulepreload" href="/assets/stimulus.min-dd364f16ec9504dfb72672295637a1c8838773b01c0b441bd41008124c407894.js">
+<link rel="modulepreload" href="/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js">
+<link rel="modulepreload" href="https://unpkg.com/@popperjs/core@2.11.2/dist/esm/index.js">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:bootstrap@5.2.3/dist/js/bootstrap.esm.js">
+<link rel="modulepreload" href="/assets/controllers/application-368d98631bccbf2349e0d4f8269afb3fe9625118341966de054759d96ea86c7e.js">
+<link rel="modulepreload" href="/assets/controllers/credentials_controller-83dbe3624a86889f1113b73b8ddf8af8170cdd63625cce6e85c8e9a6b7229d1a.js">
+<link rel="modulepreload" href="/assets/controllers/index-2db729dddcc5b979110e98de4b6720f83f91a123172e87281d5a58410fc43806.js">
+<link rel="modulepreload" href="/assets/controllers/search_controller-da5184389c2a4c1c2ff239b8f3ee4e76d4b7305fcc30fca09726cc84e979de39.js">
+<link rel="modulepreload" href="/assets/controllers/signup_controller-58b929e7b43742f54ec1f514f4970ff67cd993ef6d1f9c2eada0c70637c45230.js">
+<link rel="modulepreload" href="/assets/controllers/tier_selection_controller-9b4f69d8e1ac67ad0c8ae2a409c73ec063450ae18904706d1db8ae782367c234.js">
+<script type="module">import "application"</script>
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  </head>
+
+  <body>
+
+    <main class="main-content">
+      <div class="hero py-5">
+  <div class="container">
+    <a href="/" class="d-flex justify-content-center align-items-center gap-4 mb-4">
+  <img alt="BlindsideNetworks Logo" style="height: 56px;" src="/assets/bn_logo-91bf3a838a1b66477e09ed05d73bd76a85b0ab882825c840449ed053002dc237.png" />
+  <img alt="BigBlueButton Logo" style="height: 56px;" src="/assets/bbb_logo-320ac19380121b87a8958734357fd12f7b401ad11ace4361b3229a2686862e50.png" />
+</a>
+
+    <div class="text-center">
+      <h1 class="display-4 fw-bold mb-3">Choose your plan</h1>
+      <p class="lead text-muted mx-auto mb-0" style="max-width: 42rem;">
+        Pick the tier that fits how you teach. Upgrade or contact us any time.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="container py-4">
+  <div class="table-responsive">
+    <table class="table align-middle text-center tier-table mb-0">
+      <thead>
+        <tr>
+          <th class="text-start" style="width: 28%;"></th>
+          <th style="width: 24%;">
+            <h5 class="fw-bold mb-0">Free</h5>
+            <div class="text-muted small">For trying things out</div>
+            <div class="fw-bold">$0</div>
+          </th>
+          <th class="tier-highlight" style="width: 24%;">
+            <h5 class="fw-bold mb-0">Starter</h5>
+            <div class="text-muted small">For small classes and teams</div>
+            <div class="fw-bold">$49.95<span class="fw-normal text-muted">/mo</span></div>
+          </th>
+          <th style="width: 24%;">
+            <h5 class="fw-bold mb-0">Enhanced</h5>
+            <div class="text-muted small">For institutions and at scale</div>
+            <div class="fw-bold">Contact us</div>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="text-start fw-semibold">Concurrent sessions</td>
+          <td>1</td>
+          <td class="tier-highlight">3</td>
+          <td>Custom</td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Users per session</td>
+          <td>5</td>
+          <td class="tier-highlight">25</td>
+          <td>Up to 400</td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Session duration</td>
+          <td>30 min</td>
+          <td class="tier-highlight">60 min</td>
+          <td>Unlimited</td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Recordings</td>
+          <td><i class="fa fa-times text-muted"></i></td>
+          <td class="tier-highlight">7 days, no download</td>
+          <td>Permanent, downloadable</td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Webcams</td>
+          <td>Moderator only</td>
+          <td class="tier-highlight">Moderator only, low-res</td>
+          <td>All participants, HD</td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Breakouts, analytics, lock settings</td>
+          <td><i class="fa fa-times text-muted"></i></td>
+          <td class="tier-highlight"><i class="fa fa-times text-muted"></i></td>
+          <td><i class="fa fa-check text-success"></i></td>
+        </tr>
+        <tr>
+          <td class="text-start fw-semibold">Support</td>
+          <td>Self-service</td>
+          <td class="tier-highlight">Self-service</td>
+          <td>Email</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td></td>
+          <td>
+            <a href="/sign-up" class="btn btn-outline-primary w-100">Get started</a>
+          </td>
+          <td class="tier-highlight">
+            <a href="/sign-up" class="btn btn-primary w-100">Get started</a>
+          </td>
+          <td>
+            <a href="https://blindsidenetworks.com/contact-2/" target="_blank" class="btn btn-outline-primary w-100">Contact us</a>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+    <img alt="BlindsideNetworks Logo" style="max-height: 28px;" src="/assets/bn_logo-91bf3a838a1b66477e09ed05d73bd76a85b0ab882825c840449ed053002dc237.png" />
+    <div class="small d-flex align-items-center gap-3">
+      <a href="https://blindsidenetworks.com/privacy/" target="_blank">Privacy Notice</a>
+      <a href="https://blindsidenetworks.com/services-agreement/" target="_blank">Services Agreement</a>
+      <a href="mailto:support@blindsidenetworks.com?subject=Registration Portal Help">Contact support</a>
+    </div>
+  </div>
+</footer>
+
+
+    </main>
+
+    
+  </body>
+</html>
