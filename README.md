@@ -254,5 +254,6 @@ The default slide in these shots is the test server's own service notice. It is 
 - `docs/images/cleanbite-consultation-flow/` - Live Odoo screenshots of the CleanBite consultation flow (synthetic data).
 - `docs/blindside-test-server-specs.md` - Blindside BBB test server dossier: derived specs, age since 2011, hardening assessment, breach and advisory record.
 - `docs/sources/external-links/` - Offline copies of external source pages linked from the docs, with manifest and index. CSS, JS and media are localised under `assets/` by `scripts/archive_offline.py` so static pages render offline. Demo secret redacted where present.
+- `scripts/` - Reproducible helper scripts (capture, archive, replay, probes). Demo secret is read from the `BBB_DEMO_SECRET` environment variable only, never stored in the repo.
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
