@@ -34,3 +34,17 @@ Original bytes as served, except the public demo secret is replaced with [REDACT
 - Original DOM captures are kept in `captured/` (`bbb4-install-dom.html`, `moodle-forum-dom.html`).
 - `cleanbite-captured-pages.wacz` (about 5.4 MB) packages those two captures plus their assets as a WARC archive with CDX index (`index.yaml`, `pages.jsonl`, `datapackage.json` inside). Structure self-verified by the builder (193 gzip members). Browser replay via ReplayWeb.page was not tested in this session; try loading the .wacz file there. Builder: `scripts/build_wacz.py`.
 - Remaining asset failures (bare-host URLs such as https://github.githubassets.com with no path, analytics/chat embed roots, one favicon path, groups manifest.json) are parser artifacts or third-party widgets, not missing page content. Full list in manifest.json under offline_assets.
+
+## Why keep the .wacz file at all
+
+Finite reasons to keep `cleanbite-captured-pages.wacz` alongside the HTML folder:
+
+1. Single-file portability: one 5.4 MB file instead of a folder tree that breaks if copied partially.
+2. Original responses preserved: WARC records hold the captured page and asset bytes as served, with per-record digests. The HTML folder copies are rewritten for offline use, so they are no longer byte-original.
+3. Standard replay: WARC is the ISO web-archive format. ReplayWeb.page and pywb can replay it by original URL, including status codes and content types, without the local folder structure.
+4. Insurance if sources vanish: test-install is retiring and the Moodle thread may move or disappear. The captures in this file remain readable without refetching.
+
+Finite limits of this .wacz file:
+- It covers only the two Chrome captures (BBB 4.0 install page, Moodle forum thread) plus their assets, not all 14 archived pages.
+- It was built from rendered DOM captures plus separately fetched assets, not from a full browser network crawl, so later API calls a live page might make are not inside it.
+- Structure was self-verified by the builder (gzip members and CDX offsets). Browser replay with ReplayWeb.page was not tested in the capture session. The HTML folder copies remain the tested way to read these pages offline.
