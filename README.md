@@ -266,6 +266,10 @@ Working overlay added to this repo's mock: `docs/cleanbite-bbb-ui-mock/index.htm
 
 ![Tooltip overlay on hover over Create BigBlueButton Meeting](docs/images/cleanbite-consultation-flow/18-tooltip-overlay-hover.png)
 
+Live Odoo version (same concept, real addon route): `/cleanbite/tooltip-demo` in `cleanbite_bbb` uses Odoo 19 design tokens read from this Codespace instance (`$o-community-color` / `$o-brand-primary` `#71639e`, `$o-border-radius` `4px`, source: `.codespace/odoo/addons/web/static/src/scss/primary_variables.scss`). Verified in the running Codespace by Playwright hover capture (tooltip visible, text "Create a BigBlueButton room for this appointment"). Port set back to private after capture.
+
+![Live Odoo tooltip demo route in Codespace](docs/images/cleanbite-consultation-flow/19-odoo-tooltip-live.png)
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
