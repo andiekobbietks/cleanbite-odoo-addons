@@ -252,5 +252,6 @@ The default slide in these shots is the test server's own service notice. It is 
 - `docs/images/cleanbite-bbb-ui-mock/` - CleanBite branded synthetic UI screenshots.
 - `docs/images/odoo-enterprise-upgrade/` - Apps list screenshots before and after hiding Enterprise Upgrade cards.
 - `docs/images/cleanbite-consultation-flow/` - Live Odoo screenshots of the CleanBite consultation flow (synthetic data).
+- `docs/blindside-test-server-specs.md` - Blindside BBB test server dossier: derived specs, age since 2011, hardening assessment, breach and advisory record.
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.

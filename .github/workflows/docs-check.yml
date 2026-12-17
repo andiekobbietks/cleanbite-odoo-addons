@@ -45,4 +45,6 @@ jobs:
           test -f docs/images/cleanbite-consultation-flow/08-after-create.png
           test -f docs/images/cleanbite-consultation-flow/12-attendee-join.png
           test -f docs/images/cleanbite-consultation-flow/15-real-bbb-attendee-room.png
+          test -f docs/blindside-test-server-specs.md
+          test -f scripts/probe_public.py
           echo "Docs and images present."
