@@ -106,6 +106,25 @@ The earlier custom CleanBite prototype mock is kept for quick UI exploration:
 
 Full detail: `docs/cleanbite-bbb-ui-workflows-branded.md`
 
+## Codespace setup (Odoo 19 demo, not local PC)
+
+Use a GitHub Codespace so Odoo core is cloned in the cloud (local C: disk is tight).
+
+Files:
+- `.devcontainer/devcontainer.json` - Codespace config (port 8069, runs setup script).
+- `scripts/setup_codespace.sh` - shallow sparse clone of Odoo 19 + OCA calendar inside Codespace.
+- `docker-compose.yml` - PostgreSQL for Odoo.
+- `odoo.conf` - local Odoo config (synthetic demo only).
+
+After Codespace starts:
+```bash
+docker compose up -d db
+. .codespace/venv/bin/activate
+python .codespace/odoo/odoo-bin -c odoo.conf
+```
+
+Open forwarded port 8069.
+
 ## Working frontend dummy (fake BBB backend)
 
 This is a local demo with a fake BBB-style API (not a real BBB server). It shows the workflow working end-to-end in the UI.
