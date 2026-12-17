@@ -44,4 +44,5 @@ jobs:
           test -f docs/images/cleanbite-consultation-flow/07-wizard.png
           test -f docs/images/cleanbite-consultation-flow/08-after-create.png
           test -f docs/images/cleanbite-consultation-flow/12-attendee-join.png
+          test -f docs/images/cleanbite-consultation-flow/15-real-bbb-attendee-room.png
           echo "Docs and images present."

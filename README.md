@@ -225,6 +225,23 @@ Note: join links point to `127.0.0.1:8765`, the fake BBB API running inside the 
 
 Note: Steps 6 and 7 are fake join pages served by `demo/cleanbite-bbb-demo/fake_bbb_api.py` inside the Codespace. They prove the role-specific link flow end to end. A real BigBlueButton server replaces this page with the live video room.
 
+## Real BBB room (public test server, synthetic names only)
+
+A real BigBlueButton meeting was created and joined on the public Blindside test server (the testing server published in the official Greenlight install script). Both roles joined the same live room. Screenshots below are from the real BBB web client.
+
+Important limits: this public test server is for testing only, is open to anyone who knows the meeting ID, and must never be used for real consultations or real patient data. Production needs a dedicated BigBlueButton 4.0 server (Ubuntu 24.04, 8 cores, 16 GB RAM, own domain with TLS), then set its URL and secret in Odoo Settings under CleanBite BBB. The demo secret is not reproduced in this repo.
+
+**Step 8: Moderator joins, audio settings prompt (real BBB client)**
+![Real BBB audio settings prompt for moderator](docs/images/cleanbite-consultation-flow/14-real-bbb-moderator-stage1.png)
+
+**Step 9: Moderator in the real room (presenter tools, joined audio)**
+![Real BBB room from moderator view](docs/images/cleanbite-consultation-flow/15-real-bbb-moderator-room.png)
+
+**Step 10: Attendee in the same real room (2 users listed)**
+![Real BBB room from attendee view](docs/images/cleanbite-consultation-flow/15-real-bbb-attendee-room.png)
+
+The default slide in these shots is the test server's own service notice. It is not CleanBite content.
+
 ## Contents
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
