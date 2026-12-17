@@ -1,0 +1,32 @@
+<odoo>
+  <record id="view_cleanbite_calendar_event_form" model="ir.ui.view">
+    <field name="name">calendar.event.form.cleanbite.bbb</field>
+    <field name="model">calendar.event</field>
+    <field name="inherit_id" ref="calendar.view_calendar_event_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form/header" position="inside">
+        <button name="%(action_cleanbite_bbb_meeting_wizard)d" string="Create BBB Meeting" type="action" class="btn-primary"/>
+        <button name="action_cleanbite_mark_done" string="Mark Completed" type="object"/>
+      </xpath>
+      <xpath expr="//sheet/group" position="after">
+        <group string="CleanBite consultation (synthetic demo)">
+          <group>
+            <field name="cleanbite_client_name"/>
+            <field name="cleanbite_client_email"/>
+            <field name="cleanbite_client_phone"/>
+            <field name="cleanbite_health_goal"/>
+          </group>
+          <group>
+            <field name="cleanbite_meeting_status"/>
+            <field name="cleanbite_bbb_meeting_id" readonly="1"/>
+            <field name="cleanbite_bbb_moderator_link" readonly="1" widget="url"/>
+            <field name="cleanbite_bbb_attendee_link" readonly="1" widget="url"/>
+          </group>
+        </group>
+        <group string="Follow-up (synthetic)">
+          <field name="cleanbite_followup_note"/>
+        </group>
+      </xpath>
+    </field>
+  </record>
+</odoo>

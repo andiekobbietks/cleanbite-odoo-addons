@@ -123,6 +123,13 @@ docker compose up -d db
 python .codespace/odoo/odoo-bin -c odoo.conf
 ```
 
+Or use the one-command demo start (creates DB, installs CleanBite addon, starts fake BBB + Odoo):
+```bash
+bash scripts/start_demo.sh
+```
+
+Demo login (Odoo): `admin` / `admin` (local demo only, synthetic data).
+
 Open forwarded port 8069.
 
 ## Working frontend dummy (fake BBB backend)

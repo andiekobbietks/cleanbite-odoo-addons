@@ -1,0 +1,39 @@
+<odoo noupdate="0">
+  <record id="cleanbite_partner_jordan" model="res.partner">
+    <field name="name">Jordan Mensah (Synthetic)</field>
+    <field name="email">jordan.mensah@example.test</field>
+    <field name="phone">+44 7700 900123</field>
+  </record>
+
+  <record id="cleanbite_partner_samira" model="res.partner">
+    <field name="name">Samira Bello (Synthetic)</field>
+    <field name="email">samira.bello@example.test</field>
+    <field name="phone">+44 7700 900456</field>
+  </record>
+
+  <record id="cleanbite_demo_appointment_1" model="calendar.event">
+    <field name="name">Initial dietitian consultation (synthetic)</field>
+    <field name="start">2026-12-22 10:00:00</field>
+    <field name="stop">2026-12-22 10:45:00</field>
+    <field name="user_id" ref="base.user_admin"/>
+    <field name="partner_ids" eval="[(6, 0, [ref('base.partner_admin'), ref('cleanbite_bbb.cleanbite_partner_jordan')])]"/>
+    <field name="cleanbite_client_name">Jordan Mensah</field>
+    <field name="cleanbite_client_email">jordan.mensah@example.test</field>
+    <field name="cleanbite_client_phone">+44 7700 900123</field>
+    <field name="cleanbite_health_goal">Type 2 diabetes support</field>
+    <field name="cleanbite_meeting_status">none</field>
+  </record>
+
+  <record id="cleanbite_demo_appointment_2" model="calendar.event">
+    <field name="name">Follow-up consultation (synthetic)</field>
+    <field name="start">2026-12-23 14:00:00</field>
+    <field name="stop">2026-12-23 14:30:00</field>
+    <field name="user_id" ref="base.user_admin"/>
+    <field name="partner_ids" eval="[(6, 0, [ref('base.partner_admin'), ref('cleanbite_bbb.cleanbite_partner_samira')])]"/>
+    <field name="cleanbite_client_name">Samira Bello</field>
+    <field name="cleanbite_client_email">samira.bello@example.test</field>
+    <field name="cleanbite_client_phone">+44 7700 900456</field>
+    <field name="cleanbite_health_goal">Weight management support</field>
+    <field name="cleanbite_meeting_status">none</field>
+  </record>
+</odoo>

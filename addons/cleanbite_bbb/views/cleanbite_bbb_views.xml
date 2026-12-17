@@ -1,0 +1,47 @@
+<odoo>
+  <record id="view_cleanbite_bbb_meeting_wizard_form" model="ir.ui.view">
+    <field name="name">cleanbite.bbb.meeting.wizard.form</field>
+    <field name="model">cleanbite.bbb.meeting.wizard</field>
+    <field name="arch" type="xml">
+      <form string="Create BBB Meeting">
+        <group>
+          <field name="event_id" readonly="1"/>
+          <field name="invite_by_email"/>
+          <field name="welcome_message"/>
+        </group>
+        <footer>
+          <button name="action_create_meeting" string="Create Meeting" type="object" class="btn-primary"/>
+          <button string="Cancel" special="cancel" class="btn-secondary"/>
+        </footer>
+      </form>
+    </field>
+  </record>
+
+  <record id="action_cleanbite_bbb_meeting_wizard" model="ir.actions.act_window">
+    <field name="name">Create BBB Meeting</field>
+    <field name="res_model">cleanbite.bbb.meeting.wizard</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+    <field name="context">{'default_event_id': active_id}</field>
+  </record>
+
+  <record id="view_cleanbite_res_config_settings" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.cleanbite.bbb</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form" position="inside">
+        <app data-string="CleanBite BBB" string="CleanBite BBB" name="cleanbite_bbb">
+          <block title="BigBlueButton (demo)">
+            <setting string="BBB Server URL" help="Fake demo URL or real BBB server URL">
+              <field name="cleanbite_bbb_url"/>
+            </setting>
+            <setting string="BBB Shared Secret" help="Secret for BBB checksum (use demo-secret for fake demo)">
+              <field name="cleanbite_bbb_secret" password="True"/>
+            </setting>
+          </block>
+        </app>
+      </xpath>
+    </field>
+  </record>
+</odoo>
