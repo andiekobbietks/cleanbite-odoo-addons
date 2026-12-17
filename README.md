@@ -271,6 +271,7 @@ Live Odoo version (same concept, real addon route): `/cleanbite/tooltip-demo` in
 ![Live Odoo tooltip demo route in Codespace](docs/images/cleanbite-consultation-flow/19-odoo-tooltip-live.png)
 
 ## Contents
+- `ROADMAP.md` - missing-field UX problem, public evidence, and CleanBite demo roadmap.
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
 - `docs/cleanbite-bbb-ui-workflows-branded.md` - Generic then CleanBite branded flow (synthetic data), with before/after mapping.
