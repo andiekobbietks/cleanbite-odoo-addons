@@ -1,0 +1,1874 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>BigBlueButton &#8211; Open Source Web Conferencing</title>
+	<atom:link href="https://bigbluebutton.org/feed/" rel="self" type="application/rss+xml" />
+	<link>https://bigbluebutton.org/</link>
+	<description>BigBlueButton - Open Source Web Conferencing</description>
+	<lastBuildDate>Thu, 29 Oct 2026 18:47:01 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://bigbluebutton.org/wp-content/uploads/2021/03/favicon.png</url>
+	<title>BigBlueButton &#8211; Open Source Web Conferencing</title>
+	<link>https://bigbluebutton.org/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>BigBlueButton World 2026: Why virtual classrooms matter for online learning</title>
+		<link>https://bigbluebutton.org/articles/bigbluebutton-world-2026-why-virtual-classrooms-matter-for-online-learning/</link>
+		
+		<dc:creator><![CDATA[Meg Collins]]></dc:creator>
+		<pubDate>Thu, 29 Oct 2026 18:43:01 +0000</pubDate>
+				<category><![CDATA[Updates]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=24370</guid>
+
+					<description><![CDATA[<p>Discover how educators at BigBlueButton World 2026 are using virtual classrooms to build stronger student connections, encourage participation and make online learning more engaging.</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2026-why-virtual-classrooms-matter-for-online-learning/">BigBlueButton World 2026: Why virtual classrooms matter for online learning</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">What happens when educators from around the world come together to share how they’re teaching and learning with BigBlueButton, the open-source virtual classroom built for online teaching and learning?</p>
+
+
+
+<p class="wp-block-paragraph">You hear a lot less about technology than you might expect.</p>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton World brings together educators, learning technology leaders and members of the global BigBlueButton community to share how they’re using synchronous online learning to create more engaging, effective virtual classrooms.</p>
+
+
+
+<p class="wp-block-paragraph">This year, educators shared stories about connection, participation, understanding and the very human moments that happen when teachers and learners are able to be together, even when they’re far apart.</p>
+
+
+
+<p class="wp-block-paragraph">Across the sessions, one idea kept coming through: a virtual classroom shouldn’t simply recreate a meeting online. It should help educators understand what’s happening with their learners and respond in the moment.</p>
+
+
+
+<p class="wp-block-paragraph">As Tammy Baker from Minerva Virtual Academy put it:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Where a recording can explain, a live session can respond.”</p>
+</blockquote>
+
+
+
+<h3 class="wp-block-heading"><strong>Seeing student learning happen in a virtual classroom</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Elaine Warriner from Minerva Virtual Academy described BigBlueButton as giving educators a “live map” of student understanding.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s about giving teachers a clearer picture of who&#8217;s participating, who&#8217;s understanding the material and where students might be struggling, so they can slow down, change direction or spend more time on a concept when needed.</p>
+
+
+
+<p class="wp-block-paragraph">Erin Carr from Pansophic Learning captured that distinction simply:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“BigBlueButton is created for teachers. It’s not just a meeting.”</p>
+</blockquote>
+
+
+
+<h3 class="wp-block-heading"><strong>Making distance smaller through synchronous online learning</strong></h3>
+
+
+
+<p class="wp-block-paragraph">The stories shared during the conference also reminded us why access to a virtual classroom matters in the first place.  Students are more responsive when they experience a human connection with their teacher.</p>
+
+
+
+<p class="wp-block-paragraph">Adam Schultz from American Technical Publishers shared how BigBlueButton supports apprentices who may be travelling to remote job sites while continuing their education. For those learners, having a virtual classroom that is intuitive and accessible isn’t simply convenient. He described BigBlueButton as a lifesaver.</p>
+
+
+
+<p class="wp-block-paragraph">Mary Beth Graham from Indiana Tech spoke about how they use BigBlueButton to humanize the classroom experience.</p>
+
+
+
+<p class="wp-block-paragraph">Tammy Baker shared how BigBlueButton has helped her move beyond simply delivering lessons to guiding students through their learning journey, creating space for connection, participation and discovery along the way.</p>
+
+
+
+<p class="wp-block-paragraph">The underlying need is remarkably consistent: technology should help people feel more connected to the people they’re learning with, not less.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Using technology to increase connection in online education</strong></h3>
+
+
+
+<p class="wp-block-paragraph">AI is changing education quickly, and technology will continue to play a larger role in how courses are created, delivered and experienced.</p>
+
+
+
+<p class="wp-block-paragraph">But more technology doesn’t have to mean less humanity.</p>
+
+
+
+<p class="wp-block-paragraph">As Erin Carr said:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“We want the technology to increase connection, not replace it.”</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">That may be one of our favourite takeaways from BigBlueButton World this year.</p>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton has always been built around the needs of educators and learners. The conversations at BigBlueButton World were a reminder that the most meaningful technology often isn’t the technology people notice most.</p>
+
+
+
+<p class="wp-block-paragraph">It’s the technology that gives teachers more ways to teach, learners more ways to participate, and everyone more opportunities to connect.</p>
+
+
+
+<p class="wp-block-paragraph">If you teach online, discover how other educators are building stronger connections with students and creating more meaningful learning experiences.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Watch BigBlueButton World 2026</strong></h3>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="BigBlueButton World 2026 Conference: Full Playlist" width="800" height="450" src="https://www.youtube.com/embed/videoseries?list=PLaCQssTOVa-0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Explore the sessions and hear how educators around the world are using BigBlueButton to create more engaging, connected learning experiences.</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2026-why-virtual-classrooms-matter-for-online-learning/">BigBlueButton World 2026: Why virtual classrooms matter for online learning</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>The 22nd BigBlueButton Developer Summit is a wrap!</title>
+		<link>https://bigbluebutton.org/articles/22nd-bigbluebutton-developer-summit/</link>
+		
+		<dc:creator><![CDATA[Ella Gair]]></dc:creator>
+		<pubDate>Tue, 30 Dec 2025 17:39:54 +0000</pubDate>
+				<category><![CDATA[All]]></category>
+		<category><![CDATA[BigBlueButton Dev]]></category>
+		<category><![CDATA[Conferences]]></category>
+		<category><![CDATA[Developer Summit]]></category>
+		<category><![CDATA[Summit]]></category>
+		<category><![CDATA[Updates]]></category>
+		<category><![CDATA[BigBlueButton]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[conferences]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=24047</guid>
+
+					<description><![CDATA[<p>Graciously hosted by the University of Vienna, over 20 core developers from countries such as Brazil, Canada, Germany, and Austria converged to advance the BigBlueButton project. BigBlueButton began in 2007 at Carleton University in Canada with an ambitious goal: to build the world’s most effective virtual classroom measured in learning outcomes.&#160; During the COVID-19 pandemic, [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/22nd-bigbluebutton-developer-summit/">The 22nd BigBlueButton Developer Summit is a wrap!</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="BigBlueButton Developer Summit 2025" width="800" height="450" src="https://www.youtube.com/embed/N-g3--B1ooI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Graciously hosted by the University of Vienna, over 20 core developers from countries such as Brazil, Canada, Germany, and Austria converged to advance the BigBlueButton project.</p>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton began in 2007 at Carleton University in Canada with an ambitious goal: to build the world’s most effective virtual classroom measured in learning outcomes.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">During the COVID-19 pandemic, BigBlueButton’s usage exploded across the world. It became a core part of national and institutional infrastructure, including widespread use by German universities, the French government, and resulted in deep integrations with the world’s two most widely used learning management systems: Canvas and Moodle.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>BigBlueButton is now the default virtual classroom for a significant portion of the world’s educational ecosystem.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Since those early days, BigBlueButton has continued to evolve. Its core capabilities now rival those of proprietary video-conferencing platforms, expanding adoption beyond education into corporate and government environments. With the release of BigBlueButton 3.0, a new plug-in architecture transforms BigBlueButton from a product to a platform (which we build upon during this developer summit).</p>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>BigBlueButton Developer Summit #22</strong></h2>
+
+
+
+<p class="wp-block-paragraph">We focused on three themes for this conference: Improving Learning, Improving Collaboration, and Improving the Core. Whether you&#8217;re interested in pedagogy, infrastructure optimization, or plugin development, there&#8217;s a session for you.</p>
+
+
+
+<figure class="wp-block-image size-full"><img fetchpriority="high" decoding="async" width="4032" height="3024" src="https://bigbluebutton.org/wp-content/uploads/2025/12/IMG_1310-1.jpeg" alt="Developers collaborating at the BigBlueButton 22nd Developer Summit." class="wp-image-24060" style="aspect-ratio:16/9;object-fit:cover"/><figcaption class="wp-element-caption">Deep collaboration at the Summit.</figcaption></figure>
+
+
+
+<div style="height:11px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading"><strong>Theme: Improving Collaboration</strong></h3>
+
+
+
+<p class="wp-block-paragraph">As BigBlueButton’s use expands outside the classroom, we want to improve the capabilities for facilitating collaboration.&nbsp; Fewer mouse clicks, more time collaborating.</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Smart Layout</strong>: Ramón Souza explored having BigBlueButton automatically update the layout for students when the teacher shows/hides the presentation area.</li>
+
+
+
+<li><strong>Reducing time to try BigBlueButton</strong>: Ahmad Faraht explored modifying GreenLight to allow users to join without logging in, paired with a Google Calendar plugin for scheduling.</li>
+
+
+
+<li><strong>Persistent Sessions</strong>: Daniel Schreiber prototyped enabling the shared notes to persist across sessions.</li>
+
+
+
+<li><strong>Multiple Screen sharing</strong>: Tainan Felipe explored enabling multiple students to share their screen, including giving the moderator the ability to “peek” at the screen shares without shifting their focus on the presentation.</li>
+</ul>
+
+
+
+<div style="height:15px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading"><strong>Theme: Improving the Core</strong></h3>
+
+
+
+<p class="wp-block-paragraph">As BigBlueButton becomes more of a platform, we want the core to be solid.&nbsp;&nbsp;</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Optimizing communication</strong>: Gustavo Trott did a deep dive into investigating some slowness of the client and how it relates to HTTP1/1.1 and HTTP/2.0 settings on the BigBlueButton server.</li>
+
+
+
+<li><strong>Reducing memory footprint</strong>: Tiago Jacobs rebuilt Hasura from source to better instrument it and investigate why it was holding onto memory under particular circumstances.</li>
+
+
+
+<li><strong>Audio Improvements</strong>: Klaus Scheuermann, an audio engineer, worked on creating a web-assembly component that builds upon a WASM module from the popular <a href="https://github.com/xiph/rnnoise">RNNoise project</a>. The result was some great improvements for background noise removal and auto leveling.</li>
+
+
+
+<li><strong>Arm support</strong>: Timo Nogueira Brockmeyer and Samuel Weirich took on the challenge of getting a dockerized version of BigBlueButton running on an ARM-based Mac. They succeeded, leading to a very satisfying moment where they showed a live demo at the end of their presentation.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">It was another successful summit!&nbsp;Many of us were impressed with how far we were able to progress in a week of intense effort. We learned a lot, advanced the project, and had some really good meals together.</p>
+
+
+
+<p class="wp-block-paragraph">We invite you to watch any presentations from the 22nd BigBlueButton Developer Summit which will shape BigBlueButton&#8217;s next release.</p>
+
+
+
+<div style="height:21px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="22nd BigBlueButton Developer Summit, November 2025" width="800" height="450" src="https://www.youtube.com/embed/videoseries?list=PLeSl48Y1rgh8szSJOUcAhOetpNYQZdwHx" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">View the full playlist here: <a href="https://www.youtube.com/watch?v=uofPdF73k8w&amp;list=PLeSl48Y1rgh8szSJOUcAhOetpNYQZdwHx ">https://www.youtube.com/watch?v=uofPdF73k8w&amp;list=PLeSl48Y1rgh8szSJOUcAhOetpNYQZdwHx</a></p>
+
+
+
+<div style="height:30px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+
+
+
+<h3 class="wp-block-heading"><strong>Commercial Support</strong></h3>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton remains fully open source and is the default virtual classroom for Moodle and Canvas.</p>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton is a platform you can install locally with commercial support. This option makes it especially compelling for organizations that prioritize data privacy, regulatory compliance, and digital sovereignty.</p>
+
+
+
+<p class="wp-block-paragraph">If you’re looking for SaaS hosting of BigBlueButton and commercial support, check out the companies at: <a href="https://bigbluebutton.org/hosting/">https://bigbluebutton.org/hosting/</a></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://bigbluebutton.org/articles/22nd-bigbluebutton-developer-summit/">The 22nd BigBlueButton Developer Summit is a wrap!</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>BigBlueButton World 2025 Recap</title>
+		<link>https://bigbluebutton.org/articles/bigbluebutton-world-2025-recap/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Wed, 13 Aug 2025 20:32:43 +0000</pubDate>
+				<category><![CDATA[BigBlueButton Dev]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[Conferences]]></category>
+		<category><![CDATA[Events]]></category>
+		<category><![CDATA[K-12]]></category>
+		<category><![CDATA[BigBlueButton]]></category>
+		<category><![CDATA[BigBlueButtonWorld]]></category>
+		<category><![CDATA[conferences]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23893</guid>
+
+					<description><![CDATA[<p>With 19 presentations given, BigBlueButton World 2025 is a wrap! This was our fifth year of conference which attracted nearly 600 participants to watch and give feedback to developers, administrators, and educators who shared their experiences building, supporting, and teaching with BigBlueButton. The pace of innovation and adoption of BigBlueButton is accelerating, especially due to [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2025-recap/">BigBlueButton World 2025 Recap</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading has-medium-font-size"><strong>With 19 presentations given, BigBlueButton World 2025 is a wrap!</strong></h2>
+
+
+
+<p class="wp-block-paragraph">This was our fifth year of conference which attracted nearly 600 participants to watch and give feedback to developers, administrators, and educators who shared their experiences building, supporting, and teaching with BigBlueButton.</p>
+
+
+
+<p class="wp-block-paragraph">The pace of innovation and adoption of BigBlueButton is accelerating, especially due to the recent BigBlueButton 3.0 release which added a new plug-in architecture that enables developers to extend BigBlueButton without modifying the core.</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading"><strong>For technical presentations, highlights included</strong>:</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Steve Ruiz</strong>, founder of <strong><a href="https://www.tldraw.com/" target="_blank" rel="noreferrer noopener nofollow">tldraw</a></strong>, share the upcoming improvements in their excellent whiteboard,</li>
+
+
+
+<li><strong>Samuel Weirich</strong> gave an overview of live streaming BigBlueButton sessions to handle very large audiences,</li>
+
+
+
+<li><strong>Tiago Jacobs</strong> and <strong>Guilherme Pereira Leme</strong> expanded on the latest developments in BigBlueButton’s plugin architecture, and&nbsp;</li>
+
+
+
+<li><strong>Bruno Guilherme Valentini</strong> and <strong>Lucas Zawacki </strong>looked ahead at the new user experience in the next version of BigBlueButton.&nbsp;&nbsp;</li>
+</ul>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading"><strong>For educational presentations, highlights included:</strong></h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Jack Child</strong> shared how <strong><a href="https://www.minervavirtual.com/" target="_blank" rel="noreferrer noopener nofollow">Minverva Virtual Academy</a></strong> is using BigBlueButton to provide award winning on-line education,</li>
+
+
+
+<li><strong>Cynthia Gonzalez Lopez</strong> shared how <strong><a href="https://schoolonwheels.org/">School on</a><a href="https://schoolonwheels.org/" target="_blank" rel="noreferrer noopener nofollow"> </a><a href="https://schoolonwheels.org/">Wheels</a></strong> uses BigBlueButton to connect children with no fixed address in Southern California with tutors,</li>
+
+
+
+<li><strong>Paul Chillingworth</strong> shared how <strong><a href="https://mei.org.uk/" target="_blank" rel="noreferrer noopener nofollow">Mathematics in Education and Industry</a></strong>, a UK-based not-for-profit, uses BigBlueButton to teach mathematics online, and</li>
+
+
+
+<li><strong>Dr. Laurie Jones Curtis</strong> shared key learnings from her over 40 years experience teaching in the physical and virtual classes.&nbsp;&nbsp;</li>
+</ul>
+
+
+
+<div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading has-medium-font-size"><strong>Here are all the presentations from the sessions:</strong></h2>
+
+
+
+<p class="has-small-font-size wp-block-paragraph">The full playlist is <a href="https://www.youtube.com/playlist?list=PLeSl48Y1rgh83s8_BO9DZ-qMTM_R3LuJ5" target="_blank" rel="noreferrer noopener">available here</a>.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<h3 class="wp-block-heading has-text-color has-link-color has-large-font-size wp-elements-4" style="color:#0f4d9d"><strong>Day 1</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><strong>The Future of BigBlueButton in the Age of AI</strong><br>Fred Dixon, CEO of Blindside Networks and co-founder of BigBlueButton</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Inactive Participants &#8211; Activate or Accept</strong><br>Stephanie Schmidt, Activate Learning</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A Decade Transforming Education in Brazil based on BigBlueButton</strong><br>Wescley Patrick, Brazilian National Research and Education Network (RNP)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Using Moodle and BigBlueButton to deliver a national online programme in England</strong><br>Paul Chillingworth, Mathematics in Education and Industry</p>
+
+
+
+<p class="wp-block-paragraph"><strong>School on Wheels</strong><br>Cynthia Gonzalez Lopez, Senior Volunteer Engagement Coordinator, School on Wheels</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Active Learning Techniques &#8211; Jigsaw and Mind Maps</strong><br>Jeniah Jones, Florida State College at Jacksonville</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading has-text-color has-link-color has-large-font-size wp-elements-5" style="color:#0f4d9d"><strong>Day 2</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><strong>What&#8217;s new with tldraw</strong><br>Steve Ruiz, Founder tldraw</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Scalable live streaming for BigBlueButton</strong><br>Samuel Weirich, Lecturer at Technische Hochschule Mittelhessen – University of Applied Sciences and lead manager for PILOS</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Warnings and Strategies &#8211; Understanding and Harnessing AI</strong><br>Jon Fila, author and award-winning educator</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Under the hood of BBB 3.1 &#8211; From Design to Implementation</strong><br>Bruno Guilherme Valentini and Lucas Zawacki, Mconf</p>
+
+
+
+<p class="wp-block-paragraph"><strong>BigBlueButton Plugin Architecture Current Landscape and Roadmap</strong><br>Tiago Jacobs and Guilherme Pereira Leme, iMDT</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Unlocking BigBlueButton in Moodle &#8211; Plugin Essentials, Subplugins, and Smart Extensions</strong><br>Jesus Federico and Shamiso Jaravaza, Blindside Networks</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Minerva Virtual Academy &#8211; Effective Online Learning</strong><br>Jack Child, Assistant Vice Principal for Teaching and Learning at Minerva Virtual Academy</p>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h3 class="wp-block-heading has-text-color has-link-color has-large-font-size wp-elements-6" style="color:#0f4d9d"><strong>Day 3</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><strong>A Mission with a Mouse &#8211; How We Built an Online Spanish School for Kids</strong><br>Alexis Fishbaugh, founded Kids&#8217; Club Spanish School</p>
+
+
+
+<p class="wp-block-paragraph"><strong>BigBlueButton Plugins in Action A Tour of Existing BigBlueButton Plugins</strong><br>Tiago Jacobs and Guilherme Pereira Leme, Mconf</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Hybrid Setups with BigBlueButton</strong><br>Timo Nogueira Brockmeyer, Osnabrück University</p>
+
+
+
+<p class="wp-block-paragraph"><strong>[matrix] element extension for starting BBB meetings</strong><br>Lisa Kostrzewa and Martin Klampfer, fairkom.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Whiteboard Vision</strong><br>Kert Browne, Blindside Networks</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What Virtual Learning Taught Me About Assumptions, Connection, and Tone</strong><br>Dr. Laurie Jones Curtis, lifelong educator&nbsp;</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading has-medium-font-size"><strong>Summary</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Looking back, this year’s conference was a snapshot of communities&#8217; work to continually advance BigBlueButton, and of how educational organizations are using BigBlueButton to provide world-class online classes that improve learning outcomes for every student.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">We believe as access to education increases, more students will leverage online learning, whether in formal education or part of their life-long learning.</p>
+
+
+
+<p class="wp-block-paragraph">We believe every student has the right to quality online education.&nbsp; We believe every educator deserves the best platform to deliver it. That’s why we built BigBlueButton.</p>
+
+
+
+<p class="wp-block-paragraph">The full playlist is <a href="https://www.youtube.com/playlist?list=PLeSl48Y1rgh83s8_BO9DZ-qMTM_R3LuJ5" target="_blank" rel="noreferrer noopener">available here</a>.</p>
+</div>
+</div>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2025-recap/">BigBlueButton World 2025 Recap</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>BigBlueButton competes at Paris HackDays</title>
+		<link>https://bigbluebutton.org/articles/bigbluebutton-competes-at-paris-hackdays/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Mon, 09 Jun 2025 20:17:48 +0000</pubDate>
+				<category><![CDATA[BigBlueButton Dev]]></category>
+		<category><![CDATA[K-12]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23791</guid>
+
+					<description><![CDATA[<p>The BigBlueButton team &#8211; represented by Blindside Networks, iMDT, and Mconf &#8211; participated in Paris HackDays, an open invitation by Direction Interministérielle du Numérique (DINUM), the Interministerial Directorate for Digital Affairs within the French government. Today, DINUM offers La Suite, an integrated suite of open source tools that help governments be more efficient and work [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-competes-at-paris-hackdays/">BigBlueButton competes at Paris HackDays</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">The <a href="https://bigbluebutton.org/">BigBlueButton</a> team &#8211; represented by Blindside Networks, iMDT, and Mconf &#8211; participated in <a href="https://hackdays.numerique.gouv.fr/" target="_blank" rel="noreferrer noopener">Paris HackDays</a>, an open invitation by <a href="https://www.numerique.gouv.fr/" target="_blank" rel="noreferrer noopener">Direction Interministérielle du Numérique</a> (DINUM), the Interministerial Directorate for Digital Affairs within the French government.</p>
+
+
+
+<p class="wp-block-paragraph">Today, DINUM offers <em>La Suite</em>, an integrated suite of open source tools that help governments be more efficient and work towards achieving digital sovereignty. One of these tools is docs, a Notion-like clone that recently reached number one on Hacker News.</p>
+
+
+
+<p class="wp-block-paragraph">The HackDays was an invitation for open source projects to come together and improve these tools for the French Government, and by extension, all European countries.</p>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton has a special place within the French Government as the<a href="https://blindsidenetworks.com/french-ministry/" target="_blank" rel="noreferrer noopener"> official State Webinar system</a>.  </p>
+
+
+
+<p class="wp-block-paragraph">We of course attended!</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="974" height="469" src="https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-team-at-hack.jpg" alt="BigBlueButton Team at Paris HackDays 2025" class="wp-image-23795" srcset="https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-team-at-hack.jpg 974w, https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-team-at-hack-300x144.jpg 300w, https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-team-at-hack-768x370.jpg 768w" sizes="(max-width: 974px) 100vw, 974px" /></figure>
+
+
+
+<p class="has-text-align-center has-small-font-size wp-block-paragraph">Picture of the BigBlueButton team with Stéphanie Schaer, Directrice interministérielle du numérique (yellow lanyard).&nbsp; Left to right, the BigBlueButton team members were Tiago Jacobs (iMDT), Lucas Zawacki (Mconf), Julia Rathke (Mconf), Guilherme Leme (iMDT), Gustavo Trott (iMDT), and Fred Dixon (Blindside Networks).</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>The Problem</strong></h2>
+
+
+
+<p class="wp-block-paragraph">For every webinar meeting within the French Government, the problem is capturing, summarizing, and re-using this content from the session.</p>
+
+
+
+<p class="wp-block-paragraph">Common questions include</p>
+
+
+
+<ul class="wp-block-list">
+<li><em>Where can I find the attendance list and voting results?</em></li>
+
+
+
+<li><em>What were the key outcomes?</em></li>
+
+
+
+<li><em>What are the next steps?</em></li>
+</ul>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">As meetings are recorded, the organizer could manually extract the audio, run it through speech-to-text, and use the text with AI to summarize the meeting minutes into a shared document (or email out) for further collaboration, perhaps to better prepare for the next meeting.</p>
+
+
+
+<p class="wp-block-paragraph">We thought we could do better.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>The Solution</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Our idea was to embed docs into BigBlueButton and use AI to summarize the meetings.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">First, we broke the problem down into four steps</p>
+
+
+
+<ol class="wp-block-list">
+<li>We extended the BigBlueButton API so it would also create a new docs document for each meetingID. Since docs doesn’t provide such an API, we used playwright to login to docs, create a new document, and return the URL. That was definitely a hack, but it worked!</li>
+
+
+
+<li>We embedded docs both in a panel and main area in BigBlueButton 3.0 (more on that below).</li>
+
+
+
+<li>We created a new recording format called transcript that both called Albert, DINUM’s internal AI to do speech-to-text and create a summary of the meeting (key points and action items).</li>
+
+
+
+<li>We appended this to the corresponding docs document</li>
+</ol>
+
+
+
+<div style="height:20px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">Here’s the result in a 1:30 minute video we did for the final pitch on Day 3.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="Paris HackDays submission by BigBlueButton Team" width="800" height="600" src="https://www.youtube.com/embed/vLZEHoJC9mM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>We placed in the top 10!</strong></h2>
+
+
+
+<p class="wp-block-paragraph">From a field of 300 developers, there were 53 projects submitted for judging in the competition.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">We made the cutoff for the top 10 and presented on Day 3 to the jury of representatives from Germany, France, and the Netherlands.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">While we ultimately didn’t place in the top 3, everyone was impressed with our accomplishments.</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;The quality of submissions for the first annual Paris HackDays was amazing. The French Government has been building out a suite of open source applications, called La Suite, to make collaboration more efficient and strengthen digital sovereignty. Today, we use BigBlueButton as our state webinar system and recently created La Suite Docs, a notion-like product for simple, secure, and effective note taking and collaboration,” says Samuel Paccoud, Chef de Pôle Suite Numérique.</p>
+
+
+
+<p class="wp-block-paragraph">“At Paris HackDays, the BigBlueButton team demonstrated a seamless integration of Docs into BigBlueButton, as well as an AI generated summary of the meeting automatically uploaded to Docs, for increasing the efficiency of collaboration of every webinar within the government.”</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>Embedding docs into BigBlueButton</strong></h2>
+
+
+
+<p class="wp-block-paragraph">How were we able to achieve this integration in two days?&nbsp; (Actually, the days were from 9:00 am to 11:30 PM, so it felt more like four days :-).</p>
+
+
+
+<p class="wp-block-paragraph">It was possible because of <a href="https://docs.bigbluebutton.org/new-features/">BigBlueButton 3.0</a> and its new <a href="https://youtu.be/YRkQB6MJllI?si=bQZjEv_ahJRNTXUe" target="_blank" rel="noreferrer noopener">plug-in architecture</a>. We created a plugin that embedded docs, via an iFrame, into either the left panel or the main presentation area.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-full is-resized"><img decoding="async" width="1246" height="986" src="https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-docs.jpg" alt="docs running in a panel" class="wp-image-23796" style="width:600px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-docs.jpg 1246w, https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-docs-300x237.jpg 300w, https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-docs-1024x810.jpg 1024w, https://bigbluebutton.org/wp-content/uploads/2025/06/bbb-docs-768x608.jpg 768w" sizes="(max-width: 1246px) 100vw, 1246px" /></figure>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">This project enabled us to showcase the ability for BigBlueButton 3.0 to move from an application to a platform.</p>
+
+
+
+<p class="wp-block-paragraph">Like <a href="https://youtu.be/0bjJ6bWGrxw?si=bGvShlB3C2v8ihaI" target="_blank" rel="noreferrer noopener">Moodle</a>, developers can extend BigBlueButton 3.0 with their own plugins.  This brings modularity to BigBlueButton where it can be extended and enhanced without modifying the core product.</p>
+
+
+
+<p class="wp-block-paragraph">This also accelerates innovation as both plugins and the core can develop in parallel.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>Creating the AI Summary</strong></h2>
+
+
+
+<p class="wp-block-paragraph">BigBlueButton already has a modular recording processing system that supports the creation of multiple recording formats.</p>
+
+
+
+<p class="wp-block-paragraph">For the Paris HackDays, we created a new recording format called <em>transcript</em>.</p>
+
+
+
+<p class="wp-block-paragraph">When transcript processes the captured data from the webinar, it calls Albert, DINUM’s internal LLM, twice.&nbsp; The first time to do a speech-to-text of the meeting.&nbsp; The second time to summarize that text into key points and action items from the meeting.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="952" height="1316" src="https://bigbluebutton.org/wp-content/uploads/2025/06/AI-summary.jpg" alt="AI Summary" class="wp-image-23797" style="width:600px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/06/AI-summary.jpg 952w, https://bigbluebutton.org/wp-content/uploads/2025/06/AI-summary-217x300.jpg 217w, https://bigbluebutton.org/wp-content/uploads/2025/06/AI-summary-741x1024.jpg 741w, https://bigbluebutton.org/wp-content/uploads/2025/06/AI-summary-768x1062.jpg 768w" sizes="(max-width: 952px) 100vw, 952px" /></figure>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">As a new recording format, it would also automatically appear to users within B3Desk, the open source front-end that DINUM provides to all government employees.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-image aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="1024" height="374" src="https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup-1024x374.jpg" alt="Docs Mockup" class="wp-image-23798" style="width:600px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup-1024x374.jpg 1024w, https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup-300x110.jpg 300w, https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup-768x281.jpg 768w, https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup-1536x561.jpg 1536w, https://bigbluebutton.org/wp-content/uploads/2025/06/docs-mockup.jpg 1588w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<p class="wp-block-paragraph">Here is a mockup of how the Docs link would appear in B3Desk, ready for the organizer to access the AI generated summary for further collaboration and subsequent meetings.</p>
+
+
+
+<div style="height:40px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>For more information</strong></h2>
+
+
+
+<p class="wp-block-paragraph">The purpose of our attending Paris HackDays was to support how the open source community can help Europe accelerate towards digital sovereignty.</p>
+
+
+
+<p class="wp-block-paragraph">We believe the integration with docs would make the French government more efficient as well (they held over 151k sessions in the last 12 months).</p>
+
+
+
+<p class="wp-block-paragraph">Interested in learning more?&nbsp; Contact us at <a href="https://bigbluebutton.org/commercial-support/">commercial support</a> to learn more about how BigBlueButton could benefit your government or organization.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">We are ready to help.</p>
+
+
+
+<p class="wp-block-paragraph">(Or invite us to your hack days and we may just show up :-).</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-competes-at-paris-hackdays/">BigBlueButton competes at Paris HackDays</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Inside BigBlueButton’s Evolution: Developer Summit Highlights &#038; What’s New in 3.0+</title>
+		<link>https://bigbluebutton.org/articles/inside-bigbluebuttons-evolution-developer-summit-highlights-whats-new-in-3-0/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Tue, 03 Jun 2025 16:53:15 +0000</pubDate>
+				<category><![CDATA[BigBlueButton Dev]]></category>
+		<category><![CDATA[K-12]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23757</guid>
+
+					<description><![CDATA[<p>The pace of development in BigBlueButton is accelerating. Today, BigBlueButton has&#160; 150+  developers who have contributed 5 or more merged pull requests, and are localized into over 65 languages, and  Major learning management systems, including Moodle, Instructure (Canvas), PowerSchool (Schoology), and Jenzabar (eLearning) have embedded it into their core products. Together, these integrations cover more [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/inside-bigbluebuttons-evolution-developer-summit-highlights-whats-new-in-3-0/">Inside BigBlueButton’s Evolution: Developer Summit Highlights &#038; What’s New in 3.0+</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+
+
+<p class="wp-block-paragraph">The pace of development in BigBlueButton is accelerating.</p>
+
+
+<p class="wp-block-paragraph">Today, BigBlueButton has&nbsp;</p>
+
+
+<ul class="wp-block-list">
+<li>150+  developers who have contributed 5 or more merged pull requests, and</li>
+
+
+<li>are localized into over 65 languages, and </li>
+
+
+<li>Major learning management systems, including Moodle, Instructure (Canvas), PowerSchool (Schoology), and Jenzabar (eLearning) have embedded it into their core products. Together, these integrations cover more than 75% of the world&#8217;s learning management systems for K-12 and higher education.</li>
+</ul>
+
+
+
+
+<p class="wp-block-paragraph">The project recently completed two BigBlueButton Developer Summits, Dev20 in Berlin, Germany (Dec 2024) and Dev21 in Porto Alegre, Brazil (April, 2025), bringing together the global BigBlueButton community to accelerate development.</p>
+
+
+<p class="wp-block-paragraph">Below are the <strong>four key themes</strong> from the past two developer summits that give insight into our path towards building the world&#8217;s most effective virtual classroom.</p>
+
+
+
+
+<h3 class="wp-block-heading"><strong>1. Transformation from Product to Platform</strong></h3>
+
+
+<blockquote class="is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><em>&#8220;The addition of plugins moves BigBlueButton from a product to a </em><strong><em>platform,</em></strong><em> and when you think of a platform, you want a </em><strong><em>solid foundation that is modular and extensible.</em></strong><em>&#8221; </em><em><br></em><em>&#8211; Fred Dixon,</em><a href="https://youtu.be/atPxlj6bHIc?si=TIAiOx1zw5VD7NZQ"><em> </em><em>Keynote for Dev20</em></a></p>
+</blockquote>
+
+
+<p class="wp-block-paragraph">A central and foundational theme is the significant shift of the BigBlueButton project from primarily a virtual classroom <em>product</em> to a more versatile and extensible <em>platform</em>.</p>
+
+
+<p class="wp-block-paragraph">The latest version of BigBlueButton 3.0, released on February 28, 2025, now includes a plugin architecture designed to lower the barriers for developers, companies, and the global community to <strong>extend BigBlueButton’s functionality without modifying the core (</strong>see<a href="https://docs.bigbluebutton.org/plugins/"> new plugin SDK</a>).</p>
+
+
+<p class="wp-block-paragraph">For example, BigBlueButton 2.7 had built-in transcription based on the live captions.&nbsp; In 3.0, this is now a plugin that enables the project to quickly and easily provide the expected functionality (such as downloads) of a live transcription.</p>
+
+
+
+
+<figure><img decoding="async" src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcP-IJp-WIvBAlkst-E2exVIWMCCFrxcfQr1K2FYZ2wlvEzdQndkUfuaEjzUNip75h_blRsHzO-C_8ArqmfqYCOY2mEiviWJHBgZn294mZ0m11_6wk2sG_nEW-8GnqXJWAhG_MDQA?key=3dcgH3HDiEEUY9liyw7aGA" alt=""/></figure>
+
+
+
+
+<h3 class="wp-block-heading"><strong>2. Significant Under-the-Hood Overhaul for Performance and Scalability</strong></h3>
+
+
+<blockquote class="is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“You can see the number of users increasing to 700” &#8211; <em>Daniel Schrieber,</em><a href="https://youtu.be/EXa_5A8HvfY?si=KhC4bVixUpyQPIJA"><em> </em><em>Stress Testing BigBlueButton</em></a></p>
+</blockquote>
+
+
+<p class="wp-block-paragraph">We made some big investments in the core of BigBlueButton. The first was rewriting the client-server integration and replacing older components (MongoDB and Meteor) with <strong>Hasura</strong> and Postgress (using GraphQL) for improved scalability. The second was improving the audio and video quality, especially for lower bandwidth connections, by moving away from FreeSWITCH and MediaSoup towards <strong>LiveKit</strong>.</p>
+
+
+
+
+<h3 class="wp-block-heading"><strong>3. Redesign of the User Experience (UI/UX)</strong></h3>
+
+
+<blockquote class="is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">&#8220;A lot of the updates that we’ve done so far have been through the findings that we received from the user experience studies&#8221; &#8211; <em>Júlia Rathke and Tyler Copeland,</em><a href="https://youtu.be/zU_CE20-16s?si=m5_PmC2j-E2q2KWH"><em> </em><em>New UI Improvements and Refinements</em></a></p>
+</blockquote>
+
+
+<p class="wp-block-paragraph">A multi-year effort continues to completely redesign the BigBlueButton interface, informed by extensive research and user testing. This aims for a more modern, intuitive, and consistent user experience. The results of this will be visible in BigBlueButton 3.1, which had its first beta in April 2025.</p>
+
+
+<p class="wp-block-paragraph">You may see us make a big splash about the upcoming release of 3.1 later this year with the tagline “Welcome to the post-Covid19 BigBlueButton.”</p>
+
+
+
+
+<h3 class="wp-block-heading"><strong>4. Deep Commitment to Active Learning and Pedagogical Tools</strong></h3>
+
+
+<blockquote class="is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“So now if the teacher wants to make any corrections, they can just put a check mark [next to the student’s whiteboard] and it becomes a two-way collaboration between the teacher and that student.” &#8211; Kert Browne,<a href="https://youtu.be/-xEsDxvk744?si=M-5HajzWOUUZF7Vo"> Whiteboard Vision</a></p>
+</blockquote>
+
+
+<p class="wp-block-paragraph">The project remains fundamentally focused on promoting <strong>active learning</strong> and feedback to increase learning outcomes, distinguishing it from passive video conferencing tools (passive learning has very poor learning outcomes compared to active learning).</p>
+
+
+<p class="wp-block-paragraph">BigBlueButton offers <strong>built-in tools for active learning</strong> (like whiteboards, polling, breakout rooms) and <strong>live analytics</strong> (via the Learning Analytics Dashboard) to ensure every student learns.</p>
+
+
+<p class="wp-block-paragraph">One project within BigBlueButton we continue to advance towards is “Whiteboard Vision,” the ability for the educator to give each learner their own whiteboard, along with a birds-eye view to see who may be struggling and give them feedback when it matters most: in the moment.</p>
+
+
+
+
+<h3 class="wp-block-heading"><strong>Playlists for Dev20 and Dev21</strong></h3>
+
+
+<p class="wp-block-paragraph">To check out more videos from the summits, here are the playlists for both summits.</p>
+
+
+<p class="wp-block-paragraph"><a href="https://www.youtube.com/playlist?list=PLeSl48Y1rgh9UTHbcHjHavUmmXiq4KCBq">21st BigBlueButton Developer Summit</a> (14 videos)</p>
+
+
+<p class="wp-block-paragraph"><a href="https://www.youtube.com/playlist?list=PLeSl48Y1rgh-NSdsTMZfQyLar7-p4m2Vn">20th BigBlueButton Developer Summit</a> (6 videos)</p>
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://bigbluebutton.org/articles/inside-bigbluebuttons-evolution-developer-summit-highlights-whats-new-in-3-0/">Inside BigBlueButton’s Evolution: Developer Summit Highlights &#038; What’s New in 3.0+</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>BigBlueButton 3.0: Elevating Virtual Classroom Engagement</title>
+		<link>https://bigbluebutton.org/articles/bigbluebutton-3-0-elevating-virtual-classroom-engagement/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Tue, 11 Mar 2025 14:34:14 +0000</pubDate>
+				<category><![CDATA[BigBlueButton Release]]></category>
+		<category><![CDATA[Updates]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23611</guid>
+
+					<description><![CDATA[<p>We&#8217;re excited to announce the new release of BigBlueButton 3.0, our latest update designed specifically to enhance teaching and learning in virtual classrooms. Building on our pedagogical foundation of providing the educator with built-in tools for active learning and live analytics to ensure every student learns, we made BigBlueButton intuitive, responsive, and effective for both [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-3-0-elevating-virtual-classroom-engagement/">BigBlueButton 3.0: Elevating Virtual Classroom Engagement</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">We&#8217;re excited to announce the new release of <strong>BigBlueButton 3.0</strong>, our latest update designed specifically to enhance teaching and learning in virtual classrooms.<br><br>Building on our pedagogical foundation of providing the educator with built-in tools for active learning and live analytics to ensure every student learns, we made BigBlueButton intuitive, responsive, and effective for both teacher and students.</p>
+
+
+
+<p class="wp-block-paragraph">This release introduces five new capabilities:</p>
+
+
+
+<div style="height:43px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div class="wp-block-group is-content-justification-left is-nowrap is-layout-flex wp-container-core-group-is-layout-a1b15d37 wp-block-group-is-layout-flex">
+<h2 class="wp-block-heading"><strong>1. New chat features: edit, delete, emojis and reply</strong></h2>
+</div>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="646" height="290" src="https://bigbluebutton.org/wp-content/uploads/2025/03/bbb-thread-replies-1.png" alt="BBB 3.0 edit, delete, emojis, and reply feature" class="wp-image-23595" style="width:350px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/03/bbb-thread-replies-1.png 646w, https://bigbluebutton.org/wp-content/uploads/2025/03/bbb-thread-replies-1-300x135.png 300w" sizes="(max-width: 646px) 100vw, 646px" /></figure>
+
+
+
+<div class="wp-block-group is-content-justification-left is-nowrap is-layout-flex wp-container-core-group-is-layout-a1b15d37 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">The new chat features in BigBlueButton 3.0 provide instructors with greater control and flexibility:</p>
+</div>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Threaded Replies</strong>: Anyone can reply to a message, which increases the engagement of chat.&nbsp;</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Edit and Delete Messages</strong>: All users can now edit or delete their own chat messages.&nbsp; Educators can delete any message, allowing for more precise moderation without clearing the entire chat history.</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Emoji Reactions</strong>: All users can add emoji reactions, providing immediate feedback and engagement signals.</li>
+</ul>
+
+
+
+<div style="height:43px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>2. New display of poll results as graphs</strong></h2>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="904" height="756" src="https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-poll-results-display2.png" alt="Poll Results example" class="wp-image-23589" style="width:500px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-poll-results-display2.png 904w, https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-poll-results-display2-300x251.png 300w, https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-poll-results-display2-768x642.png 768w" sizes="(max-width: 904px) 100vw, 904px" /></figure>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Poll results now appear as professional-looking graphs rather than text-based displays, making results clearer and more impactful. Cool.</p>
+</div>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>3. New whiteboard shapes and highlight tool</strong></h2>
+
+
+
+<p class="wp-block-paragraph">New shapes, checkboxes, and a highlight tool allow you to better annotate and emphasize content in your slides.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="362" height="566" src="https://bigbluebutton.org/wp-content/uploads/2025/03/new-bigbluebutton-highlight_tool.png" alt="BBB 3.0 New Highlight tool feature" class="wp-image-23592" style="width:200px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/03/new-bigbluebutton-highlight_tool.png 362w, https://bigbluebutton.org/wp-content/uploads/2025/03/new-bigbluebutton-highlight_tool-192x300.png 192w" sizes="(max-width: 362px) 100vw, 362px" /></figure>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"></div>
+</div>
+
+
+
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained"></div>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>4. New buttons: Raise hand and leave</strong></h2>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="636" height="222" src="https://bigbluebutton.org/wp-content/uploads/2025/03/raise-hand-button.png" alt="BBB 3.0 new raise hand tool" class="wp-image-23594" style="width:300px" srcset="https://bigbluebutton.org/wp-content/uploads/2025/03/raise-hand-button.png 636w, https://bigbluebutton.org/wp-content/uploads/2025/03/raise-hand-button-300x105.png 300w" sizes="(max-width: 636px) 100vw, 636px" /></figure>
+
+
+
+<p class="wp-block-paragraph">It should be easy to do common tasks – so now Raise Hand and Leave have their own buttons.</p>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<h2 class="wp-block-heading"><strong>5. Session information moved to the top</strong></h2>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="788" src="https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-session-details-screen-1024x788.png" alt="Session Details screenshot - BBB 3.0" class="wp-image-23590" srcset="https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-session-details-screen-1024x788.png 1024w, https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-session-details-screen-300x231.png 300w, https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-session-details-screen-768x591.png 768w, https://bigbluebutton.org/wp-content/uploads/2025/03/BBB-session-details-screen.png 1284w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+
+<p class="wp-block-paragraph">We’ve moved the welcome messages to the top so they don’t scroll away in the chat.&nbsp; Want to see details about the meeting (such as invite URLs if provided by the front-end), they are only a click aways.<br></p>
+
+
+
+<h2 class="wp-block-heading"><strong>Overview video</strong></h2>
+
+
+
+<p class="wp-block-paragraph">To get a 5m overview of these new features, check out this video: </p>
+
+
+
+<div style="height:25px" aria-hidden="true" class="wp-block-spacer"></div>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="BigBlueButton 3.0 Overview" width="800" height="600" src="https://www.youtube.com/embed/YRkQB6MJllI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-3-0-elevating-virtual-classroom-engagement/">BigBlueButton 3.0: Elevating Virtual Classroom Engagement</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>BigBlueButton World 2024 Recap</title>
+		<link>https://bigbluebutton.org/articles/bigbluebutton-world-2024-recap/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Thu, 22 Aug 2024 12:10:14 +0000</pubDate>
+				<category><![CDATA[BigBlueButton Dev]]></category>
+		<category><![CDATA[BigBlueUpdates]]></category>
+		<category><![CDATA[Higher Ed]]></category>
+		<category><![CDATA[K-12]]></category>
+		<category><![CDATA[Uncategorized]]></category>
+		<category><![CDATA[Updates]]></category>
+		<category><![CDATA[BigBlueButton]]></category>
+		<category><![CDATA[BigBlueButtonWorld]]></category>
+		<category><![CDATA[Community]]></category>
+		<category><![CDATA[conferences]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23364</guid>
+
+					<description><![CDATA[<p>BigBlueButtonWorld 2023 was a virtual global conference held from July 12th – July 14th, 2023.</p>
+<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2024-recap/">BigBlueButton World 2024 Recap</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="23364" class="elementor elementor-23364" data-elementor-post-type="post">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-72a71e3 animated-slow elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle elementor-invisible" data-id="72a71e3" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;,&quot;shape_divider_bottom&quot;:&quot;waves&quot;,&quot;shape_divider_bottom_negative&quot;:&quot;yes&quot;,&quot;animation&quot;:&quot;fadeIn&quot;}">
+							<div class="elementor-background-overlay"></div>
+						<div class="elementor-shape elementor-shape-bottom" aria-hidden="true" data-negative="true">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+	<path class="elementor-shape-fill" d="M790.5,93.1c-59.3-5.3-116.8-18-192.6-50c-29.6-12.7-76.9-31-100.5-35.9c-23.6-4.9-52.6-7.8-75.5-5.3
+	c-10.2,1.1-22.6,1.4-50.1,7.4c-27.2,6.3-58.2,16.6-79.4,24.7c-41.3,15.9-94.9,21.9-134,22.6C72,58.2,0,25.8,0,25.8V100h1000V65.3
+	c0,0-51.5,19.4-106.2,25.7C839.5,97,814.1,95.2,790.5,93.1z"/>
+</svg>		</div>
+					<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-eae1949" data-id="eae1949" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-9565cc8 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="9565cc8" data-element_type="section" data-e-type="section" data-settings="{&quot;animation&quot;:&quot;none&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-589e163" data-id="589e163" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-2ac4f62 elementor-widget elementor-widget-heading" data-id="2ac4f62" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">BigBlueButton World 2024 Recap</h1>				</div>
+				</div>
+				<div class="elementor-element elementor-element-86c0a2b elementor-widget elementor-widget-text-editor" data-id="86c0a2b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><strong>We held our annual BigBlueButton World 2024 conference in June where, over three days, our event brought together 700+ registrants and featured insightful discussions, ground-breaking innovations, and valuable networking opportunities for those who attended.</strong></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-cd18b5d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="cd18b5d" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-dd3b2f3" data-id="dd3b2f3" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-bcc97f9 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="bcc97f9" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-wider">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-8091c91" data-id="8091c91" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-dc46b03 elementor-widget elementor-widget-heading" data-id="dc46b03" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Day 1:</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-2904e29 elementor-widget elementor-widget-heading" data-id="2904e29" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Pedagogy First</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-5e375ae elementor-widget elementor-widget-text-editor" data-id="5e375ae" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>The first day centered around pedagogical advancements and innovations in BigBlueButton. Award-winning educator, Jon Fila, kicked off the conference with a presentation on leveraging AI to transform education, discussing both the challenges and successes of integrating AI tools into learning environments. Fred Dixon, our fearless leader and Co-founder of BigBlueButton Inc., followed with insights into the future of BigBlueButton, particularly focusing on the roadmap for BigBlueButton 3.0 and its enhanced capabilities.</p><p>The day also included sessions on the latest updates in the BigBlueButton Moodle integration, providing attendees with a comprehensive view of the platform&#8217;s developments.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-c30e4cf" data-id="c30e4cf" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-ce0289b elementor-widget elementor-widget-video" data-id="ce0289b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;youtube_url&quot;:&quot;https:\/\/youtu.be\/2f6bxy9YfYI?si=dc0-IKozks-_Ugcw&quot;,&quot;show_image_overlay&quot;:&quot;yes&quot;,&quot;image_overlay&quot;:{&quot;url&quot;:&quot;https:\/\/bigbluebutton.org\/wp-content\/uploads\/2024\/07\/1.jpg&quot;,&quot;id&quot;:23198,&quot;size&quot;:&quot;&quot;,&quot;alt&quot;:&quot;&quot;,&quot;source&quot;:&quot;library&quot;},&quot;video_type&quot;:&quot;youtube&quot;,&quot;controls&quot;:&quot;yes&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-wrapper elementor-open-inline">
+			<div class="elementor-video"></div>				<div class="elementor-custom-embed-image-overlay" style="background-image: url(https://bigbluebutton.org/wp-content/uploads/2024/07/1.jpg);">
+																<div class="elementor-custom-embed-play" role="button" aria-label="Play Video" tabindex="0">
+							<i aria-hidden="true" class="eicon-play"></i>						</div>
+									</div>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-e166307 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e166307" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d172a89" data-id="d172a89" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-622e42a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="622e42a" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-wider">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-49b775f" data-id="49b775f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-64c0987 elementor-widget elementor-widget-heading" data-id="64c0987" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Day 2:</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-dddd6be elementor-widget elementor-widget-heading" data-id="dddd6be" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Platform Innovations</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-c9f6b0b elementor-widget elementor-widget-text-editor" data-id="c9f6b0b" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Day 2 shifted to platform innovations, highlighted by a keynote from Martin Dougiamas, founder of, and current Head of Research for, Moodle. He spoke about the significance of open education technology, how it can best support teaching and learning in open and human ways, and its potential to foster a generation of online learning that can meet the<a style="font-family: var( --e-global-typography-text-font-family ), Montserrat; font-size: var( --e-global-typography-text-font-size ); font-weight: var( --e-global-typography-text-font-weight );" href="https://www.unesco.org/en/sdgs"> UN’s sustainable development goals</a></p><p>The day continued with discussions on hybrid teaching setups and the integration of LiveKit into BigBlueButton, showcasing the platform&#8217;s adaptability for both online and in-person classrooms.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-42f576a" data-id="42f576a" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-63f60fd elementor-widget elementor-widget-video" data-id="63f60fd" data-element_type="widget" data-e-type="widget" data-settings="{&quot;youtube_url&quot;:&quot;https:\/\/youtu.be\/JSbPFonlfBI?si=utQqQxANuElDXvqL&quot;,&quot;show_image_overlay&quot;:&quot;yes&quot;,&quot;image_overlay&quot;:{&quot;url&quot;:&quot;https:\/\/bigbluebutton.org\/wp-content\/uploads\/2024\/07\/8.jpg&quot;,&quot;id&quot;:23191,&quot;size&quot;:&quot;&quot;,&quot;alt&quot;:&quot;&quot;,&quot;source&quot;:&quot;library&quot;},&quot;video_type&quot;:&quot;youtube&quot;,&quot;controls&quot;:&quot;yes&quot;}" data-widget_type="video.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-wrapper elementor-open-inline">
+			<div class="elementor-video"></div>				<div class="elementor-custom-embed-image-overlay" style="background-image: url(https://bigbluebutton.org/wp-content/uploads/2024/07/8.jpg);">
+																<div class="elementor-custom-embed-play" role="button" aria-label="Play Video" tabindex="0">
+							<i aria-hidden="true" class="eicon-play"></i>						</div>
+									</div>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-695aeda elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="695aeda" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-168ddc2" data-id="168ddc2" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-53685f3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="53685f3" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-wider">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-29b7a0d" data-id="29b7a0d" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-cf70332 elementor-widget elementor-widget-heading" data-id="cf70332" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Day 3:</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-23258ab elementor-widget elementor-widget-heading" data-id="23258ab" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Administration and Future Directions</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e926ddc elementor-widget elementor-widget-text-editor" data-id="e926ddc" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									The final day focused on administrative aspects and future directions for BigBlueButton. Key developments, such as tldraw&#8217;s application in BigBlueButton and new server tagging support, were shared to facilitate more specialized configurations. Innovative projects aimed at enhancing user interaction and the transition of BigBlueButton&#8217;s architecture to Apollo GraphQL were also presented.								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-fc03ba7 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="fc03ba7" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-cfb3034" data-id="cfb3034" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-aa98e73 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="aa98e73" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-wider">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-387734b" data-id="387734b" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-0b3d86f elementor-widget elementor-widget-heading" data-id="0b3d86f" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Conclusion</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6cad18d elementor-widget elementor-widget-text-editor" data-id="6cad18d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									BigBlueButton World 2024 was a tremendous success, filled with insights and forward-thinking discussions. Educators and EdTech enthusiasts alike walked away with valuable takeaways to implement into their practices. 
+
+For those who missed the event, or wish to revisit the highlights, all speaker presentations are available on our<a href="https://bigbluebutton.org/global-conference-2024/"> playlist page</a>—we hope you will check them out! For those who attended, thank you for joining us and we look forward to seeing you again next year!								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-ee91eb7 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ee91eb7" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-d427f93" data-id="d427f93" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-ceab339 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="ceab339" data-element_type="widget" data-e-type="widget" id="getstarted" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Subscribe To Our Newsletter</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-9517a44 elementor-widget elementor-widget-text-editor" data-id="9517a44" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Get the latest updates for the next BigBlueButton World Conference in 2025!</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0213711" data-id="0213711" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-52f655d elementor-widget__width-initial elementor-tablet-button-align-stretch elementor-button-align-stretch elementor-widget elementor-widget-form" data-id="52f655d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;button_width_tablet&quot;:&quot;40&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}" data-widget_type="form.default">
+				<div class="elementor-widget-container">
+							<form class="elementor-form" method="post" name="New Form">
+			<input type="hidden" name="post_id" value="23364"/>
+			<input type="hidden" name="form_id" value="52f655d"/>
+			<input type="hidden" name="referer_title" value="BigBlueButton &#8211; Open Source Web Conferencing" />
+
+			
+			<div class="elementor-form-fields-wrapper elementor-labels-">
+								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-100 elementor-md-60 elementor-field-required">
+												<label for="form-field-email" class="elementor-field-label elementor-screen-only">
+								Email							</label>
+														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Your email" required="required">
+											</div>
+								<div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons elementor-md-40">
+					<button class="elementor-button elementor-size-sm" type="submit">
+						<span class="elementor-button-content-wrapper">
+																						<span class="elementor-button-text">Subscribe</span>
+													</span>
+					</button>
+				</div>
+			</div>
+		</form>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-f95f93c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="f95f93c" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-484b5bf1" data-id="484b5bf1" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6930b54 elementor-widget elementor-widget-spacer" data-id="6930b54" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-inner-section elementor-element elementor-element-546f96be elementor-section-full_width elementor-section-content-middle elementor-section-height-default elementor-section-height-default" data-id="546f96be" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-3298ddd2" data-id="3298ddd2" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-7f3283ba elementor-widget elementor-widget-heading" data-id="7f3283ba" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">About BigBlueButton</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-1837c74e elementor-widget elementor-widget-text-editor" data-id="1837c74e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>We are a project with a global mission.&nbsp;</p>
+<p>Our global mission is to make quality education available to every student on the planet. This mirrors&nbsp;UNESCO&#8217;s fourth sustainable development goal: Quality Education and underpins the other UNESCO&#8217;s 17 sustainability goals. It’s our goal as well.</p>
+<p>To achieve this goal, we created BigBlueButton, an open source virtual classroom is now localized into over 55 languages (thanks to our global community).&nbsp; BigBlueButton&#8217;s users include&nbsp;educators, students, educational institutions, commercial companies, and sovereign nations.</p>
+<p>The BigBlueButton World Conference is an annual gathering of the global community.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-ad8597f elementor-widget elementor-widget-spacer" data-id="ad8597f" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-531df450 elementor-widget elementor-widget-heading" data-id="531df450" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h3 class="elementor-heading-title elementor-size-default">Conference Sponsors</h3>				</div>
+				</div>
+				<div class="elementor-element elementor-element-e1f7e58 elementor-widget elementor-widget-heading" data-id="e1f7e58" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Blindside Networks</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-70253abe elementor-widget elementor-widget-text-editor" data-id="70253abe" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="color: var( --e-global-color-text );">Blindside Networks are the creators of BigBlueButton. Globally available, Blindside Networks provides premium BigBlueButton hosting and services support which help teachers and students unlock the full potential of BigBlueButton through the customisation of many of the best features of the platform.</span></p><p>Blindside Networks Inc. uses BigBlueButton and is not endorsed or certified by BigBlueButton Inc. BigBlueButton and the BigBlueButton Logo are trademarks of BigBlueButton Inc.</p><p><img loading="lazy" decoding="async" class="alignnone  wp-image-21150" src="https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-06-at-10.39.34-AM-300x134.png" alt="" width="184" height="82" srcset="https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-06-at-10.39.34-AM-300x134.png 300w, https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-06-at-10.39.34-AM.png 372w" sizes="(max-width: 184px) 100vw, 184px" /></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-b397613 elementor-align-left elementor-widget elementor-widget-button" data-id="b397613" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://blindsidenetworks.com/services/" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Learn More</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-6c40458c elementor-widget elementor-widget-spacer" data-id="6c40458c" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-6472a13d elementor-widget elementor-widget-heading" data-id="6472a13d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">think modular</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-22a1bb48 elementor-widget elementor-widget-text-editor" data-id="22a1bb48" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>think modular is an Austrian full-service provider with a focus on international settings (learning, networking, conferencing across the globe). We offer simultaneous translation embedded in BigBlueButton and maintain the official BigBlueButton-Drupal Integration.</p><p><img loading="lazy" decoding="async" class="alignnone  wp-image-21218" src="https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-14-at-10.07.58-AM-300x149.png" alt="" width="179" height="89" srcset="https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-14-at-10.07.58-AM-300x149.png 300w, https://bigbluebutton.org/wp-content/uploads/2023/07/Screenshot-2023-07-14-at-10.07.58-AM.png 404w" sizes="(max-width: 179px) 100vw, 179px" /></p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-6884dfe5 elementor-align-left elementor-widget elementor-widget-button" data-id="6884dfe5" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://think-modular.com/en" target="_blank">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Learn More</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				<div class="elementor-element elementor-element-a8efaeb elementor-widget elementor-widget-spacer" data-id="a8efaeb" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		<p>The post <a href="https://bigbluebutton.org/articles/bigbluebutton-world-2024-recap/">BigBlueButton World 2024 Recap</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Activate Learning Empowers Learners with BigBlueButton</title>
+		<link>https://bigbluebutton.org/articles/activate-learning-empowers-learners-with-bigbluebutton/</link>
+		
+		<dc:creator><![CDATA[Fred Dixon]]></dc:creator>
+		<pubDate>Wed, 19 Jun 2024 10:09:25 +0000</pubDate>
+				<category><![CDATA[BigBlueUpdates]]></category>
+		<category><![CDATA[Success]]></category>
+		<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=23015</guid>
+
+					<description><![CDATA[<p>Success Story: Activate Learning Empowers Learners with BigBlueButton Activate Learning is a progressive and global education group, committed to transforming lives through an innovative approach based on three key elements: a deep understanding of neuroscience and how the brain learns, a methodology of continually fostering positive emotions around learning itself, and a delivery method that [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/activate-learning-empowers-learners-with-bigbluebutton/">Activate Learning Empowers Learners with BigBlueButton</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="23015" class="elementor elementor-23015" data-elementor-post-type="post">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-5d45bd4 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5d45bd4" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7cef004" data-id="7cef004" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-8f51cb9 elementor-widget elementor-widget-image" data-id="8f51cb9" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" alt="" class="attachment-large size-large wp-image-23051" height="534" sizes="(max-width: 800px) 100vw, 800px" src="https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash-1024x683.jpg" srcset="https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash-1024x683.jpg 1024w, https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash-300x200.jpg 300w, https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash-768x512.jpg 768w, https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash-1536x1024.jpg 1536w, https://bigbluebutton.org/wp-content/uploads/2024/06/linkedin-sales-solutions-YSQNPbBGltI-unsplash.jpg 1920w" width="800">															</div>
+				</div>
+				<div class="elementor-element elementor-element-83390a1 elementor-widget__width-initial elementor-widget elementor-widget-heading" data-id="83390a1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default">Success Story:
+</h1>				</div>
+				</div>
+				<div class="elementor-element elementor-element-3a40ecd4 elementor-widget__width-inherit elementor-widget elementor-widget-heading" data-id="3a40ecd4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h1 class="elementor-heading-title elementor-size-default"> Activate Learning Empowers Learners with BigBlueButton
+</h1>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-3c7957b elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="3c7957b" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-85b1bbf" data-id="85b1bbf" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a58be2f elementor-widget elementor-widget-image" data-id="a58be2f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" alt="" class="attachment-large size-large wp-image-23019" height="148" sizes="(max-width: 340px) 100vw, 340px" src="https://bigbluebutton.org/wp-content/uploads/2024/06/AL-logo-3.png" srcset="https://bigbluebutton.org/wp-content/uploads/2024/06/AL-logo-3.png 340w, https://bigbluebutton.org/wp-content/uploads/2024/06/AL-logo-3-300x131.png 300w" width="340">															</div>
+				</div>
+				<div class="elementor-element elementor-element-c7ac1c6 elementor-widget elementor-widget-text-editor" data-id="c7ac1c6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><a href="https://www.activatelearning.ac.uk/who-we-are/"><span style="font-weight: 400;">Activate Learning</span></a> is a progressive and global education group, committed to transforming lives through an innovative approach based on three key elements: a deep understanding of neuroscience and how the brain learns, a methodology of continually fostering positive emotions around learning itself, and a delivery method that emphasizes relevance and impact of newly learned skills to increase students motivation. It’s a holistic approach that separates Activate Learning from other  education providers.</p><p>Activate Learning provides 14-16, further, and higher education, adult, apprenticeships, and business training to learners within the UK. One of the challenges that Activate Learning faces is delivery of courses to a very diverse community that spans the length and breadth of the UK. Another challenge is the need to up-skill their staff frequently, ensuring they are up-to-date with their digital and pedagogic skills to teach learners.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-244ca64 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="244ca64" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a47e397" data-id="a47e397" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-7ed4442 elementor-widget elementor-widget-image" data-id="7ed4442" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" alt="" class="attachment-large size-large wp-image-23049" height="534" sizes="(max-width: 800px) 100vw, 800px" src="https://bigbluebutton.org/wp-content/uploads/2024/06/shutterstock_1940410141-2-1024x683.jpg" srcset="https://bigbluebutton.org/wp-content/uploads/2024/06/shutterstock_1940410141-2-1024x683.jpg 1024w, https://bigbluebutton.org/wp-content/uploads/2024/06/shutterstock_1940410141-2-300x200.jpg 300w, https://bigbluebutton.org/wp-content/uploads/2024/06/shutterstock_1940410141-2-768x512.jpg 768w, https://bigbluebutton.org/wp-content/uploads/2024/06/shutterstock_1940410141-2.jpg 1200w" width="800">															</div>
+				</div>
+				<div class="elementor-element elementor-element-0150c8c elementor-widget elementor-widget-heading" data-id="0150c8c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">How BigBlueButton helps overcome these challenges
+</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-20b78d4 elementor-widget elementor-widget-text-editor" data-id="20b78d4" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									The use of BigBlueButton and Canvas has been integral to Activate Learning’s success and solving these challenges. The wide range of Activate Learning courses and national reach is made possible through combining BigBlueButton and Canvas LMS for their online platform, Activate Learning Online, with in-person instruction. Having a single touchpoint for learners and staff to teach, learn, communicate, and share ideas has been foundational for Activate Learning’s operations.								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-1e6f9d6 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="1e6f9d6" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-33ba474" data-id="33ba474" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-94d1597 elementor-blockquote--skin-border elementor-blockquote--button-color-official elementor-widget elementor-widget-blockquote" data-id="94d1597" data-element_type="widget" data-e-type="widget" data-widget_type="blockquote.default">
+				<div class="elementor-widget-container">
+							<blockquote class="elementor-blockquote">
+			<p class="elementor-blockquote__content">
+				“<span style="font-weight: normal;">Our holistic approach along with BigBlueButton and Canvas has helped us achieve remarkable results.</span> Students taking GCSE Maths and English online classes delivered using BigBlueButton have achieved a full grade point higher than the equivalent in-person classes.&nbsp;<span style="font-weight: normal;"> It’s a remarkable example of evidence-based learning in the virtual classroom,”</span>			</p>
+							<div class="e-q-footer">
+											<cite class="elementor-blockquote__author">says Kim Blanchard, Director of Digital Education and Artificial Intelligence at Activate Learning.</cite>
+														</div>
+					</blockquote>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-28326d0 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="28326d0" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4bb0819" data-id="4bb0819" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3f0f96b elementor-widget elementor-widget-heading" data-id="3f0f96b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Award Winning Online Education
+</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-409d8c4 elementor-widget elementor-widget-image" data-id="409d8c4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" alt="" class="attachment-large size-large wp-image-23050" height="294" sizes="(max-width: 800px) 100vw, 800px" src="https://bigbluebutton.org/wp-content/uploads/2024/06/AoC-Awards-22-23-Beacons-Winner.avif" srcset="https://bigbluebutton.org/wp-content/uploads/2024/06/AoC-Awards-22-23-Beacons-Winner.avif 800w, https://bigbluebutton.org/wp-content/uploads/2024/06/AoC-Awards-22-23-Beacons-Winner-300x110.avif 300w, https://bigbluebutton.org/wp-content/uploads/2024/06/AoC-Awards-22-23-Beacons-Winner-768x282.avif 768w" width="800">															</div>
+				</div>
+				<div class="elementor-element elementor-element-d2b0014 elementor-widget elementor-widget-text-editor" data-id="d2b0014" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									During the COVID-19 pandemic, when buildings were forced to shut down, Activate Learning had the advantage of moving to virtual learning easily. Their platform, Activate Learning Online, was already up and running for offering online courses to all of their learners. The instructors and learners that were affected by the pandemic shutdowns were easily moved over to Activate Learning Online, which is powered by BigBlueButton and Canvas. After the pandemic ended, some online classes continued to run on BigBlueButton. Activate Learning was given the <a href="https://www.jisc.ac.uk/news/all/activate-learning-wins-jisc-sponsored-beacon-award"><span style="font-weight: 400;">Beacon Award</span></a> for their effective use of technology, including the use of BigBlueButton, and their students achieving high outcomes on their GCSEs.
+
+Activate Learning is a customer of Blindside Networks, the company that started the BigBlueButton project.								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-06aabbe elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="06aabbe" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-e0cfa13" data-id="e0cfa13" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-95352ae elementor-widget elementor-widget-heading" data-id="95352ae" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">About Activate Learning</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6c006a3 elementor-widget elementor-widget-text-editor" data-id="6c006a3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									Activate Learning strives to guide their learners to become their best selves through a combination of neuroscience, sustainability, consistency, collaboration, and global understanding. 
+
+To learn more about Activate Learning, visit: <a href="https://www.activatelearning.ac.uk/">https://www.activatelearning.ac.uk/</a>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-ee2376c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ee2376c" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a916aac" data-id="a916aac" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-008a9f0 elementor-widget elementor-widget-heading" data-id="008a9f0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">About BigBlueButton</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-b95ace9 pico-class elementor-widget elementor-widget-text-editor" data-id="b95ace9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="font-weight: 400;">The mission of the </span><a href="https://bigbluebutton.org/open-source-project/about/"><span style="font-weight: 400;">BigBlueButton</span></a><span style="font-weight: 400;"> project is to build the world’s most effective virtual classroom measured in learning outcomes. Unlike video conferencing systems, which lead to passive learning and low user satisfaction, BigBlueButton’s built-in tools for active learning and live analytics enables organizations to ensure that every student learns.</span></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-0d70612 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="0d70612" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a7f0250" data-id="a7f0250" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-74af5bb elementor-widget elementor-widget-heading" data-id="74af5bb" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">About Blindside Networks</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-c553222 pico-class elementor-widget elementor-widget-text-editor" data-id="c553222" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><span style="font-weight: 400;">Blindside Networks empowers educational organizations worldwide to deliver effective virtual classes that are measured by learning outcomes. As the creators of BigBlueButton, we deeply understand the challenges involved in achieving this goal. Through the BigBlueButton platform, our extensive experience, and world-class support, Blindside Networks ensures that your students have the best online learning experience possible.</span></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		<p>The post <a href="https://bigbluebutton.org/articles/activate-learning-empowers-learners-with-bigbluebutton/">Activate Learning Empowers Learners with BigBlueButton</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Boosting Student Engagement in Online Teaching: The Webcam Dilemma – Part 2</title>
+		<link>https://bigbluebutton.org/articles/boosting-student-engagement-in-online-teaching-the-webcam-dilemma-part-2/</link>
+		
+		<dc:creator><![CDATA[BigBlueButton Team]]></dc:creator>
+		<pubDate>Thu, 16 May 2024 14:22:57 +0000</pubDate>
+				<category><![CDATA[BigBlueLearning]]></category>
+		<category><![CDATA[K-12]]></category>
+		<category><![CDATA[Updates]]></category>
+		<category><![CDATA[student engagement online]]></category>
+		<guid isPermaLink="false">https://bigbluebutton.org/?p=22806</guid>
+
+					<description><![CDATA[<p>Welcome to Part 2 of our specialized blog series, geared to address teachers&#8217; concerns about monitoring student engagement when students aren&#8217;t using their webcams. In Part 1 of this series, we pointed out a common worry from teachers: if students don’t use their webcams it is hard to tell how much they engage with the [&#8230;]</p>
+<p>The post <a href="https://bigbluebutton.org/articles/boosting-student-engagement-in-online-teaching-the-webcam-dilemma-part-2/">Boosting Student Engagement in Online Teaching: The Webcam Dilemma – Part 2</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[		<div data-elementor-type="wp-post" data-elementor-id="22806" class="elementor elementor-22806" data-elementor-post-type="post">
+						<section data-particle_enable="false" data-particle-mobile-disabled="false" class="elementor-section elementor-top-section elementor-element elementor-element-f465821 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="f465821" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-57195951" data-id="57195951" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-41bf4d45 elementor-widget elementor-widget-text-editor" data-id="41bf4d45" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p></p>
+<div class="wp-block-spacer" style="height: 40px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Welcome to Part 2 of our specialized blog series, geared to address teachers&#8217; concerns about monitoring student engagement when students aren&#8217;t using their webcams. In <a href="https://bigbluebutton.org/articles/boosting-student-engagement-in-online-teaching-the-webcam-dilema-part-1/">Part 1 of this series</a>, we pointed out a common worry from teachers: if students don’t use their webcams it is hard to tell how much they engage with the material and if they are learning. We also offered insights on harnessing your longstanding in-class experience to augment student participation in the digital environment.</p>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">In this follow-up post, we introduce you to six exceptional BigBlueButton tools. These tools aim to maximize the deep learning potential of virtual classrooms, ensuring your students remain actively engaged throughout the class. Stay tuned!</p>
+<p></p>
+<p></p>
+<div class="wp-block-media-text has-media-on-the-right is-stacked-on-mobile is-vertically-aligned-top is-image-fill" style="grid-template-columns: auto 37%;">
+<div class="wp-block-media-text__content">
+<p></p>
+<h2 class="wp-block-heading"><strong><strong>BigBlueButton Engagement Tools for the Virtual Classroom</strong></strong></h2>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Successful teaching recognizes that one size doesn&#8217;t fit all and employs varied techniques for effective learning. This is critical in a virtual setting where physical interaction is absent. Understanding and utilizing your virtual classroom capabilities can revolutionize student engagement and success. Hence, knowing your virtual classroom isn&#8217;t just essential; it&#8217;s game-changing.</p>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Break free from the constraints of traditional webcam-based lessons and step into a new era of interactive learning with BigBlueButton&#8217;s easy-to-use suite of features. Here are the top 6 engagement tools that you need to master for optimized student learning outcomes: </p>
+<p></p>
+</div>
+<figure class="wp-block-media-text__media" style="background-image: url('https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-683x1024.jpg'); background-position: 71% 79%;"><img loading="lazy" decoding="async" width="683" height="1024" class="wp-image-22808 size-full" src="https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-683x1024.jpg" alt="Student engagement online young girl" srcset="https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-683x1024.jpg 683w, https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-200x300.jpg 200w, https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-768x1152.jpg 768w, https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-1024x1536.jpg 1024w, https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-1365x2048.jpg 1365w, https://bigbluebutton.org/wp-content/uploads/2024/04/pexels-marta-wave-6437830-scaled.jpg 1707w" sizes="(max-width: 683px) 100vw, 683px" /></figure>
+</div>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 20px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f4ca.svg" alt="&#x1f4ca;" width="0" /> Poll Slides: Assess Student Knowledge Instantly</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">This unique feature reads the text of your slides into memory, smartly detects potential polling questions, and empowers you, the Educator, to launch a poll with just one simple click. This advanced technology extends to all the different types of polling questions you might create. Imagine creating polls on the go without the cumbersome process of manually typing each question in! Watch <a href="https://www.youtube.com/watch?v=v2Z4eANMNuA">this tutorial video</a> to master this time-saving feature that boosts student engagement.</p>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 20px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f91d.svg" alt="&#x1f91d;" width="0" /> Multi-user Whiteboard: Encourage Collaboration and Discussion</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Imagine a classroom without boundaries, where students and teachers can draw, highlight, and write directly on the presentation. The shared whiteboard feature invites multiple users to collaborate to make their points or illustrate ideas. It&#8217;s a dynamic tool for fostering active learning, enabling visual assessments, and enhancing student engagement. Experience the power of collective learning with this feature, making education more interactive, engaging, and efficient. Check out our <a href="https://www.youtube.com/watch?v=WyFugMxAup4">whiteboard tutorial video</a> now.</p>
+<p></p>
+</div>
+<p></p>
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<p></p>
+<figure class="wp-block-video"><video style="aspect-ratio: 640 / 640;" src="https://bigbluebutton.org/wp-content/uploads/2024/05/IG-June-21-Helpful-Content-Boost-Student-Engage-w-video-1.mp4" controls="controls" width="640" height="640"></video></figure>
+<p></p>
+</div>
+<p></p>
+</div>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 10px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f468-200d-1f467-200d-1f466.svg" alt="&#x1f468;&#x200d;&#x1f467;&#x200d;&#x1f466;" width="0" /> Break-out Rooms: Foster Smaller Group Interaction</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">This comprehensive tool allows you to create up to 24 breakout rooms in a single session, enabling students to brainstorm or work on assignments in small, manageable groups. This unique approach fosters a team-working environment and cultivates diverse creative processes. Educators can give real-time feedback and save any ideas from the virtual whiteboard or shared notes to bring back to the main session. Watch our <a href="https://www.youtube.com/watch?v=WZzvQiIS7mE">tutorial video on break-out rooms</a> to encourage a rich discussion and learning experience for your virtual classroom.</p>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 20px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f4ac.svg" alt="&#x1f4ac;" width="0" /> Chat Feature: Facilitate Communication and Feedback</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Designed to foster a vibrant community of students and teachers, our chat feature promotes meaningful engagement and participation. This tool allows for instantaneous, relevant, and dynamic feedback that breaks down the barriers between teachers and learners, resulting in an education experience that is more inclusive and participatory than ever before.</p>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 20px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f5d2.svg" alt="&#x1f5d2;" width="0" /> Shared Notes: Promote Real-Time Collaboration</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">This isn&#8217;t just your average notepad &#8211; it empowers you to capture the key points from live sessions within one platform. It promotes collaboration by letting multiple individuals type simultaneously, enhancing active engagement. The Educator can control who has access to the notes, locking or unlocking them as needed for the optimal learning or working environment. And the best part? Once you&#8217;ve wrapped up your session, download the notes in your preferred format for easy reference. To get started, check out our <a href="https://www.youtube.com/watch?v=8_hiTlmX1Wo">tutorial video</a>.</p>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 20px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<h3 class="wp-block-heading"><img decoding="async" class="emoji" role="img" draggable="false" src="https://s.w.org/images/core/emoji/15.0.3/svg/1f4c8.svg" alt="&#x1f4c8;" width="0" /> Learning Analytics Dashboard: Monitor Student Participation and Progress</h3>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Amplify your teaching potential with our Learning Analytics Dashboard, a powerful tool tailored to meet your students&#8217; needs. This intuitive dashboard offers live analytics during class sessions, enabling Educators to offer timely feedback and personalized learning experiences. Key insights include individual class duration, engagement levels, and comprehension inferred from polling responses. This invaluable data, crucial for crafting an effective teaching strategy, is readily available in various LMS (like Moodle, Canvas etc.) in csv format post-session.</p>
+<p></p>
+<p></p>
+<div class="wp-block-spacer" style="height: 50px;" aria-hidden="true"> </div>
+<p></p>
+<p></p>
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis: 66.66%;">
+<p></p>
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="522" class="wp-image-22868" src="https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-1024x522.png" alt="" srcset="https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-1024x522.png 1024w, https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-300x153.png 300w, https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-768x391.png 768w, https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-1536x783.png 1536w, https://bigbluebutton.org/wp-content/uploads/2024/05/Learning-Analytics-dashboard-2880x1468px-1-2048x1044.png 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+<p></p>
+</div>
+<p></p>
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis: 33.33%;">
+<p></p>
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="713" height="720" class="wp-image-22869" style="width: 275px; height: auto;" src="https://bigbluebutton.org/wp-content/uploads/2024/05/Live-analytics-student-overview-713x720-2.png" alt="" srcset="https://bigbluebutton.org/wp-content/uploads/2024/05/Live-analytics-student-overview-713x720-2.png 713w, https://bigbluebutton.org/wp-content/uploads/2024/05/Live-analytics-student-overview-713x720-2-297x300.png 297w, https://bigbluebutton.org/wp-content/uploads/2024/05/Live-analytics-student-overview-713x720-2-150x150.png 150w" sizes="(max-width: 713px) 100vw, 713px" /></figure>
+<p></p>
+</div>
+<p></p>
+</div>
+<p></p>
+<p></p>
+<figure class="wp-block-pullquote has-white-color has-text-color has-background has-link-color has-medium-font-size wp-elements-7" style="border-style: none; border-width: 0px; border-radius: 100px; background: linear-gradient(135deg,#5de0e6 1%,#004aad 100%);">
+<blockquote>
+<p>&#8220;Understanding and utilizing your virtual classroom capabilities can revolutionize student engagement and success. &#8220;</p>
+</blockquote>
+</figure>
+<p></p>
+<p></p>
+<p class="wp-block-paragraph">Integrate these tools gradually into your classes to create a seamless online teaching environment. By utilizing these features, you can focus less on webcam usage and more on enhancing the learning experience for both you and your students. See <a href="https://bigbluebutton.org/teachers/support/">our support documentation</a> for more information on how to seamlessly transform your virtual classroom with the BigBlueButton platform today!</p>
+<p></p>
+<p></p>
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"> </div>
+<p></p>
+</div>
+<p></p>
+<p></p>
+<div class="wp-block-group is-layout-constrained wp-block-group-is-layout-constrained">
+<p></p>
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-7387b849 wp-block-columns-is-layout-flex">
+<p></p>
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis: 100%;"> </div>
+<p> </p>
+</div>
+</div>
+<p></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		<p>The post <a href="https://bigbluebutton.org/articles/boosting-student-engagement-in-online-teaching-the-webcam-dilemma-part-2/">Boosting Student Engagement in Online Teaching: The Webcam Dilemma – Part 2</a> appeared first on <a href="https://bigbluebutton.org">BigBlueButton - Open Source Web Conferencing</a>.</p>
+]]></content:encoded>
+					
+		
+		<enclosure url="https://bigbluebutton.org/wp-content/uploads/2024/05/IG-June-21-Helpful-Content-Boost-Student-Engage-w-video-1.mp4" length="1865517" type="video/mp4" />
+
+			</item>
+	</channel>
+</rss>

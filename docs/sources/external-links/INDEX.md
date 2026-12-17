@@ -1,5 +1,6 @@
 # External source archive (offline copies)
 
+Offline viewing: HTML in this folder is rewritten to load CSS/JS/images/fonts from ./assets/. Static content renders offline. Dynamic features (search, live data, server-driven routing) do not. Failures are listed in manifest.json under offline_assets.
 Fetched: 2026-12-17 08:34 UTC
 
 Original bytes as served, except the public demo secret is replaced with [REDACTED-PUBLIC-DEMO-SECRET] where present. Ephemeral Codespace forwarded links and this repo's own GitHub links are listed as skipped, not downloaded.

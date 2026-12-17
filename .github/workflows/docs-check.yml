@@ -49,4 +49,6 @@ jobs:
           test -f scripts/probe_public.py
           test -f docs/sources/external-links/INDEX.md
           test -f docs/sources/external-links/manifest.json
+          test -f scripts/archive_offline.py
+          test -d docs/sources/external-links/assets
           echo "Docs and images present."

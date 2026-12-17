@@ -1,0 +1,1153 @@
+
+<!DOCTYPE html>
+
+<html lang="AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>كيفية تكوين Bigbluebutton &#8212; Odoo 18.0 documentation</title>
+    
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/style.css" />
+    
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/js/utils.js"></script>
+    <script src="../../_static/js/layout.js"></script>
+    <script src="../../_static/js/menu.js"></script>
+    <script src="../../_static/js/page_toc.js"></script>
+    <script src="../../_static/js/switchers.js"></script>
+    <script src="../../_static/translations.js"></script> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0"
+        crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"/>
+        <link rel="alternate" hreflang="x-default" href="https://doc.openeducat.org/18.0/applications/Bigbluebutton/bbb-configure.html" />
+        <link rel="alternate" hreflang="es" href="https://doc.openeducat.org/18.0/es/applications/Bigbluebutton/bbb-configure.html" />
+        <link rel="alternate" hreflang="fr" href="https://doc.openeducat.org/18.0/fr/applications/Bigbluebutton/bbb-configure.html" />
+    <link rel="canonical" href="https://doc.openeducat.org/19.0/applications/Bigbluebutton/bbb-configure.html" />
+    
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="بحث" href="../../search.html" />
+    <link rel="next" title="فيديو يوتيوب" href="bbb-video.html" />
+    <link rel="prev" title="Bigbluebutton" href="../bigbluebutton-main.html" /> 
+  </head><body>
+    <noscript>
+        <nav class="o_side_nav border-end">
+
+
+<ul class="current">
+<li class="toctree-l1 o_menu_administration"><a class="reference internal" href="../../administration.html">التثبيت والصيانة</a><ul>
+<li class="toctree-l2 o_menu_administration_install"><a class="reference internal" href="../../administration/install.html">ثَبَّتَ</a><ul>
+<li class="toctree-l3 o_menu_administration_install_online"><a class="reference internal" href="../../administration/install/online.html">متصل</a></li>
+<li class="toctree-l3 o_menu_administration_install_packages"><a class="reference internal" href="../../administration/install/packages.html">المثبتات المعبأة</a></li>
+<li class="toctree-l3 o_menu_administration_install_source"><a class="reference internal" href="../../administration/install/source.html">مصدر</a></li>
+<li class="toctree-l3 o_menu_administration_install_deploy"><a class="reference internal" href="../../administration/install/deploy.html">أعدادات النظام</a></li>
+<li class="toctree-l3 o_menu_administration_install_cdn"><a class="reference internal" href="../../administration/install/cdn.html">إعداد شبكة توصيل المحتوى (CDN)</a></li>
+<li class="toctree-l3 o_menu_administration_install_email_gateway"><a class="reference internal" href="../../administration/install/email_gateway.html">بوابة البريد الإلكتروني</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_maintain"><a class="reference internal" href="#">يحافظ على</a><ul>
+<li class="toctree-l3 o_menu_administration_maintain_domain_names"><a class="reference internal" href="../../administration/maintain/domain_names.html">أسماء النطاقات</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_azure_oauth"><a class="reference internal" href="../../administration/maintain/azure_oauth.html">قم بتوصيل Microsoft Outlook 365 بـ Odoo باستخدام Azure OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_google_oauth"><a class="reference internal" href="../../administration/maintain/google_oauth.html">قم بتوصيل Gmail بـ Odoo باستخدام Google OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_mailjet_api"><a class="reference internal" href="../../administration/maintain/mailjet_api.html">واجهة برمجة تطبيقات ميل جيت</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_update"><a class="reference internal" href="../../administration/maintain/update.html">تحديثات بوجفيك</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_enterprise"><a class="reference internal" href="../../administration/maintain/enterprise.html">التبديل من المجتمع إلى المؤسسة</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_hosting_changes"><a class="reference internal" href="../../administration/maintain/hosting_changes.html">تغيير حل الاستضافة</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_odoo_online"><a class="reference internal" href="../../administration/maintain/odoo_online.html">إدارة قاعدة بيانات Odoo عبر الإنترنت</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_on_premise"><a class="reference internal" href="../../administration/maintain/on_premise.html">إدارة قواعد البيانات في مقر العمل</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_upgrade"><a class="reference internal" href="../../administration/upgrade.html">يرقي</a></li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_getting-started"><a class="reference internal" href="#">ابدء</a><ul>
+<li class="toctree-l2 o_menu_getting-started_getting-started"><a class="reference internal" href="../../getting-started/getting-started.html">الحصول على كود المصدر</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-database"><a class="reference internal" href="../../getting-started/getting-started.html#create-database">إنشاء قاعدة بيانات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-company"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-company">تأسيس الشركة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#accounting-setup"><a class="reference internal" href="../../getting-started/getting-started.html#accounting-setup">إعداد المحاسبة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#install-openeducat"><a class="reference internal" href="../../getting-started/getting-started.html#install-openeducat">قم بتثبيت OpenEduCat</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configure-website"><a class="reference internal" href="../../getting-started/getting-started.html#configure-website">تكوين موقع الويب</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configuring-in-features"><a class="reference internal" href="../../getting-started/getting-started.html#configuring-in-features">التكوين في الميزات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-academic-year"><a class="reference internal" href="../../getting-started/getting-started.html#create-academic-year">إنشاء سنة دراسية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-course"><a class="reference internal" href="../../getting-started/getting-started.html#create-course">إنشاء دورة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-subject"><a class="reference internal" href="../../getting-started/getting-started.html#create-subject">إنشاء الموضوع</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-batch"><a class="reference internal" href="../../getting-started/getting-started.html#create-batch">إنشاء دفعة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-faculty"><a class="reference internal" href="../../getting-started/getting-started.html#create-faculty">إنشاء كلية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-outgoing-email"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-outgoing-email">إعداد البريد الإلكتروني الصادر</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#user-of-faculty"><a class="reference internal" href="../../getting-started/getting-started.html#user-of-faculty">مستخدم الكلية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-user-for-backoffice-admin"><a class="reference internal" href="../../getting-started/getting-started.html#create-user-for-backoffice-admin">إنشاء مستخدم لإدارة المكتب الخلفي</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-fees-and-fees-terms"><a class="reference internal" href="../../getting-started/getting-started.html#setting-of-fees-and-fees-terms">تحديد الرسوم وشروط الرسوم</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-admission-register"><a class="reference internal" href="../../getting-started/getting-started.html#create-admission-register">إنشاء سجل القبول</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-student-user"><a class="reference internal" href="../../getting-started/getting-started.html#create-student-user">إنشاء مستخدم الطالب</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setup-classroom"><a class="reference internal" href="../../getting-started/getting-started.html#setup-classroom">إعداد الفصول الدراسية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-timetable"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-timetable">إعداد الجدول الزمني</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#allocating-assignments"><a class="reference internal" href="../../getting-started/getting-started.html#allocating-assignments">تخصيص المهام</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#grading-assignments"><a class="reference internal" href="../../getting-started/getting-started.html#grading-assignments">مهام الدرجات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#parent-information"><a class="reference internal" href="../../getting-started/getting-started.html#parent-information">معلومات الوالدين</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#lms-setup"><a class="reference internal" href="../../getting-started/getting-started.html#lms-setup">إعداد نظام إدارة التعلم</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#quiz-setup"><a class="reference internal" href="../../getting-started/getting-started.html#quiz-setup">إعداد الاختبار</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-translation"><a class="reference internal" href="../../getting-started/getting-started.html#setting-of-translation">إعداد الترجمة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#youtube-video"><a class="reference internal" href="../../getting-started/getting-started.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current o_menu_applications"><a class="reference internal" href="../../applications.html">التطبيقات</a><ul class="current">
+<li class="toctree-l2 o_menu_applications_openeducat-main"><a class="reference internal" href="#">SIS</a><ul>
+<li class="toctree-l3 o_menu_applications_openeducat_program-openeducat"><a class="reference internal" href="../openeducat/program-openeducat.html">Program Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_course-openeducat"><a class="reference internal" href="../openeducat/course-openeducat.html">إدارة الدورة</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_subject-openeducat"><a class="reference internal" href="../openeducat/subject-openeducat.html">إدارة الموضوع</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_academic-plan"><a class="reference internal" href="../openeducat/academic-plan.html">Academic Plan Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-openeducat"><a class="reference internal" href="../openeducat/student-openeducat.html">طالب</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_faculty-openeducat"><a class="reference internal" href="../openeducat/faculty-openeducat.html">كلية</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_convocation-openeducat"><a class="reference internal" href="../openeducat/convocation-openeducat.html">Convocation</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_class-room-openeducat"><a class="reference internal" href="../openeducat/class-room-openeducat.html">إدارة الغرف الصفية</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_fees-openeducat"><a class="reference internal" href="../openeducat/fees-openeducat.html">إدارة الرسوم</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-feedback"><a class="reference internal" href="../openeducat/student-feedback.html">Student Feedback</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_basic-openeducat"><a class="reference internal" href="../openeducat/basic-openeducat.html">التكوين الأساسي</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_dashboard-openeducate"><a class="reference internal" href="../openeducat/dashboard-openeducate.html">لوحة القيادة</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_how-to"><a class="reference internal" href="../openeducat/how-to.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_enrollment-main"><a class="reference internal" href="#">التسجيل</a><ul>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-admission-register"><a class="reference internal" href="../enrollment/enrollment-admission-register.html">سجلات القبول</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-registration"><a class="reference internal" href="../enrollment/enrollment-registration.html">التطبيقات</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-workflow"><a class="reference internal" href="../enrollment/enrollment-workflow.html">سير عمل التسجيل</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-youtube"><a class="reference internal" href="../enrollment/enrollment-youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-main"><a class="reference internal" href="#">تعيينات</a><ul>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-type"><a class="reference internal" href="../Assignments/assignment-type.html">تعيينات</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assigment-submission"><a class="reference internal" href="../Assignments/assigment-submission.html">تقديمات المهمة</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-videos"><a class="reference internal" href="../Assignments/assignment-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-rubrics-main"><a class="reference internal" href="#">عناوين المهام</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-template"><a class="reference internal" href="../assignment-rubrics/rubrics-template.html">قالب العناوين</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment.html">مهمة العناوين</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-submission"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment-submission.html">تقديم الواجبات</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-video"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-annotation-main"><a class="reference internal" href="#">شروح الواجب</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-annotation_annotations"><a class="reference internal" href="../assignment-annotation/annotations.html">شروح الواجب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_asset-request-main"><a class="reference internal" href="#">طلب الأصول</a><ul>
+<li class="toctree-l3 o_menu_applications_asset-request_assets"><a class="reference internal" href="../asset-request/assets.html">أصل</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_asset-request-reason"><a class="reference internal" href="../asset-request/asset-request-reason.html">سبب طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_assets-request"><a class="reference internal" href="../asset-request/assets-request.html">طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_request-approval"><a class="reference internal" href="../asset-request/request-approval.html">الموافقة على طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_youtube"><a class="reference internal" href="../asset-request/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_attendance-main"><a class="reference internal" href="#">حضور</a><ul>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-register"><a class="reference internal" href="../Attendance/attendance-register.html">تسجيل الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-sheet"><a class="reference internal" href="../Attendance/attendance-sheet.html">ورقة الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-manage"><a class="reference internal" href="../Attendance/attendance-manage.html">إدارة الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-face-recognition"><a class="reference internal" href="../Attendance/attendance-face-recognition.html">التعرف على الوجوه الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-videos"><a class="reference internal" href="../Attendance/attendance-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_campus-main"><a class="reference internal" href="#">حرم الجامعة</a><ul>
+<li class="toctree-l3 o_menu_applications_campus_campus_overview"><a class="reference internal" href="../campus/campus_overview.html">Campus Overview</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_configuration"><a class="reference internal" href="../campus/campus_configuration.html">Campus Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_allocation_workflow"><a class="reference internal" href="../campus/campus_allocation_workflow.html">Hostel Allocation Workflow</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_daily_operations"><a class="reference internal" href="../campus/campus_daily_operations.html">Campus Daily Operations</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_visitor_management"><a class="reference internal" href="../campus/campus_visitor_management.html">Visitor Management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dynamic-admission-main"><a class="reference internal" href="#">القبول الديناميكي</a><ul>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-template"><a class="reference internal" href="../dynamic-admission/admission-template.html">نموذج القبول</a></li>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-register"><a class="reference internal" href="../dynamic-admission/admission-register.html">سجل القبول</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_exam-main"><a class="reference internal" href="#">الامتحانات</a><ul>
+<li class="toctree-l3 o_menu_applications_exam_exam-configuration"><a class="reference internal" href="../exam/exam-configuration.html">تكوين الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-session"><a class="reference internal" href="../exam/exam-session.html">جلسات الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-details"><a class="reference internal" href="../exam/exam-details.html">الامتحانات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-attendees"><a class="reference internal" href="../exam/exam-attendees.html">الحاضرين للامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-template"><a class="reference internal" href="../exam/result-template.html">قالب النتيجة</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-register"><a class="reference internal" href="../exam/marksheet-register.html">سجلات ورقة العلامات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-details"><a class="reference internal" href="../exam/marksheet-details.html">خطوط ورقة العلامات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-details"><a class="reference internal" href="../exam/result-details.html">خطوط النتيجة</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-videos"><a class="reference internal" href="../exam/exam-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_google-meet-main"><a class="reference internal" href="#">جوجل ميت</a><ul>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-configure"><a class="reference internal" href="../google-meet/google-meet-configure.html">كيفية تكوين جوجل ميت</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-openeducat-configure"><a class="reference internal" href="../google-meet/google-meet-openeducat-configure.html">تكامل Google Meet في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-video"><a class="reference internal" href="../google-meet/google-meet-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_microsoft-teams-main"><a class="reference internal" href="#">فرق مايكروسوفت</a><ul>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-configure"><a class="reference internal" href="../microsoft-teams/microsoft-teams-configure.html">كيفية تكوين فرق مايكروسوفت</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-openeducat-configure"><a class="reference internal" href="../microsoft-teams/microsoft-teams-openeducat-configure.html">تكامل فرق Microsoft في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-video"><a class="reference internal" href="../microsoft-teams/microsoft-teams-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_zoom-main"><a class="reference internal" href="#">تكبير</a><ul>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-configure"><a class="reference internal" href="../Zoom/zoom-configure.html">كيفية تكوين التكبير</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-openeducat-configure"><a class="reference internal" href="../Zoom/zoom-openeducat-configure.html">تكامل التكبير في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-video"><a class="reference internal" href="../Zoom/zoom-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current o_menu_applications_bigbluebutton-main"><a class="reference internal" href="#">Bigbluebutton</a><ul class="current">
+<li class="toctree-l3 current o_menu_applications_Bigbluebutton_"><a class="current reference internal" href="#">كيفية تكوين Bigbluebutton</a></li>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-video"><a class="reference internal" href="bbb-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_skype-meet-main"><a class="reference internal" href="#">لقاء سكايب</a><ul>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure"><a class="reference internal" href="../skype-meet/skype-meet-configure.html">تكامل Skype Meet في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure#youtube-video"><a class="reference internal" href="../skype-meet/skype-meet-configure.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_jitsi-main"><a class="reference internal" href="#">جيتسي</a><ul>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure"><a class="reference internal" href="../Jitsi/jitsi-configure.html">كيفية ضبط جيتسي</a></li>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure#youtube-video"><a class="reference internal" href="../Jitsi/jitsi-configure.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_quiz-main"><a class="reference internal" href="#">اختبار</a><ul>
+<li class="toctree-l3 o_menu_applications_quiz_quiz"><a class="reference internal" href="../quiz/quiz.html">بنك الأسئلة</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#quiz-exams"><a class="reference internal" href="../quiz/quiz.html#quiz-exams">مسابقة / الامتحانات</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#anti-cheating"><a class="reference internal" href="../quiz/quiz.html#anti-cheating">مكافحة الغش</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#configuration"><a class="reference internal" href="../quiz/quiz.html#configuration">إعدادات</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_library-main"><a class="reference internal" href="#">مكتبة</a><ul>
+<li class="toctree-l3 o_menu_applications_library_library-configuration"><a class="reference internal" href="../library/library-configuration.html">تكوين المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-creation"><a class="reference internal" href="../library/media-creation.html">وسائط</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-unit"><a class="reference internal" href="../library/media-unit.html">وحدة الإعلام</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-card-allocation"><a class="reference internal" href="../library/library-card-allocation.html">بطاقات المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-movement"><a class="reference internal" href="../library/media-movement.html">الحركات الإعلامية</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-request"><a class="reference internal" href="../library/media-request.html">طلبات الوسائط</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-dashboard"><a class="reference internal" href="../library/library-dashboard.html">لوحة تحكم المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-barcode"><a class="reference internal" href="../library/library-barcode.html">مسح الباركود</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-videos"><a class="reference internal" href="../library/library-videos.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_digital-library-main"><a class="reference internal" href="#">المكتبة الرقمية</a><ul>
+<li class="toctree-l3 o_menu_applications_digital-library_category"><a class="reference internal" href="../digital-library/category.html">كيفية إنشاء الفئة</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_material"><a class="reference internal" href="../digital-library/material.html">كيفية إنشاء المواد</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book"><a class="reference internal" href="../digital-library/read-book.html">قراءة الكتاب</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book#listen-audiobook"><a class="reference internal" href="../digital-library/read-book.html#listen-audiobook">استمع للكتاب الصوتي</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_youtube"><a class="reference internal" href="../digital-library/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_timetable-main"><a class="reference internal" href="#">الجدول الزمني</a><ul>
+<li class="toctree-l3 o_menu_applications_timetable_timetable-sessions"><a class="reference internal" href="../timetable/timetable-sessions.html">الجلسات</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_constraint"><a class="reference internal" href="../timetable/constraint.html">قيد</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_lesson-planning"><a class="reference internal" href="../timetable/lesson-planning.html">تخطيط الدرس</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session"><a class="reference internal" href="../timetable/generate-session.html">توليد الجلسات</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session#youtube-video"><a class="reference internal" href="../timetable/generate-session.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_thesis-main"><a class="reference internal" href="#">Thesis</a><ul>
+<li class="toctree-l3 o_menu_applications_thesis_configuration"><a class="reference internal" href="../thesis/configuration.html">Thesis Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_registration"><a class="reference internal" href="../thesis/registration.html">Thesis Registration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_progress-report"><a class="reference internal" href="../thesis/progress-report.html">Progress Reports</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_extension-request"><a class="reference internal" href="../thesis/extension-request.html">Extension Requests</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_submission"><a class="reference internal" href="../thesis/submission.html">Submission</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_transportation-main"><a class="reference internal" href="#">مواصلات</a><ul>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-routes"><a class="reference internal" href="../transportation/transportation-routes.html">تكوين المسارات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-stops"><a class="reference internal" href="../transportation/transportation-stops.html">تكوين توقف</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-trips"><a class="reference internal" href="../transportation/transportation-trips.html">رحلات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-vehicles"><a class="reference internal" href="../transportation/transportation-vehicles.html">مركبات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-plans"><a class="reference internal" href="../transportation/transportation-plans.html">تكوين الخطط</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-route-register"><a class="reference internal" href="../transportation/transportation-route-register.html">تكوين تسجيل الطريق</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement"><a class="reference internal" href="../transportation/transportation-agreement.html">تكوين اتفاقية النقل</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement#youtube-video"><a class="reference internal" href="../transportation/transportation-agreement.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lms-main"><a class="reference internal" href="#">نظام إدارة التعلم</a><ul>
+<li class="toctree-l3 o_menu_applications_lms_lms-course"><a class="reference internal" href="../lms/lms-course.html">دورة</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#h5p"><a class="reference internal" href="../lms/lms-course.html#h5p"><strong>H5P</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#configuration"><a class="reference internal" href="../lms/lms-course.html#configuration"><strong>Configuration</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale"><a class="reference internal" href="../lms/lms-sale.html">LMS Sale</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale#sell-your-course"><a class="reference internal" href="../lms/lms-sale.html#sell-your-course"><strong>Sell Your Course</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-blog"><a class="reference internal" href="../lms/lms-blog.html">مدونة</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-forum"><a class="reference internal" href="../lms/lms-forum.html">المنتدى</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-gamification"><a class="reference internal" href="../lms/lms-gamification.html">التلعيب</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-survey"><a class="reference internal" href="../lms/lms-survey.html">استطلاع</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-main"><a class="reference internal" href="#">الأبوين</a><ul>
+<li class="toctree-l3 o_menu_applications_parent_parent-details"><a class="reference internal" href="../parent/parent-details.html">الأبوين</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_discipline-main"><a class="reference internal" href="#">تأديب</a><ul>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-misbehaviour-category"><a class="reference internal" href="../discipline/discipline-misbehaviour-category.html">تكوين فئات سوء السلوك</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record"><a class="reference internal" href="../discipline/discipline-record.html">سجلات الانضباط</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record#youtube-video"><a class="reference internal" href="../discipline/discipline-record.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-attendances-main"><a class="reference internal" href="#">حضور الطلاب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk"><a class="reference internal" href="../student-attendances/student-attendance-kiosk.html">وضع كشك حضور الطلاب</a></li>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk#youtube-video"><a class="reference internal" href="../student-attendances/student-attendance-kiosk.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grievance-main"><a class="reference internal" href="#">التظلم</a><ul>
+<li class="toctree-l3 o_menu_applications_grievance_gms-category"><a class="reference internal" href="../grievance/gms-category.html">فئة التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_gms-team"><a class="reference internal" href="../grievance/gms-team.html">فرق التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_grievence-request"><a class="reference internal" href="../grievance/grievence-request.html">طلب التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_take-action"><a class="reference internal" href="../grievance/take-action.html">أبدي فعل</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_workflow"><a class="reference internal" href="../grievance/workflow.html">سير العمل في التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_youtube"><a class="reference internal" href="../grievance/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lesson-main"><a class="reference internal" href="#">تخطيط الدرس</a><ul>
+<li class="toctree-l3 o_menu_applications_lesson-planning_lesson-planning"><a class="reference internal" href="../lesson-planning/lesson-planning.html">تخطيط الدرس</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_live-classroom-main"><a class="reference internal" href="#">الفصل الدراسي المباشر</a><ul>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-classroom"><a class="reference internal" href="../live-classroom/live-classroom.html">الفصل الدراسي المباشر</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attendance"><a class="reference internal" href="../live-classroom/live-attendance.html">الحضور المباشر</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-assignment"><a class="reference internal" href="../live-classroom/live-assignment.html">الواجبات الحية</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attentiveness"><a class="reference internal" href="../live-classroom/live-attentiveness.html">الاهتمام المباشر</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_placement-main"><a class="reference internal" href="#">تحديد مستوى</a><ul>
+<li class="toctree-l3 o_menu_applications_placement_job-details"><a class="reference internal" href="../placement/job-details.html">وظيفة</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details"><a class="reference internal" href="../placement/placement-details.html">Placements</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details#youtube-videos"><a class="reference internal" href="../placement/placement-details.html#youtube-videos">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_alumni-main"><a class="reference internal" href="#">الخريجون</a><ul>
+<li class="toctree-l3 o_menu_applications_alumni_alumni"><a class="reference internal" href="../alumni/alumni.html">مجموعة الخريجين</a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job"><a class="reference internal" href="../alumni/alumni.html#alumni-job"><strong>Alumni Job</strong></a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job-portal"><a class="reference internal" href="../alumni/alumni.html#alumni-job-portal"><strong>Alumni Job Portal</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-progression-main"><a class="reference internal" href="#">تقدم الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-progression_student-progression"><a class="reference internal" href="../student-progression/student-progression.html">تقدم الطالب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-skill-assessment-main"><a class="reference internal" href="#">تقييم مهارات الطلاب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-skill-assessment_student-skill-assessment"><a class="reference internal" href="../student-skill-assessment/student-skill-assessment.html">تقييم مهارات الطلاب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-leave-request-main"><a class="reference internal" href="#">طلب إجازة الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-leave-request_admin-student-leave"><a class="reference internal" href="../student-leave-request/admin-student-leave.html">تكوين جانب المسؤول</a></li>
+<li class="toctree-l3 o_menu_applications_student-leave-request_student-leave"><a class="reference internal" href="../student-leave-request/student-leave.html">كيف يمكن للطلاب وأولياء الأمور التقدم بطلب إجازة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_online-appointment-main"><a class="reference internal" href="#">موعد عبر الإنترنت</a><ul>
+<li class="toctree-l3 o_menu_applications_online-appointment_how-to-create"><a class="reference internal" href="../online-appointment/how-to-create.html">كيفية إنشاء موعد عبر الإنترنت</a></li>
+<li class="toctree-l3 o_menu_applications_online-appointment_how_to_book"><a class="reference internal" href="../online-appointment/how_to_book.html">How to Book an Appointment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OMR-main"><a class="reference internal" href="#">ريال عماني</a><ul>
+<li class="toctree-l3 o_menu_applications_OMR_omr"><a class="reference internal" href="../OMR/omr.html">إعدادات</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_omr-sheet"><a class="reference internal" href="../OMR/omr-sheet.html">OMR Generate Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exams"><a class="reference internal" href="../OMR/exams.html">امتحانات ريال عماني</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exam-workflow"><a class="reference internal" href="../OMR/exam-workflow.html">سير عمل الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_student-configuration"><a class="reference internal" href="../OMR/student-configuration.html">Student Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OBE-main"><a class="reference internal" href="#">OBE</a><ul>
+<li class="toctree-l3 o_menu_applications_OBE_obe"><a class="reference internal" href="../OBE/obe.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OBE_obe-attainment"><a class="reference internal" href="../OBE/obe-attainment.html">Attainment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_cbcs-main"><a class="reference internal" href="#">Cbcs</a><ul>
+<li class="toctree-l3 o_menu_applications_CBCS_cbcs"><a class="reference internal" href="../CBCS/cbcs.html">Cbcs Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_notice-board-main"><a class="reference internal" href="#">لوح الإعلانات</a><ul>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-admin"><a class="reference internal" href="../notice-board/notice-board-admin.html">كيفية تكوين الإشعار</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-student"><a class="reference internal" href="../notice-board/notice-board-student.html">كيف يمكن للطلاب وأولياء الأمور رؤية الإشعار والتعميم</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_youtube"><a class="reference internal" href="../notice-board/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grade-book-main"><a class="reference internal" href="#">كتاب الصف</a><ul>
+<li class="toctree-l3 o_menu_applications_Gradebook_academic-year"><a class="reference internal" href="../Gradebook/academic-year.html">كيفية إنشاء العام الدراسي</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_assignment-type"><a class="reference internal" href="../Gradebook/assignment-type.html">كيفية إنشاء نوع المهمة</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-scale"><a class="reference internal" href="../Gradebook/grade-scale.html">كيفية إنشاء مقياس الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-table"><a class="reference internal" href="../Gradebook/grade-table.html">كيفية إنشاء جدول الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-template"><a class="reference internal" href="../Gradebook/grade-template.html">كيفية إنشاء قالب التقدير</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-book"><a class="reference internal" href="../Gradebook/grade-book.html">كيفية إنشاء كتاب الصف</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-assignment"><a class="reference internal" href="../Gradebook/grading-assignment.html">كيفية إنشاء مهمة الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-statistics"><a class="reference internal" href="../Gradebook/grade-statistics.html">إحصائيات الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-override"><a class="reference internal" href="../Gradebook/grade-override.html">كيفية تجاوز الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-reports"><a class="reference internal" href="../Gradebook/grading-reports.html">تقارير الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report"><a class="reference internal" href="../Gradebook/print-grade-report.html">كيفية طباعة تقرير التقدير</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report#youtube-video"><a class="reference internal" href="../Gradebook/print-grade-report.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_secure-main"><a class="reference internal" href="#">نسخة آمنة</a><ul>
+<li class="toctree-l3 o_menu_applications_secure_secure-configuration"><a class="reference internal" href="../secure/secure-configuration.html">إعدادات</a></li>
+<li class="toctree-l3 o_menu_applications_secure_gradebook-secure"><a class="reference internal" href="../secure/gradebook-secure.html">نسخة آمنة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_kpi-dashboard-main"><a class="reference internal" href="#">لوحة تحكم مؤشرات الأداء الرئيسية</a><ul>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to"><a class="reference internal" href="../kpi-dashboard/how-to.html">كيفية إنشاء لوحة القيادة</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add"><a class="reference internal" href="../kpi-dashboard/how-to-add.html">كيف ..</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add#youtube-video"><a class="reference internal" href="../kpi-dashboard/how-to-add.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_installation-main"><a class="reference internal" href="#">تثبيت</a><ul>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat"><a class="reference internal" href="../Installation/how-to-install-openeducat.html">الحصول على كود المصدر</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#setting-up-company"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#setting-up-company">تأسيس الشركة</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-create-database"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#how-to-create-database">كيفية إنشاء قاعدة البيانات</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-install-openeducat"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#how-to-install-openeducat">كيفية تثبيت OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#youtube-videos"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#youtube-videos">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-portal-main"><a class="reference internal" href="#">بوابة الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-portal_how-to"><a class="reference internal" href="../student-portal/how-to.html">بوابة الطالب في OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-portal-main"><a class="reference internal" href="#">بوابة الوالدين</a><ul>
+<li class="toctree-l3 o_menu_applications_parent-portal_how-to"><a class="reference internal" href="../parent-portal/how-to.html">بوابة الوالدين في OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_how-to-configure-main"><a class="reference internal" href="#">كيفية التكوين</a><ul>
+<li class="toctree-l3 o_menu_applications_how-to-configure_how-to"><a class="reference internal" href="../how-to-configure/how-to.html">كيفية التكوين</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_helpdesk-main"><a class="reference internal" href="../helpdesk-main.html">مكتب المساعدة</a><ul>
+<li class="toctree-l3 o_menu_applications_helpdesk_overview"><a class="reference internal" href="#">ملخص</a><ul>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_getting_started"><a class="reference internal" href="../helpdesk/overview/getting_started.html">ابدء</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_reports"><a class="reference internal" href="../helpdesk/overview/reports.html">تقارير لدعم أفضل</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_forum_and_elearning"><a class="reference internal" href="../helpdesk/overview/forum_and_elearning.html">المنتدى والتعليم الالكتروني</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_ratings"><a class="reference internal" href="../helpdesk/overview/ratings.html">التقييمات</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_no-code-studio-main"><a class="reference internal" href="../no-code-studio-main.html">استوديو بدون كود</a><ul>
+<li class="toctree-l3 o_menu_applications_no-code-studio_concepts"><a class="reference internal" href="#">المفاهيم</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_general"><a class="reference internal" href="../no-code-studio/concepts/understanding_general.html">فهم المفاهيم العامة</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_automated_actions"><a class="reference internal" href="../no-code-studio/concepts/understanding_automated_actions.html">فهم الإجراءات الآلية</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_use_cases"><a class="reference internal" href="#">استخدم حالات</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_models_fields"><a class="reference internal" href="../no-code-studio/use_cases/models_fields.html">حالات الاستخدام المتقدمة: إنشاء النماذج وإضافة الحقول</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_filters_status_bar"><a class="reference internal" href="../no-code-studio/use_cases/filters_status_bar.html">حالات الاستخدام المتقدمة: المرشحات وشريط الحالة</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_automated_actions"><a class="reference internal" href="../no-code-studio/use_cases/automated_actions.html">حالات الاستخدام المتقدمة: الإجراءات الآلية</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_how_to"><a class="reference internal" href="#">كيف</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_how_to_reports"><a class="reference internal" href="../no-code-studio/how_to/reports.html">تخصيص التقارير</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_multi-approval-main"><a class="reference internal" href="../multi-approval-main.html">الموافقة الكل في واحد</a><ul>
+<li class="toctree-l3 o_menu_applications_multi-approval_multi-level-approval"><a class="reference internal" href="../multi-approval/multi-level-approval.html">موافقة المبيعات متعددة المستويات</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_marketing-automation-main"><a class="reference internal" href="../marketing-automation-main.html">التسويق الآلي</a><ul>
+<li class="toctree-l3 o_menu_applications_marketing_automation_advanced"><a class="reference internal" href="#">متقدم</a><ul>
+<li class="toctree-l4 o_menu_applications_marketing_automation_advanced_understanding_metrics"><a class="reference internal" href="../marketing_automation/advanced/understanding_metrics.html">فهم المقاييس</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dms-main"><a class="reference internal" href="#">نظام ضبط وترتيب الوثائق</a><ul>
+<li class="toctree-l3 o_menu_applications_dms_dms"><a class="reference internal" href="../dms/dms.html">نظام ضبط وترتيب الوثائق</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_social-marketing-main"><a class="reference internal" href="../social-marketing-main.html">تسويق وسائل الاعلام الاجتماعية</a><ul>
+<li class="toctree-l3 o_menu_applications_social-marketing_essentials"><a class="reference internal" href="#">أساسيات</a><ul>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_essentials"><a class="reference internal" href="../social-marketing/essentials/social_essentials.html">أساسيات التسويق الاجتماعي</a></li>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_campaigns"><a class="reference internal" href="../social-marketing/essentials/social_campaigns.html">حملات التسويق الاجتماعي</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_advance-accounting-main"><a class="reference internal" href="#">المحاسبة المسبقة</a><ul>
+<li class="toctree-l3 o_menu_applications_advance-accounting_reporting"><a class="reference internal" href="../advance-accounting/reporting.html">إعداد التقارير</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_whatsapp-integration-main"><a class="reference internal" href="#">التكامل واتس اب</a><ul>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Configuration"><a class="reference internal" href="../whatsapp-integration/Whatsapp-Business-Configuration.html">تكوين واتس اب للأعمال</a></li>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Important-Notes"><a class="reference internal" href="../whatsapp-integration/Whatsapp-Business-Important-Notes.html">ملاحظات هامة على الواتس اب للأعمال</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_wordpress-oauth2-main"><a class="reference internal" href="#">WordPress OAuth2 SSO Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_wordpress-oauth2_wordpress-oauth2-configure"><a class="reference internal" href="../wordpress-oauth2/wordpress-oauth2-configure.html">How to Configure WordPress SSO</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_esign-main"><a class="reference internal" href="#">التوقيع الإلكتروني</a><ul>
+<li class="toctree-l3 o_menu_applications_esign_esign"><a class="reference internal" href="../esign/esign.html">قم بتحميل المستند وتحرير الحقل للتوقيع</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#add-different-type-of-input-in-document"><a class="reference internal" href="../esign/esign.html#add-different-type-of-input-in-document">إضافة نوع مختلف من الإدخال في المستند</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#send-document-for-sign"><a class="reference internal" href="../esign/esign.html#send-document-for-sign">إرسال وثيقة للتوقيع</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#sign-the-document"><a class="reference internal" href="../esign/esign.html#sign-the-document">قم بالتوقيع على الوثيقة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-withdraw-main"><a class="reference internal" href="#">Student Withdrawal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-withdrawal_student_withdrawal"><a class="reference internal" href="../student-withdrawal/student_withdrawal.html">Student Withdrawal</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-mentor-main"><a class="reference internal" href="#">Student Mentor</a><ul>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor"><a class="reference internal" href="../student-mentor/student_mentor.html"><strong>Student Mentor</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#mentorship-allocation-flow"><a class="reference internal" href="../student-mentor/student_mentor.html#mentorship-allocation-flow"><strong>Mentorship Allocation Flow</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#student-configuration"><a class="reference internal" href="../student-mentor/student_mentor.html#student-configuration"><strong>Student Configuration</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_desk-registry-main"><a class="reference internal" href="#">Desk-Registry</a><ul>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-configuration"><a class="reference internal" href="../desk-registry/desk-configuration.html">Desk Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_overview-dashboard"><a class="reference internal" href="../desk-registry/overview-dashboard.html">Dashboard Overview</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-register"><a class="reference internal" href="../desk-registry/desk-register.html">Desk-Register</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-analysis"><a class="reference internal" href="../desk-registry/desk-analysis.html">Desk Analysis</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_legal"><a class="reference internal" href="#">قانوني</a><ul>
+<li class="toctree-l2 o_menu_legal_legal"><a class="reference internal" href="../../legal/legal.html">التراخيص</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+    </noscript>
+    
+    <nav id="o_menu" class="o_side_nav">
+        <div class="o_mobile-overlay" data-bs-toggle="collapse" data-bs-target="#o_menu"></div>
+        <div class="o_side_nav-inner border-end">
+                
+                <aside id="o_page_toc_in_nav" class="o_page_toc o_in_nav_toc border-bottom pt-3 pb-3" hidden><div class="o_page_toc_nav mt-1">
+    <h5>على هذه الصفحة</h5>
+    <ul>
+<li><a class="reference internal" href="#">كيفية تكوين Bigbluebutton</a><ul>
+<li><a class="reference internal" href="#configuration-steps-for-bigbluebutton">خطوات التكوين لـ Bigbluebutton</a></li>
+<li><a class="reference internal" href="#company-level-configuration">تكوين مستوى الشركة</a></li>
+</ul>
+</li>
+</ul>
+ 
+</div>
+                </aside>
+            <div id="o_main_toctree" class="o_main_toc mt-3" hidden>
+
+
+<ul class="current">
+<li class="toctree-l1 o_menu_administration"><a class="reference internal" href="../../administration.html">التثبيت والصيانة</a><ul>
+<li class="toctree-l2 o_menu_administration_install"><a class="reference internal" href="../../administration/install.html">ثَبَّتَ</a><ul>
+<li class="toctree-l3 o_menu_administration_install_online"><a class="reference internal" href="../../administration/install/online.html">متصل</a></li>
+<li class="toctree-l3 o_menu_administration_install_packages"><a class="reference internal" href="../../administration/install/packages.html">المثبتات المعبأة</a></li>
+<li class="toctree-l3 o_menu_administration_install_source"><a class="reference internal" href="../../administration/install/source.html">مصدر</a></li>
+<li class="toctree-l3 o_menu_administration_install_deploy"><a class="reference internal" href="../../administration/install/deploy.html">أعدادات النظام</a></li>
+<li class="toctree-l3 o_menu_administration_install_cdn"><a class="reference internal" href="../../administration/install/cdn.html">إعداد شبكة توصيل المحتوى (CDN)</a></li>
+<li class="toctree-l3 o_menu_administration_install_email_gateway"><a class="reference internal" href="../../administration/install/email_gateway.html">بوابة البريد الإلكتروني</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_maintain"><a class="reference internal" href="#">يحافظ على</a><ul>
+<li class="toctree-l3 o_menu_administration_maintain_domain_names"><a class="reference internal" href="../../administration/maintain/domain_names.html">أسماء النطاقات</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_azure_oauth"><a class="reference internal" href="../../administration/maintain/azure_oauth.html">قم بتوصيل Microsoft Outlook 365 بـ Odoo باستخدام Azure OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_google_oauth"><a class="reference internal" href="../../administration/maintain/google_oauth.html">قم بتوصيل Gmail بـ Odoo باستخدام Google OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_mailjet_api"><a class="reference internal" href="../../administration/maintain/mailjet_api.html">واجهة برمجة تطبيقات ميل جيت</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_update"><a class="reference internal" href="../../administration/maintain/update.html">تحديثات بوجفيك</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_enterprise"><a class="reference internal" href="../../administration/maintain/enterprise.html">التبديل من المجتمع إلى المؤسسة</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_hosting_changes"><a class="reference internal" href="../../administration/maintain/hosting_changes.html">تغيير حل الاستضافة</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_odoo_online"><a class="reference internal" href="../../administration/maintain/odoo_online.html">إدارة قاعدة بيانات Odoo عبر الإنترنت</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_on_premise"><a class="reference internal" href="../../administration/maintain/on_premise.html">إدارة قواعد البيانات في مقر العمل</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_upgrade"><a class="reference internal" href="../../administration/upgrade.html">يرقي</a></li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_getting-started"><a class="reference internal" href="#">ابدء</a><ul>
+<li class="toctree-l2 o_menu_getting-started_getting-started"><a class="reference internal" href="../../getting-started/getting-started.html">الحصول على كود المصدر</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-database"><a class="reference internal" href="../../getting-started/getting-started.html#create-database">إنشاء قاعدة بيانات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-company"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-company">تأسيس الشركة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#accounting-setup"><a class="reference internal" href="../../getting-started/getting-started.html#accounting-setup">إعداد المحاسبة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#install-openeducat"><a class="reference internal" href="../../getting-started/getting-started.html#install-openeducat">قم بتثبيت OpenEduCat</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configure-website"><a class="reference internal" href="../../getting-started/getting-started.html#configure-website">تكوين موقع الويب</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configuring-in-features"><a class="reference internal" href="../../getting-started/getting-started.html#configuring-in-features">التكوين في الميزات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-academic-year"><a class="reference internal" href="../../getting-started/getting-started.html#create-academic-year">إنشاء سنة دراسية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-course"><a class="reference internal" href="../../getting-started/getting-started.html#create-course">إنشاء دورة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-subject"><a class="reference internal" href="../../getting-started/getting-started.html#create-subject">إنشاء الموضوع</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-batch"><a class="reference internal" href="../../getting-started/getting-started.html#create-batch">إنشاء دفعة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-faculty"><a class="reference internal" href="../../getting-started/getting-started.html#create-faculty">إنشاء كلية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-outgoing-email"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-outgoing-email">إعداد البريد الإلكتروني الصادر</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#user-of-faculty"><a class="reference internal" href="../../getting-started/getting-started.html#user-of-faculty">مستخدم الكلية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-user-for-backoffice-admin"><a class="reference internal" href="../../getting-started/getting-started.html#create-user-for-backoffice-admin">إنشاء مستخدم لإدارة المكتب الخلفي</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-fees-and-fees-terms"><a class="reference internal" href="../../getting-started/getting-started.html#setting-of-fees-and-fees-terms">تحديد الرسوم وشروط الرسوم</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-admission-register"><a class="reference internal" href="../../getting-started/getting-started.html#create-admission-register">إنشاء سجل القبول</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-student-user"><a class="reference internal" href="../../getting-started/getting-started.html#create-student-user">إنشاء مستخدم الطالب</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setup-classroom"><a class="reference internal" href="../../getting-started/getting-started.html#setup-classroom">إعداد الفصول الدراسية</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-timetable"><a class="reference internal" href="../../getting-started/getting-started.html#setting-up-timetable">إعداد الجدول الزمني</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#allocating-assignments"><a class="reference internal" href="../../getting-started/getting-started.html#allocating-assignments">تخصيص المهام</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#grading-assignments"><a class="reference internal" href="../../getting-started/getting-started.html#grading-assignments">مهام الدرجات</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#parent-information"><a class="reference internal" href="../../getting-started/getting-started.html#parent-information">معلومات الوالدين</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#lms-setup"><a class="reference internal" href="../../getting-started/getting-started.html#lms-setup">إعداد نظام إدارة التعلم</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#quiz-setup"><a class="reference internal" href="../../getting-started/getting-started.html#quiz-setup">إعداد الاختبار</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-translation"><a class="reference internal" href="../../getting-started/getting-started.html#setting-of-translation">إعداد الترجمة</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#youtube-video"><a class="reference internal" href="../../getting-started/getting-started.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current o_menu_applications"><a class="reference internal" href="../../applications.html">التطبيقات</a><ul class="current">
+<li class="toctree-l2 o_menu_applications_openeducat-main"><a class="reference internal" href="#">SIS</a><ul>
+<li class="toctree-l3 o_menu_applications_openeducat_program-openeducat"><a class="reference internal" href="../openeducat/program-openeducat.html">Program Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_course-openeducat"><a class="reference internal" href="../openeducat/course-openeducat.html">إدارة الدورة</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_subject-openeducat"><a class="reference internal" href="../openeducat/subject-openeducat.html">إدارة الموضوع</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_academic-plan"><a class="reference internal" href="../openeducat/academic-plan.html">Academic Plan Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-openeducat"><a class="reference internal" href="../openeducat/student-openeducat.html">طالب</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_faculty-openeducat"><a class="reference internal" href="../openeducat/faculty-openeducat.html">كلية</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_convocation-openeducat"><a class="reference internal" href="../openeducat/convocation-openeducat.html">Convocation</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_class-room-openeducat"><a class="reference internal" href="../openeducat/class-room-openeducat.html">إدارة الغرف الصفية</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_fees-openeducat"><a class="reference internal" href="../openeducat/fees-openeducat.html">إدارة الرسوم</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-feedback"><a class="reference internal" href="../openeducat/student-feedback.html">Student Feedback</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_basic-openeducat"><a class="reference internal" href="../openeducat/basic-openeducat.html">التكوين الأساسي</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_dashboard-openeducate"><a class="reference internal" href="../openeducat/dashboard-openeducate.html">لوحة القيادة</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_how-to"><a class="reference internal" href="../openeducat/how-to.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_enrollment-main"><a class="reference internal" href="#">التسجيل</a><ul>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-admission-register"><a class="reference internal" href="../enrollment/enrollment-admission-register.html">سجلات القبول</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-registration"><a class="reference internal" href="../enrollment/enrollment-registration.html">التطبيقات</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-workflow"><a class="reference internal" href="../enrollment/enrollment-workflow.html">سير عمل التسجيل</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-youtube"><a class="reference internal" href="../enrollment/enrollment-youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-main"><a class="reference internal" href="#">تعيينات</a><ul>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-type"><a class="reference internal" href="../Assignments/assignment-type.html">تعيينات</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assigment-submission"><a class="reference internal" href="../Assignments/assigment-submission.html">تقديمات المهمة</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-videos"><a class="reference internal" href="../Assignments/assignment-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-rubrics-main"><a class="reference internal" href="#">عناوين المهام</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-template"><a class="reference internal" href="../assignment-rubrics/rubrics-template.html">قالب العناوين</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment.html">مهمة العناوين</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-submission"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment-submission.html">تقديم الواجبات</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-video"><a class="reference internal" href="../assignment-rubrics/rubrics-assignment-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-annotation-main"><a class="reference internal" href="#">شروح الواجب</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-annotation_annotations"><a class="reference internal" href="../assignment-annotation/annotations.html">شروح الواجب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_asset-request-main"><a class="reference internal" href="#">طلب الأصول</a><ul>
+<li class="toctree-l3 o_menu_applications_asset-request_assets"><a class="reference internal" href="../asset-request/assets.html">أصل</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_asset-request-reason"><a class="reference internal" href="../asset-request/asset-request-reason.html">سبب طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_assets-request"><a class="reference internal" href="../asset-request/assets-request.html">طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_request-approval"><a class="reference internal" href="../asset-request/request-approval.html">الموافقة على طلب الأصول</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_youtube"><a class="reference internal" href="../asset-request/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_attendance-main"><a class="reference internal" href="#">حضور</a><ul>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-register"><a class="reference internal" href="../Attendance/attendance-register.html">تسجيل الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-sheet"><a class="reference internal" href="../Attendance/attendance-sheet.html">ورقة الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-manage"><a class="reference internal" href="../Attendance/attendance-manage.html">إدارة الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-face-recognition"><a class="reference internal" href="../Attendance/attendance-face-recognition.html">التعرف على الوجوه الحضور</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-videos"><a class="reference internal" href="../Attendance/attendance-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_campus-main"><a class="reference internal" href="#">حرم الجامعة</a><ul>
+<li class="toctree-l3 o_menu_applications_campus_campus_overview"><a class="reference internal" href="../campus/campus_overview.html">Campus Overview</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_configuration"><a class="reference internal" href="../campus/campus_configuration.html">Campus Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_allocation_workflow"><a class="reference internal" href="../campus/campus_allocation_workflow.html">Hostel Allocation Workflow</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_daily_operations"><a class="reference internal" href="../campus/campus_daily_operations.html">Campus Daily Operations</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_visitor_management"><a class="reference internal" href="../campus/campus_visitor_management.html">Visitor Management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dynamic-admission-main"><a class="reference internal" href="#">القبول الديناميكي</a><ul>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-template"><a class="reference internal" href="../dynamic-admission/admission-template.html">نموذج القبول</a></li>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-register"><a class="reference internal" href="../dynamic-admission/admission-register.html">سجل القبول</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_exam-main"><a class="reference internal" href="#">الامتحانات</a><ul>
+<li class="toctree-l3 o_menu_applications_exam_exam-configuration"><a class="reference internal" href="../exam/exam-configuration.html">تكوين الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-session"><a class="reference internal" href="../exam/exam-session.html">جلسات الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-details"><a class="reference internal" href="../exam/exam-details.html">الامتحانات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-attendees"><a class="reference internal" href="../exam/exam-attendees.html">الحاضرين للامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-template"><a class="reference internal" href="../exam/result-template.html">قالب النتيجة</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-register"><a class="reference internal" href="../exam/marksheet-register.html">سجلات ورقة العلامات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-details"><a class="reference internal" href="../exam/marksheet-details.html">خطوط ورقة العلامات</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-details"><a class="reference internal" href="../exam/result-details.html">خطوط النتيجة</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-videos"><a class="reference internal" href="../exam/exam-videos.html">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_google-meet-main"><a class="reference internal" href="#">جوجل ميت</a><ul>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-configure"><a class="reference internal" href="../google-meet/google-meet-configure.html">كيفية تكوين جوجل ميت</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-openeducat-configure"><a class="reference internal" href="../google-meet/google-meet-openeducat-configure.html">تكامل Google Meet في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-video"><a class="reference internal" href="../google-meet/google-meet-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_microsoft-teams-main"><a class="reference internal" href="#">فرق مايكروسوفت</a><ul>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-configure"><a class="reference internal" href="../microsoft-teams/microsoft-teams-configure.html">كيفية تكوين فرق مايكروسوفت</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-openeducat-configure"><a class="reference internal" href="../microsoft-teams/microsoft-teams-openeducat-configure.html">تكامل فرق Microsoft في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-video"><a class="reference internal" href="../microsoft-teams/microsoft-teams-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_zoom-main"><a class="reference internal" href="#">تكبير</a><ul>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-configure"><a class="reference internal" href="../Zoom/zoom-configure.html">كيفية تكوين التكبير</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-openeducat-configure"><a class="reference internal" href="../Zoom/zoom-openeducat-configure.html">تكامل التكبير في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-video"><a class="reference internal" href="../Zoom/zoom-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current o_menu_applications_bigbluebutton-main"><a class="reference internal" href="#">Bigbluebutton</a><ul class="current">
+<li class="toctree-l3 current o_menu_applications_Bigbluebutton_"><a class="current reference internal" href="#">كيفية تكوين Bigbluebutton</a></li>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-video"><a class="reference internal" href="bbb-video.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_skype-meet-main"><a class="reference internal" href="#">لقاء سكايب</a><ul>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure"><a class="reference internal" href="../skype-meet/skype-meet-configure.html">تكامل Skype Meet في OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure#youtube-video"><a class="reference internal" href="../skype-meet/skype-meet-configure.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_jitsi-main"><a class="reference internal" href="#">جيتسي</a><ul>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure"><a class="reference internal" href="../Jitsi/jitsi-configure.html">كيفية ضبط جيتسي</a></li>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure#youtube-video"><a class="reference internal" href="../Jitsi/jitsi-configure.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_quiz-main"><a class="reference internal" href="#">اختبار</a><ul>
+<li class="toctree-l3 o_menu_applications_quiz_quiz"><a class="reference internal" href="../quiz/quiz.html">بنك الأسئلة</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#quiz-exams"><a class="reference internal" href="../quiz/quiz.html#quiz-exams">مسابقة / الامتحانات</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#anti-cheating"><a class="reference internal" href="../quiz/quiz.html#anti-cheating">مكافحة الغش</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#configuration"><a class="reference internal" href="../quiz/quiz.html#configuration">إعدادات</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_library-main"><a class="reference internal" href="#">مكتبة</a><ul>
+<li class="toctree-l3 o_menu_applications_library_library-configuration"><a class="reference internal" href="../library/library-configuration.html">تكوين المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-creation"><a class="reference internal" href="../library/media-creation.html">وسائط</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-unit"><a class="reference internal" href="../library/media-unit.html">وحدة الإعلام</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-card-allocation"><a class="reference internal" href="../library/library-card-allocation.html">بطاقات المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-movement"><a class="reference internal" href="../library/media-movement.html">الحركات الإعلامية</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-request"><a class="reference internal" href="../library/media-request.html">طلبات الوسائط</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-dashboard"><a class="reference internal" href="../library/library-dashboard.html">لوحة تحكم المكتبة</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-barcode"><a class="reference internal" href="../library/library-barcode.html">مسح الباركود</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-videos"><a class="reference internal" href="../library/library-videos.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_digital-library-main"><a class="reference internal" href="#">المكتبة الرقمية</a><ul>
+<li class="toctree-l3 o_menu_applications_digital-library_category"><a class="reference internal" href="../digital-library/category.html">كيفية إنشاء الفئة</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_material"><a class="reference internal" href="../digital-library/material.html">كيفية إنشاء المواد</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book"><a class="reference internal" href="../digital-library/read-book.html">قراءة الكتاب</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book#listen-audiobook"><a class="reference internal" href="../digital-library/read-book.html#listen-audiobook">استمع للكتاب الصوتي</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_youtube"><a class="reference internal" href="../digital-library/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_timetable-main"><a class="reference internal" href="#">الجدول الزمني</a><ul>
+<li class="toctree-l3 o_menu_applications_timetable_timetable-sessions"><a class="reference internal" href="../timetable/timetable-sessions.html">الجلسات</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_constraint"><a class="reference internal" href="../timetable/constraint.html">قيد</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_lesson-planning"><a class="reference internal" href="../timetable/lesson-planning.html">تخطيط الدرس</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session"><a class="reference internal" href="../timetable/generate-session.html">توليد الجلسات</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session#youtube-video"><a class="reference internal" href="../timetable/generate-session.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_thesis-main"><a class="reference internal" href="#">Thesis</a><ul>
+<li class="toctree-l3 o_menu_applications_thesis_configuration"><a class="reference internal" href="../thesis/configuration.html">Thesis Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_registration"><a class="reference internal" href="../thesis/registration.html">Thesis Registration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_progress-report"><a class="reference internal" href="../thesis/progress-report.html">Progress Reports</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_extension-request"><a class="reference internal" href="../thesis/extension-request.html">Extension Requests</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_submission"><a class="reference internal" href="../thesis/submission.html">Submission</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_transportation-main"><a class="reference internal" href="#">مواصلات</a><ul>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-routes"><a class="reference internal" href="../transportation/transportation-routes.html">تكوين المسارات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-stops"><a class="reference internal" href="../transportation/transportation-stops.html">تكوين توقف</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-trips"><a class="reference internal" href="../transportation/transportation-trips.html">رحلات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-vehicles"><a class="reference internal" href="../transportation/transportation-vehicles.html">مركبات</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-plans"><a class="reference internal" href="../transportation/transportation-plans.html">تكوين الخطط</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-route-register"><a class="reference internal" href="../transportation/transportation-route-register.html">تكوين تسجيل الطريق</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement"><a class="reference internal" href="../transportation/transportation-agreement.html">تكوين اتفاقية النقل</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement#youtube-video"><a class="reference internal" href="../transportation/transportation-agreement.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lms-main"><a class="reference internal" href="#">نظام إدارة التعلم</a><ul>
+<li class="toctree-l3 o_menu_applications_lms_lms-course"><a class="reference internal" href="../lms/lms-course.html">دورة</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#h5p"><a class="reference internal" href="../lms/lms-course.html#h5p"><strong>H5P</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#configuration"><a class="reference internal" href="../lms/lms-course.html#configuration"><strong>Configuration</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale"><a class="reference internal" href="../lms/lms-sale.html">LMS Sale</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale#sell-your-course"><a class="reference internal" href="../lms/lms-sale.html#sell-your-course"><strong>Sell Your Course</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-blog"><a class="reference internal" href="../lms/lms-blog.html">مدونة</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-forum"><a class="reference internal" href="../lms/lms-forum.html">المنتدى</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-gamification"><a class="reference internal" href="../lms/lms-gamification.html">التلعيب</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-survey"><a class="reference internal" href="../lms/lms-survey.html">استطلاع</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-main"><a class="reference internal" href="#">الأبوين</a><ul>
+<li class="toctree-l3 o_menu_applications_parent_parent-details"><a class="reference internal" href="../parent/parent-details.html">الأبوين</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_discipline-main"><a class="reference internal" href="#">تأديب</a><ul>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-misbehaviour-category"><a class="reference internal" href="../discipline/discipline-misbehaviour-category.html">تكوين فئات سوء السلوك</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record"><a class="reference internal" href="../discipline/discipline-record.html">سجلات الانضباط</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record#youtube-video"><a class="reference internal" href="../discipline/discipline-record.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-attendances-main"><a class="reference internal" href="#">حضور الطلاب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk"><a class="reference internal" href="../student-attendances/student-attendance-kiosk.html">وضع كشك حضور الطلاب</a></li>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk#youtube-video"><a class="reference internal" href="../student-attendances/student-attendance-kiosk.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grievance-main"><a class="reference internal" href="#">التظلم</a><ul>
+<li class="toctree-l3 o_menu_applications_grievance_gms-category"><a class="reference internal" href="../grievance/gms-category.html">فئة التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_gms-team"><a class="reference internal" href="../grievance/gms-team.html">فرق التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_grievence-request"><a class="reference internal" href="../grievance/grievence-request.html">طلب التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_take-action"><a class="reference internal" href="../grievance/take-action.html">أبدي فعل</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_workflow"><a class="reference internal" href="../grievance/workflow.html">سير العمل في التظلم</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_youtube"><a class="reference internal" href="../grievance/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lesson-main"><a class="reference internal" href="#">تخطيط الدرس</a><ul>
+<li class="toctree-l3 o_menu_applications_lesson-planning_lesson-planning"><a class="reference internal" href="../lesson-planning/lesson-planning.html">تخطيط الدرس</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_live-classroom-main"><a class="reference internal" href="#">الفصل الدراسي المباشر</a><ul>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-classroom"><a class="reference internal" href="../live-classroom/live-classroom.html">الفصل الدراسي المباشر</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attendance"><a class="reference internal" href="../live-classroom/live-attendance.html">الحضور المباشر</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-assignment"><a class="reference internal" href="../live-classroom/live-assignment.html">الواجبات الحية</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attentiveness"><a class="reference internal" href="../live-classroom/live-attentiveness.html">الاهتمام المباشر</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_placement-main"><a class="reference internal" href="#">تحديد مستوى</a><ul>
+<li class="toctree-l3 o_menu_applications_placement_job-details"><a class="reference internal" href="../placement/job-details.html">وظيفة</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details"><a class="reference internal" href="../placement/placement-details.html">Placements</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details#youtube-videos"><a class="reference internal" href="../placement/placement-details.html#youtube-videos">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_alumni-main"><a class="reference internal" href="#">الخريجون</a><ul>
+<li class="toctree-l3 o_menu_applications_alumni_alumni"><a class="reference internal" href="../alumni/alumni.html">مجموعة الخريجين</a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job"><a class="reference internal" href="../alumni/alumni.html#alumni-job"><strong>Alumni Job</strong></a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job-portal"><a class="reference internal" href="../alumni/alumni.html#alumni-job-portal"><strong>Alumni Job Portal</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-progression-main"><a class="reference internal" href="#">تقدم الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-progression_student-progression"><a class="reference internal" href="../student-progression/student-progression.html">تقدم الطالب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-skill-assessment-main"><a class="reference internal" href="#">تقييم مهارات الطلاب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-skill-assessment_student-skill-assessment"><a class="reference internal" href="../student-skill-assessment/student-skill-assessment.html">تقييم مهارات الطلاب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-leave-request-main"><a class="reference internal" href="#">طلب إجازة الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-leave-request_admin-student-leave"><a class="reference internal" href="../student-leave-request/admin-student-leave.html">تكوين جانب المسؤول</a></li>
+<li class="toctree-l3 o_menu_applications_student-leave-request_student-leave"><a class="reference internal" href="../student-leave-request/student-leave.html">كيف يمكن للطلاب وأولياء الأمور التقدم بطلب إجازة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_online-appointment-main"><a class="reference internal" href="#">موعد عبر الإنترنت</a><ul>
+<li class="toctree-l3 o_menu_applications_online-appointment_how-to-create"><a class="reference internal" href="../online-appointment/how-to-create.html">كيفية إنشاء موعد عبر الإنترنت</a></li>
+<li class="toctree-l3 o_menu_applications_online-appointment_how_to_book"><a class="reference internal" href="../online-appointment/how_to_book.html">How to Book an Appointment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OMR-main"><a class="reference internal" href="#">ريال عماني</a><ul>
+<li class="toctree-l3 o_menu_applications_OMR_omr"><a class="reference internal" href="../OMR/omr.html">إعدادات</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_omr-sheet"><a class="reference internal" href="../OMR/omr-sheet.html">OMR Generate Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exams"><a class="reference internal" href="../OMR/exams.html">امتحانات ريال عماني</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exam-workflow"><a class="reference internal" href="../OMR/exam-workflow.html">سير عمل الامتحان</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_student-configuration"><a class="reference internal" href="../OMR/student-configuration.html">Student Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OBE-main"><a class="reference internal" href="#">OBE</a><ul>
+<li class="toctree-l3 o_menu_applications_OBE_obe"><a class="reference internal" href="../OBE/obe.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OBE_obe-attainment"><a class="reference internal" href="../OBE/obe-attainment.html">Attainment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_cbcs-main"><a class="reference internal" href="#">Cbcs</a><ul>
+<li class="toctree-l3 o_menu_applications_CBCS_cbcs"><a class="reference internal" href="../CBCS/cbcs.html">Cbcs Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_notice-board-main"><a class="reference internal" href="#">لوح الإعلانات</a><ul>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-admin"><a class="reference internal" href="../notice-board/notice-board-admin.html">كيفية تكوين الإشعار</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-student"><a class="reference internal" href="../notice-board/notice-board-student.html">كيف يمكن للطلاب وأولياء الأمور رؤية الإشعار والتعميم</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_youtube"><a class="reference internal" href="../notice-board/youtube.html">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grade-book-main"><a class="reference internal" href="#">كتاب الصف</a><ul>
+<li class="toctree-l3 o_menu_applications_Gradebook_academic-year"><a class="reference internal" href="../Gradebook/academic-year.html">كيفية إنشاء العام الدراسي</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_assignment-type"><a class="reference internal" href="../Gradebook/assignment-type.html">كيفية إنشاء نوع المهمة</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-scale"><a class="reference internal" href="../Gradebook/grade-scale.html">كيفية إنشاء مقياس الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-table"><a class="reference internal" href="../Gradebook/grade-table.html">كيفية إنشاء جدول الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-template"><a class="reference internal" href="../Gradebook/grade-template.html">كيفية إنشاء قالب التقدير</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-book"><a class="reference internal" href="../Gradebook/grade-book.html">كيفية إنشاء كتاب الصف</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-assignment"><a class="reference internal" href="../Gradebook/grading-assignment.html">كيفية إنشاء مهمة الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-statistics"><a class="reference internal" href="../Gradebook/grade-statistics.html">إحصائيات الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-override"><a class="reference internal" href="../Gradebook/grade-override.html">كيفية تجاوز الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-reports"><a class="reference internal" href="../Gradebook/grading-reports.html">تقارير الدرجات</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report"><a class="reference internal" href="../Gradebook/print-grade-report.html">كيفية طباعة تقرير التقدير</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report#youtube-video"><a class="reference internal" href="../Gradebook/print-grade-report.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_secure-main"><a class="reference internal" href="#">نسخة آمنة</a><ul>
+<li class="toctree-l3 o_menu_applications_secure_secure-configuration"><a class="reference internal" href="../secure/secure-configuration.html">إعدادات</a></li>
+<li class="toctree-l3 o_menu_applications_secure_gradebook-secure"><a class="reference internal" href="../secure/gradebook-secure.html">نسخة آمنة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_kpi-dashboard-main"><a class="reference internal" href="#">لوحة تحكم مؤشرات الأداء الرئيسية</a><ul>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to"><a class="reference internal" href="../kpi-dashboard/how-to.html">كيفية إنشاء لوحة القيادة</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add"><a class="reference internal" href="../kpi-dashboard/how-to-add.html">كيف ..</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add#youtube-video"><a class="reference internal" href="../kpi-dashboard/how-to-add.html#youtube-video">فيديو يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_installation-main"><a class="reference internal" href="#">تثبيت</a><ul>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat"><a class="reference internal" href="../Installation/how-to-install-openeducat.html">الحصول على كود المصدر</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#setting-up-company"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#setting-up-company">تأسيس الشركة</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-create-database"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#how-to-create-database">كيفية إنشاء قاعدة البيانات</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-install-openeducat"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#how-to-install-openeducat">كيفية تثبيت OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#youtube-videos"><a class="reference internal" href="../Installation/how-to-install-openeducat.html#youtube-videos">فيديوهات يوتيوب</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-portal-main"><a class="reference internal" href="#">بوابة الطالب</a><ul>
+<li class="toctree-l3 o_menu_applications_student-portal_how-to"><a class="reference internal" href="../student-portal/how-to.html">بوابة الطالب في OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-portal-main"><a class="reference internal" href="#">بوابة الوالدين</a><ul>
+<li class="toctree-l3 o_menu_applications_parent-portal_how-to"><a class="reference internal" href="../parent-portal/how-to.html">بوابة الوالدين في OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_how-to-configure-main"><a class="reference internal" href="#">كيفية التكوين</a><ul>
+<li class="toctree-l3 o_menu_applications_how-to-configure_how-to"><a class="reference internal" href="../how-to-configure/how-to.html">كيفية التكوين</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_helpdesk-main"><a class="reference internal" href="../helpdesk-main.html">مكتب المساعدة</a><ul>
+<li class="toctree-l3 o_menu_applications_helpdesk_overview"><a class="reference internal" href="#">ملخص</a><ul>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_getting_started"><a class="reference internal" href="../helpdesk/overview/getting_started.html">ابدء</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_reports"><a class="reference internal" href="../helpdesk/overview/reports.html">تقارير لدعم أفضل</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_forum_and_elearning"><a class="reference internal" href="../helpdesk/overview/forum_and_elearning.html">المنتدى والتعليم الالكتروني</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_ratings"><a class="reference internal" href="../helpdesk/overview/ratings.html">التقييمات</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_no-code-studio-main"><a class="reference internal" href="../no-code-studio-main.html">استوديو بدون كود</a><ul>
+<li class="toctree-l3 o_menu_applications_no-code-studio_concepts"><a class="reference internal" href="#">المفاهيم</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_general"><a class="reference internal" href="../no-code-studio/concepts/understanding_general.html">فهم المفاهيم العامة</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_automated_actions"><a class="reference internal" href="../no-code-studio/concepts/understanding_automated_actions.html">فهم الإجراءات الآلية</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_use_cases"><a class="reference internal" href="#">استخدم حالات</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_models_fields"><a class="reference internal" href="../no-code-studio/use_cases/models_fields.html">حالات الاستخدام المتقدمة: إنشاء النماذج وإضافة الحقول</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_filters_status_bar"><a class="reference internal" href="../no-code-studio/use_cases/filters_status_bar.html">حالات الاستخدام المتقدمة: المرشحات وشريط الحالة</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_automated_actions"><a class="reference internal" href="../no-code-studio/use_cases/automated_actions.html">حالات الاستخدام المتقدمة: الإجراءات الآلية</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_how_to"><a class="reference internal" href="#">كيف</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_how_to_reports"><a class="reference internal" href="../no-code-studio/how_to/reports.html">تخصيص التقارير</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_multi-approval-main"><a class="reference internal" href="../multi-approval-main.html">الموافقة الكل في واحد</a><ul>
+<li class="toctree-l3 o_menu_applications_multi-approval_multi-level-approval"><a class="reference internal" href="../multi-approval/multi-level-approval.html">موافقة المبيعات متعددة المستويات</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_marketing-automation-main"><a class="reference internal" href="../marketing-automation-main.html">التسويق الآلي</a><ul>
+<li class="toctree-l3 o_menu_applications_marketing_automation_advanced"><a class="reference internal" href="#">متقدم</a><ul>
+<li class="toctree-l4 o_menu_applications_marketing_automation_advanced_understanding_metrics"><a class="reference internal" href="../marketing_automation/advanced/understanding_metrics.html">فهم المقاييس</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dms-main"><a class="reference internal" href="#">نظام ضبط وترتيب الوثائق</a><ul>
+<li class="toctree-l3 o_menu_applications_dms_dms"><a class="reference internal" href="../dms/dms.html">نظام ضبط وترتيب الوثائق</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_social-marketing-main"><a class="reference internal" href="../social-marketing-main.html">تسويق وسائل الاعلام الاجتماعية</a><ul>
+<li class="toctree-l3 o_menu_applications_social-marketing_essentials"><a class="reference internal" href="#">أساسيات</a><ul>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_essentials"><a class="reference internal" href="../social-marketing/essentials/social_essentials.html">أساسيات التسويق الاجتماعي</a></li>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_campaigns"><a class="reference internal" href="../social-marketing/essentials/social_campaigns.html">حملات التسويق الاجتماعي</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_advance-accounting-main"><a class="reference internal" href="#">المحاسبة المسبقة</a><ul>
+<li class="toctree-l3 o_menu_applications_advance-accounting_reporting"><a class="reference internal" href="../advance-accounting/reporting.html">إعداد التقارير</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_whatsapp-integration-main"><a class="reference internal" href="#">التكامل واتس اب</a><ul>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Configuration"><a class="reference internal" href="../whatsapp-integration/Whatsapp-Business-Configuration.html">تكوين واتس اب للأعمال</a></li>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Important-Notes"><a class="reference internal" href="../whatsapp-integration/Whatsapp-Business-Important-Notes.html">ملاحظات هامة على الواتس اب للأعمال</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_wordpress-oauth2-main"><a class="reference internal" href="#">WordPress OAuth2 SSO Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_wordpress-oauth2_wordpress-oauth2-configure"><a class="reference internal" href="../wordpress-oauth2/wordpress-oauth2-configure.html">How to Configure WordPress SSO</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_esign-main"><a class="reference internal" href="#">التوقيع الإلكتروني</a><ul>
+<li class="toctree-l3 o_menu_applications_esign_esign"><a class="reference internal" href="../esign/esign.html">قم بتحميل المستند وتحرير الحقل للتوقيع</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#add-different-type-of-input-in-document"><a class="reference internal" href="../esign/esign.html#add-different-type-of-input-in-document">إضافة نوع مختلف من الإدخال في المستند</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#send-document-for-sign"><a class="reference internal" href="../esign/esign.html#send-document-for-sign">إرسال وثيقة للتوقيع</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#sign-the-document"><a class="reference internal" href="../esign/esign.html#sign-the-document">قم بالتوقيع على الوثيقة</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-withdraw-main"><a class="reference internal" href="#">Student Withdrawal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-withdrawal_student_withdrawal"><a class="reference internal" href="../student-withdrawal/student_withdrawal.html">Student Withdrawal</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-mentor-main"><a class="reference internal" href="#">Student Mentor</a><ul>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor"><a class="reference internal" href="../student-mentor/student_mentor.html"><strong>Student Mentor</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#mentorship-allocation-flow"><a class="reference internal" href="../student-mentor/student_mentor.html#mentorship-allocation-flow"><strong>Mentorship Allocation Flow</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#student-configuration"><a class="reference internal" href="../student-mentor/student_mentor.html#student-configuration"><strong>Student Configuration</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_desk-registry-main"><a class="reference internal" href="#">Desk-Registry</a><ul>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-configuration"><a class="reference internal" href="../desk-registry/desk-configuration.html">Desk Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_overview-dashboard"><a class="reference internal" href="../desk-registry/overview-dashboard.html">Dashboard Overview</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-register"><a class="reference internal" href="../desk-registry/desk-register.html">Desk-Register</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-analysis"><a class="reference internal" href="../desk-registry/desk-analysis.html">Desk Analysis</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_legal"><a class="reference internal" href="#">قانوني</a><ul>
+<li class="toctree-l2 o_menu_legal_legal"><a class="reference internal" href="../../legal/legal.html">التراخيص</a></li>
+</ul>
+</li>
+</ul>
+
+            </div>
+        </div>
+    </nav>
+    <header class="o_headers"><div class="o_main_header border-bottom d-flex align-items-center">
+    <div class="o_logo_wrapper">
+      <a href="../../index.html" class="o_logo">
+          <img src="../../_static/img/logos/openeducat_logo.svg" height="20" alt="Odoo"/>
+          <span>docs</span>
+      </a>
+    </div>
+    <div class="d-flex flex-grow-1">
+<div id="searchbox" class="o_search_wrapper d-flex flex-grow-1" role="search">
+    <form class="o_search" action="../../search.html" method="get">
+        <input type="text" name="q" id="q" class="form-control rounded-pill" placeholder="What are you looking for?">
+        <input type="hidden" name="area" value="default">
+        <input type="hidden" name="check_keywords" value="yes">
+        <button type="submit" class="btn"><i class="i-search"></i></button>
+    </form>
+</div>
+<script type="text/javascript">$('.o_search_wrapper').show(0);</script>
+        <a class="btn btn-primary fw_bold ms-auto d-none d-lg-inline-block" href="https://openeducat.org/demo">جرب OpenEduCat مجانًا</a>
+    </div>
+</div>
+<div class="o_subheader border-bottom d-flex">
+    <div class="o_side_nav_toggler_wrapper border-end d-flex d-lg-none">
+        <button class="h-100 border-0" type="button" data-bs-toggle="collapse" data-bs-target="#o_menu" aria-label="Toggle navigation">
+            <i class="i-sidepanel"></i>
+        </button>
+    </div>
+    <div class="d-flex justify-content-end ms-auto"><div class="o_languages">
+	<div class="dropdown">
+            <button class="btn btn-sm dropdown-toggle"
+                    id="languages"
+                    data-bs-toggle="dropdown">
+                AR 
+            </button>
+        <ul class="dropdown-menu" aria-labelledby="languages">
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/applications/Bigbluebutton/bbb-configure.html">EN</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/es/applications/Bigbluebutton/bbb-configure.html">ES</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/fr/applications/Bigbluebutton/bbb-configure.html">FR</a></li>
+        </ul>
+	</div>
+</div><div class="o_versions row">
+    <div class="dropdown">
+            <button class="btn btn-sm dropdown-toggle"
+                    id="versions"
+                    data-bs-toggle="dropdown">
+                OpenEduCat 18 
+            </button>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="versions">
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/19.0/ar/applications/Bigbluebutton/bbb-configure.html">OpenEduCat 19</a></li>
+        </ul>
+    </div>
+</div>
+    </div>
+</div>
+    </header>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="الفهرس العام"
+             accesskey="I">الفهرس</a></li>
+        <li class="right" >
+          <a href="bbb-video.html" title="فيديو يوتيوب"
+             accesskey="N">التالي</a> |</li>
+        <li class="right" >
+          <a href="../bigbluebutton-main.html" title="Bigbluebutton"
+             accesskey="P">السابق</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">Odoo 18.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../applications.html" >التطبيقات</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../bigbluebutton-main.html" accesskey="U">Bigbluebutton</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">كيفية تكوين Bigbluebutton</a></li> 
+      </ul>
+    </div>
+    <div id="wrap">
+
+        <main class="container-fluid ">
+                <article id="o_content" class="doc-body">
+                    <div role="main"> 
+  <section id="how-to-configure-bigbluebutton">
+<h1>كيفية تكوين Bigbluebutton<a class="headerlink" href="#how-to-configure-bigbluebutton" title="Permalink to this headline">¶</a></h1>
+</section><section id="configuration-steps-for-bigbluebutton">
+<h2>خطوات التكوين لـ Bigbluebutton<a class="headerlink" href="#configuration-steps-for-bigbluebutton" title="Permalink to this headline">¶</a></h2>
+</section><section id="company-level-configuration">
+<h2>تكوين مستوى الشركة<a class="headerlink" href="#company-level-configuration" title="Permalink to this headline">¶</a></h2>
+<p>Go to <a class="reference external" href="https://docs.bigbluebutton.org/administration/install/">https://docs.bigbluebutton.org/administration/install/</a> by following this all steps to Configure bbb server and
+you will get bbb API Secret Key.</p>
+<p>Go to <span class="menuselection">Settings ‣  Online Tools Integration</span>. Here you can Configure your bigbluebutton Secret Key and Bigbluebutton Url.</p>
+<img alt="/18.0/_images/bbb_setting.png" src="/18.0/_images/bbb_setting.png" style="width: 100%;" />
+<p>بعد لصق كل من المفتاح السري الخاص بـ bigbluebutton وعنوان URL الخاص بـ Bigbluebutton، انقر فوق الزر <code class="o_code docutils literal notranslate"><span class="pre">حفظ</span></code>.</p>
+<img alt="/18.0/_images/bbb_setting_save.png" src="/18.0/_images/bbb_setting_save.png" style="width: 100%;" />
+<p>Go to <span class="menuselection">Time Table ‣ Timetable ‣ Sessions</span>.
+Here Select Particular Session on which you want to create meeting.</p>
+<img alt="/18.0/_images/bbb_session_meeting.png" src="/18.0/_images/bbb_session_meeting.png" style="width: 100%;" />
+<p>Click on button <code class="o_code docutils literal notranslate"><span class="pre">Online</span> <span class="pre">Meetings</span></code> the calender will open with all session details.</p>
+<img alt="/18.0/_images/bbb_create_bbb.png" src="/18.0/_images/bbb_create_bbb.png" style="width: 100%;" />
+<p>Click on button <code class="o_code docutils literal notranslate"><span class="pre">Create</span> <span class="pre">Bigbluebutton</span> <span class="pre">Meeting</span></code> the wizard will open. In that wizard, Here Invite via Email boolean, Attendee Password, Moderator Password, Welcome String, the email will be sent to all the attendees of the session for this video conference meeting, and click on <code class="o_code docutils literal notranslate"><span class="pre">Create</span> <span class="pre">Meeting</span></code>.</p>
+<img alt="/18.0/_images/bbb_wizard.png" src="/18.0/_images/bbb_wizard.png" style="width: 100%;" />
+<p>Here under the Invitations Tab, you can see the url of all the attendees of that session.</p>
+<img alt="/18.0/_images/bbb_attendee.png" src="/18.0/_images/bbb_attendee.png" style="width: 100%;" />
+<p>سيتلقى الحاضرون رابطًا للانضمام عبر بريد الدعوة.</p>
+<img alt="/18.0/_images/bbb_email.png" src="/18.0/_images/bbb_email.png" style="width: 100%;" />
+</section>
+
+                    </div>
+                </article>
+        </main>
+            
+            <aside id="o_page_toc" class="o_page_toc" hidden><div class="o_page_toc_nav mt-1">
+    <h5>على هذه الصفحة</h5>
+    <ul>
+<li><a class="reference internal" href="#">كيفية تكوين Bigbluebutton</a><ul>
+<li><a class="reference internal" href="#configuration-steps-for-bigbluebutton">خطوات التكوين لـ Bigbluebutton</a></li>
+<li><a class="reference internal" href="#company-level-configuration">تكوين مستوى الشركة</a></li>
+</ul>
+</li>
+</ul>
+ 
+</div>
+            </aside>
+    </div>
+    <footer><div class="o_get_help container-fluid d-lg-flex">
+    <div class="col-12 col-lg-10">
+        <h4><i class="i-o-help me-2"></i>احصل على مساعدة</h4>
+        <div>
+            <a href="https://openeducat.org/help" target="_blank" class="btn btn-outline-secondary mb-2">اتصل بالدعم</a>
+            <a href="https://openeducat.org/forum/help-1" target="_blank" class="btn btn-outline-secondary mb-2">اسأل مجتمع OpenEduCat</a>
+        </div>
+    </div>
+    <div class="col-12 col-lg-2 mt-5 mt-lg-0 text-center">
+        <a class="o_logo" href="https://openeducat.org">
+            <img src="../../_static/img/logos/openeducat_logo.svg" height="20" alt="Odoo"/>
+        </a>
+    </div>
+</div>
+    </footer>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../../genindex.html" title="الفهرس العام"
+             >الفهرس</a></li>
+        <li class="right" >
+          <a href="bbb-video.html" title="فيديو يوتيوب"
+             >التالي</a> |</li>
+        <li class="right" >
+          <a href="../bigbluebutton-main.html" title="Bigbluebutton"
+             >السابق</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../../index.html">Odoo 18.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../../applications.html" >التطبيقات</a> &#187;</li>
+          <li class="nav-item nav-item-2"><a href="../bigbluebutton-main.html" >Bigbluebutton</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">كيفية تكوين Bigbluebutton</a></li> 
+      </ul>
+    </div>
+  </body>
+</html>

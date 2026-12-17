@@ -1,0 +1,1131 @@
+
+<!DOCTYPE html>
+
+<html lang="EN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Bigbluebutton &#8212; Odoo 18.0 documentation</title>
+    
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/style.css" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/js/utils.js"></script>
+    <script src="../_static/js/layout.js"></script>
+    <script src="../_static/js/menu.js"></script>
+    <script src="../_static/js/page_toc.js"></script>
+    <script src="../_static/js/switchers.js"></script> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0"
+        crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="../_static/favicon.ico"/>
+        <link rel="alternate" hreflang="ar" href="https://doc.openeducat.org/18.0/ar/applications/bigbluebutton-main.html" />
+        <link rel="alternate" hreflang="es" href="https://doc.openeducat.org/18.0/es/applications/bigbluebutton-main.html" />
+        <link rel="alternate" hreflang="fr" href="https://doc.openeducat.org/18.0/fr/applications/bigbluebutton-main.html" />
+    <link rel="canonical" href="https://doc.openeducat.org/19.0/applications/bigbluebutton-main.html" />
+    
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="How To Configure Bigbluebutton" href="Bigbluebutton/bbb-configure.html" />
+    <link rel="prev" title="Youtube Video" href="Zoom/zoom-video.html" /> 
+  </head><body>
+    <noscript>
+        <nav class="o_side_nav border-end">
+
+
+<ul class="current">
+<li class="toctree-l1 o_menu_administration"><a class="reference internal" href="../administration.html">Install and Maintain</a><ul>
+<li class="toctree-l2 o_menu_administration_install"><a class="reference internal" href="../administration/install.html">Install</a><ul>
+<li class="toctree-l3 o_menu_administration_install_online"><a class="reference internal" href="../administration/install/online.html">Online</a></li>
+<li class="toctree-l3 o_menu_administration_install_packages"><a class="reference internal" href="../administration/install/packages.html">Packaged installers</a></li>
+<li class="toctree-l3 o_menu_administration_install_source"><a class="reference internal" href="../administration/install/source.html">Source</a></li>
+<li class="toctree-l3 o_menu_administration_install_deploy"><a class="reference internal" href="../administration/install/deploy.html">System configuration</a></li>
+<li class="toctree-l3 o_menu_administration_install_cdn"><a class="reference internal" href="../administration/install/cdn.html">Set up a content delivery network (CDN)</a></li>
+<li class="toctree-l3 o_menu_administration_install_email_gateway"><a class="reference internal" href="../administration/install/email_gateway.html">Email gateway</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_maintain"><a class="reference internal" href="#">Maintain</a><ul>
+<li class="toctree-l3 o_menu_administration_maintain_domain_names"><a class="reference internal" href="../administration/maintain/domain_names.html">Domain names</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_azure_oauth"><a class="reference internal" href="../administration/maintain/azure_oauth.html">Connect Microsoft Outlook 365 to Odoo using Azure OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_google_oauth"><a class="reference internal" href="../administration/maintain/google_oauth.html">Connect Gmail to Odoo using Google OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_mailjet_api"><a class="reference internal" href="../administration/maintain/mailjet_api.html">Mailjet API</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_update"><a class="reference internal" href="../administration/maintain/update.html">Bugfix updates</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_enterprise"><a class="reference internal" href="../administration/maintain/enterprise.html">Switch from Community to Enterprise</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_hosting_changes"><a class="reference internal" href="../administration/maintain/hosting_changes.html">Change hosting solution</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_odoo_online"><a class="reference internal" href="../administration/maintain/odoo_online.html">Odoo Online database management</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_on_premise"><a class="reference internal" href="../administration/maintain/on_premise.html">On-premise database management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_upgrade"><a class="reference internal" href="../administration/upgrade.html">Upgrade</a></li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_getting-started"><a class="reference internal" href="#">Getting Started</a><ul>
+<li class="toctree-l2 o_menu_getting-started_getting-started"><a class="reference internal" href="../getting-started/getting-started.html">Getting Source Code</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-database"><a class="reference internal" href="../getting-started/getting-started.html#create-database">Create Database</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-company"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-company">Setting up Company</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#accounting-setup"><a class="reference internal" href="../getting-started/getting-started.html#accounting-setup">Accounting Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#install-openeducat"><a class="reference internal" href="../getting-started/getting-started.html#install-openeducat">Install OpenEduCat</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configure-website"><a class="reference internal" href="../getting-started/getting-started.html#configure-website">Configure Website</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configuring-in-features"><a class="reference internal" href="../getting-started/getting-started.html#configuring-in-features">Configuring in Features</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-academic-year"><a class="reference internal" href="../getting-started/getting-started.html#create-academic-year">Create Academic Year</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-course"><a class="reference internal" href="../getting-started/getting-started.html#create-course">Create Course</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-subject"><a class="reference internal" href="../getting-started/getting-started.html#create-subject">Create Subject</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-batch"><a class="reference internal" href="../getting-started/getting-started.html#create-batch">Create Batch</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-faculty"><a class="reference internal" href="../getting-started/getting-started.html#create-faculty">Create Faculty</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-outgoing-email"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-outgoing-email">Setting up Outgoing Email</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#user-of-faculty"><a class="reference internal" href="../getting-started/getting-started.html#user-of-faculty">User of Faculty</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-user-for-backoffice-admin"><a class="reference internal" href="../getting-started/getting-started.html#create-user-for-backoffice-admin">Create User For Backoffice Admin</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-fees-and-fees-terms"><a class="reference internal" href="../getting-started/getting-started.html#setting-of-fees-and-fees-terms">Setting of Fees and Fees Terms</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-admission-register"><a class="reference internal" href="../getting-started/getting-started.html#create-admission-register">Create Admission Register</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-student-user"><a class="reference internal" href="../getting-started/getting-started.html#create-student-user">Create Student User</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setup-classroom"><a class="reference internal" href="../getting-started/getting-started.html#setup-classroom">Setup Classroom</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-timetable"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-timetable">Setting Up TimeTable</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#allocating-assignments"><a class="reference internal" href="../getting-started/getting-started.html#allocating-assignments">Allocating Assignments</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#grading-assignments"><a class="reference internal" href="../getting-started/getting-started.html#grading-assignments">Grading Assignments</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#parent-information"><a class="reference internal" href="../getting-started/getting-started.html#parent-information">Parent Information</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#lms-setup"><a class="reference internal" href="../getting-started/getting-started.html#lms-setup">LMS Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#quiz-setup"><a class="reference internal" href="../getting-started/getting-started.html#quiz-setup">Quiz Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-translation"><a class="reference internal" href="../getting-started/getting-started.html#setting-of-translation">Setting of Translation</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#youtube-video"><a class="reference internal" href="../getting-started/getting-started.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current o_menu_applications"><a class="reference internal" href="../applications.html">Applications</a><ul class="current">
+<li class="toctree-l2 o_menu_applications_openeducat-main"><a class="reference internal" href="#">SIS</a><ul>
+<li class="toctree-l3 o_menu_applications_openeducat_program-openeducat"><a class="reference internal" href="openeducat/program-openeducat.html">Program Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_course-openeducat"><a class="reference internal" href="openeducat/course-openeducat.html">Course Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_subject-openeducat"><a class="reference internal" href="openeducat/subject-openeducat.html">Subject Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_academic-plan"><a class="reference internal" href="openeducat/academic-plan.html">Academic Plan Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-openeducat"><a class="reference internal" href="openeducat/student-openeducat.html">Student</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_faculty-openeducat"><a class="reference internal" href="openeducat/faculty-openeducat.html">Faculty</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_convocation-openeducat"><a class="reference internal" href="openeducat/convocation-openeducat.html">Convocation</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_class-room-openeducat"><a class="reference internal" href="openeducat/class-room-openeducat.html">Class Room Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_fees-openeducat"><a class="reference internal" href="openeducat/fees-openeducat.html">Fees Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-feedback"><a class="reference internal" href="openeducat/student-feedback.html">Student Feedback</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_basic-openeducat"><a class="reference internal" href="openeducat/basic-openeducat.html">Basic Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_dashboard-openeducate"><a class="reference internal" href="openeducat/dashboard-openeducate.html">Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_how-to"><a class="reference internal" href="openeducat/how-to.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_enrollment-main"><a class="reference internal" href="#">Enrollment</a><ul>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-admission-register"><a class="reference internal" href="enrollment/enrollment-admission-register.html">Admission Registers</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-registration"><a class="reference internal" href="enrollment/enrollment-registration.html">Applications</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-workflow"><a class="reference internal" href="enrollment/enrollment-workflow.html">Workflow of Registration</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-youtube"><a class="reference internal" href="enrollment/enrollment-youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-main"><a class="reference internal" href="#">Assignments</a><ul>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-type"><a class="reference internal" href="Assignments/assignment-type.html">Assignments</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assigment-submission"><a class="reference internal" href="Assignments/assigment-submission.html">Assignment Submissions</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-videos"><a class="reference internal" href="Assignments/assignment-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-rubrics-main"><a class="reference internal" href="#">Assignment Rubrics</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-template"><a class="reference internal" href="assignment-rubrics/rubrics-template.html">Rubrics Template</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment"><a class="reference internal" href="assignment-rubrics/rubrics-assignment.html">Rubrics Assignment</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-submission"><a class="reference internal" href="assignment-rubrics/rubrics-assignment-submission.html">Rubrics Assignment Submission</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-video"><a class="reference internal" href="assignment-rubrics/rubrics-assignment-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-annotation-main"><a class="reference internal" href="#">Assignment Annotations</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-annotation_annotations"><a class="reference internal" href="assignment-annotation/annotations.html">Assignment Annotations</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_asset-request-main"><a class="reference internal" href="#">Asset Request</a><ul>
+<li class="toctree-l3 o_menu_applications_asset-request_assets"><a class="reference internal" href="asset-request/assets.html">Asset</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_asset-request-reason"><a class="reference internal" href="asset-request/asset-request-reason.html">Asset Request Reason</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_assets-request"><a class="reference internal" href="asset-request/assets-request.html">Asset Request</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_request-approval"><a class="reference internal" href="asset-request/request-approval.html">Asset Request Approval</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_youtube"><a class="reference internal" href="asset-request/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_attendance-main"><a class="reference internal" href="#">Attendance</a><ul>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-register"><a class="reference internal" href="Attendance/attendance-register.html">Attendance Register</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-sheet"><a class="reference internal" href="Attendance/attendance-sheet.html">Attendance Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-manage"><a class="reference internal" href="Attendance/attendance-manage.html">Manage Attendance</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-face-recognition"><a class="reference internal" href="Attendance/attendance-face-recognition.html">Attendance Face Recognition</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-videos"><a class="reference internal" href="Attendance/attendance-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_campus-main"><a class="reference internal" href="#">Campus</a><ul>
+<li class="toctree-l3 o_menu_applications_campus_campus_overview"><a class="reference internal" href="campus/campus_overview.html">Campus Overview</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_configuration"><a class="reference internal" href="campus/campus_configuration.html">Campus Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_allocation_workflow"><a class="reference internal" href="campus/campus_allocation_workflow.html">Hostel Allocation Workflow</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_daily_operations"><a class="reference internal" href="campus/campus_daily_operations.html">Campus Daily Operations</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_visitor_management"><a class="reference internal" href="campus/campus_visitor_management.html">Visitor Management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dynamic-admission-main"><a class="reference internal" href="#">Dynamic Admission</a><ul>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-template"><a class="reference internal" href="dynamic-admission/admission-template.html">Admission Template</a></li>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-register"><a class="reference internal" href="dynamic-admission/admission-register.html">Admission Register</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_exam-main"><a class="reference internal" href="#">Exams</a><ul>
+<li class="toctree-l3 o_menu_applications_exam_exam-configuration"><a class="reference internal" href="exam/exam-configuration.html">Configure Exam</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-session"><a class="reference internal" href="exam/exam-session.html">Exam Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-details"><a class="reference internal" href="exam/exam-details.html">Exams</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-attendees"><a class="reference internal" href="exam/exam-attendees.html">Exam Attendees</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-template"><a class="reference internal" href="exam/result-template.html">Result Template</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-register"><a class="reference internal" href="exam/marksheet-register.html">Marksheet Registers</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-details"><a class="reference internal" href="exam/marksheet-details.html">Marksheet Lines</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-details"><a class="reference internal" href="exam/result-details.html">Result Lines</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-videos"><a class="reference internal" href="exam/exam-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_google-meet-main"><a class="reference internal" href="#">Google Meet</a><ul>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-configure"><a class="reference internal" href="google-meet/google-meet-configure.html">How To Configure Google Meet</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-openeducat-configure"><a class="reference internal" href="google-meet/google-meet-openeducat-configure.html">Google Meet Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-video"><a class="reference internal" href="google-meet/google-meet-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_microsoft-teams-main"><a class="reference internal" href="#">Microsoft Teams</a><ul>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-configure"><a class="reference internal" href="microsoft-teams/microsoft-teams-configure.html">How To Configure Microsoft Teams</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-openeducat-configure"><a class="reference internal" href="microsoft-teams/microsoft-teams-openeducat-configure.html">Microsoft Teams Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-video"><a class="reference internal" href="microsoft-teams/microsoft-teams-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_zoom-main"><a class="reference internal" href="#">Zoom</a><ul>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-configure"><a class="reference internal" href="Zoom/zoom-configure.html">How To Configure Zoom</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-openeducat-configure"><a class="reference internal" href="Zoom/zoom-openeducat-configure.html">Zoom Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-video"><a class="reference internal" href="Zoom/zoom-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current o_menu_applications_"><a class="current reference internal" href="#">Bigbluebutton</a><ul>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-configure"><a class="reference internal" href="Bigbluebutton/bbb-configure.html">How To Configure Bigbluebutton</a></li>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-video"><a class="reference internal" href="Bigbluebutton/bbb-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_skype-meet-main"><a class="reference internal" href="#">Skype Meet</a><ul>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure"><a class="reference internal" href="skype-meet/skype-meet-configure.html">Skype Meet Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure#youtube-video"><a class="reference internal" href="skype-meet/skype-meet-configure.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_jitsi-main"><a class="reference internal" href="#">Jitsi</a><ul>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure"><a class="reference internal" href="Jitsi/jitsi-configure.html">How To Configure Jitsi</a></li>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure#youtube-video"><a class="reference internal" href="Jitsi/jitsi-configure.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_quiz-main"><a class="reference internal" href="#">Quiz</a><ul>
+<li class="toctree-l3 o_menu_applications_quiz_quiz"><a class="reference internal" href="quiz/quiz.html">Question Bank</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#quiz-exams"><a class="reference internal" href="quiz/quiz.html#quiz-exams">Quiz / Exams</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#anti-cheating"><a class="reference internal" href="quiz/quiz.html#anti-cheating">Anti Cheating</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#configuration"><a class="reference internal" href="quiz/quiz.html#configuration">Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_library-main"><a class="reference internal" href="#">Library</a><ul>
+<li class="toctree-l3 o_menu_applications_library_library-configuration"><a class="reference internal" href="library/library-configuration.html">Library Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-creation"><a class="reference internal" href="library/media-creation.html">Media</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-unit"><a class="reference internal" href="library/media-unit.html">Media Unit</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-card-allocation"><a class="reference internal" href="library/library-card-allocation.html">Library Cards</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-movement"><a class="reference internal" href="library/media-movement.html">Media Movements</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-request"><a class="reference internal" href="library/media-request.html">Media Requests</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-dashboard"><a class="reference internal" href="library/library-dashboard.html">Library Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-barcode"><a class="reference internal" href="library/library-barcode.html">Barcode Scanning</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-videos"><a class="reference internal" href="library/library-videos.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_digital-library-main"><a class="reference internal" href="#">Digital Library</a><ul>
+<li class="toctree-l3 o_menu_applications_digital-library_category"><a class="reference internal" href="digital-library/category.html">How To Create Category</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_material"><a class="reference internal" href="digital-library/material.html">How To Create Material</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book"><a class="reference internal" href="digital-library/read-book.html">Book Read</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book#listen-audiobook"><a class="reference internal" href="digital-library/read-book.html#listen-audiobook">Listen AudioBook</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_youtube"><a class="reference internal" href="digital-library/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_timetable-main"><a class="reference internal" href="#">Timetable</a><ul>
+<li class="toctree-l3 o_menu_applications_timetable_timetable-sessions"><a class="reference internal" href="timetable/timetable-sessions.html">Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_constraint"><a class="reference internal" href="timetable/constraint.html">Constraint</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_lesson-planning"><a class="reference internal" href="timetable/lesson-planning.html">Lesson Planning</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session"><a class="reference internal" href="timetable/generate-session.html">Generate Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session#youtube-video"><a class="reference internal" href="timetable/generate-session.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_thesis-main"><a class="reference internal" href="#">Thesis</a><ul>
+<li class="toctree-l3 o_menu_applications_thesis_configuration"><a class="reference internal" href="thesis/configuration.html">Thesis Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_registration"><a class="reference internal" href="thesis/registration.html">Thesis Registration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_progress-report"><a class="reference internal" href="thesis/progress-report.html">Progress Reports</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_extension-request"><a class="reference internal" href="thesis/extension-request.html">Extension Requests</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_submission"><a class="reference internal" href="thesis/submission.html">Submission</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_transportation-main"><a class="reference internal" href="#">Transportation</a><ul>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-routes"><a class="reference internal" href="transportation/transportation-routes.html">Configure Routes</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-stops"><a class="reference internal" href="transportation/transportation-stops.html">Configure Stops</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-trips"><a class="reference internal" href="transportation/transportation-trips.html">Trips</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-vehicles"><a class="reference internal" href="transportation/transportation-vehicles.html">Vehicles</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-plans"><a class="reference internal" href="transportation/transportation-plans.html">Configure Plans</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-route-register"><a class="reference internal" href="transportation/transportation-route-register.html">Configure Route Register</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement"><a class="reference internal" href="transportation/transportation-agreement.html">Configure Transportation Agreement</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement#youtube-video"><a class="reference internal" href="transportation/transportation-agreement.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lms-main"><a class="reference internal" href="#">LMS</a><ul>
+<li class="toctree-l3 o_menu_applications_lms_lms-course"><a class="reference internal" href="lms/lms-course.html">Course</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#h5p"><a class="reference internal" href="lms/lms-course.html#h5p"><strong>H5P</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#configuration"><a class="reference internal" href="lms/lms-course.html#configuration"><strong>Configuration</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale"><a class="reference internal" href="lms/lms-sale.html">LMS Sale</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale#sell-your-course"><a class="reference internal" href="lms/lms-sale.html#sell-your-course"><strong>Sell Your Course</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-blog"><a class="reference internal" href="lms/lms-blog.html">Blog</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-forum"><a class="reference internal" href="lms/lms-forum.html">Forum</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-gamification"><a class="reference internal" href="lms/lms-gamification.html">Gamification</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-survey"><a class="reference internal" href="lms/lms-survey.html">Survey</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-main"><a class="reference internal" href="#">Parent</a><ul>
+<li class="toctree-l3 o_menu_applications_parent_parent-details"><a class="reference internal" href="parent/parent-details.html">Parent</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_discipline-main"><a class="reference internal" href="#">Discipline</a><ul>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-misbehaviour-category"><a class="reference internal" href="discipline/discipline-misbehaviour-category.html">Configure Misbehaviour Categories</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record"><a class="reference internal" href="discipline/discipline-record.html">Discipline Records</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record#youtube-video"><a class="reference internal" href="discipline/discipline-record.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-attendances-main"><a class="reference internal" href="#">Student Attendances</a><ul>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk"><a class="reference internal" href="student-attendances/student-attendance-kiosk.html">Student Attendance Kiosk Mode</a></li>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk#youtube-video"><a class="reference internal" href="student-attendances/student-attendance-kiosk.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grievance-main"><a class="reference internal" href="#">Grievance</a><ul>
+<li class="toctree-l3 o_menu_applications_grievance_gms-category"><a class="reference internal" href="grievance/gms-category.html">Grievance Category</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_gms-team"><a class="reference internal" href="grievance/gms-team.html">Grievance Teams</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_grievence-request"><a class="reference internal" href="grievance/grievence-request.html">Grievance Request</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_take-action"><a class="reference internal" href="grievance/take-action.html">Take Action</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_workflow"><a class="reference internal" href="grievance/workflow.html">Workflow of Grievance</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_youtube"><a class="reference internal" href="grievance/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lesson-main"><a class="reference internal" href="#">Lesson Planning</a><ul>
+<li class="toctree-l3 o_menu_applications_lesson-planning_lesson-planning"><a class="reference internal" href="lesson-planning/lesson-planning.html">Lesson Planning</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_live-classroom-main"><a class="reference internal" href="#">Live Classroom</a><ul>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-classroom"><a class="reference internal" href="live-classroom/live-classroom.html">Live Classroom</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attendance"><a class="reference internal" href="live-classroom/live-attendance.html">Live Attendance</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-assignment"><a class="reference internal" href="live-classroom/live-assignment.html">Live Assignments</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attentiveness"><a class="reference internal" href="live-classroom/live-attentiveness.html">Live Attentiveness</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_placement-main"><a class="reference internal" href="#">Placement</a><ul>
+<li class="toctree-l3 o_menu_applications_placement_job-details"><a class="reference internal" href="placement/job-details.html">Job</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details"><a class="reference internal" href="placement/placement-details.html">Placements</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details#youtube-videos"><a class="reference internal" href="placement/placement-details.html#youtube-videos">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_alumni-main"><a class="reference internal" href="#">Alumni</a><ul>
+<li class="toctree-l3 o_menu_applications_alumni_alumni"><a class="reference internal" href="alumni/alumni.html">Alumni Group</a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job"><a class="reference internal" href="alumni/alumni.html#alumni-job"><strong>Alumni Job</strong></a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job-portal"><a class="reference internal" href="alumni/alumni.html#alumni-job-portal"><strong>Alumni Job Portal</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-progression-main"><a class="reference internal" href="#">Student Progression</a><ul>
+<li class="toctree-l3 o_menu_applications_student-progression_student-progression"><a class="reference internal" href="student-progression/student-progression.html">Student Progression</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-skill-assessment-main"><a class="reference internal" href="#">Student Skill Assessment</a><ul>
+<li class="toctree-l3 o_menu_applications_student-skill-assessment_student-skill-assessment"><a class="reference internal" href="student-skill-assessment/student-skill-assessment.html">Student Skill Assessment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-leave-request-main"><a class="reference internal" href="#">Student Leave Request</a><ul>
+<li class="toctree-l3 o_menu_applications_student-leave-request_admin-student-leave"><a class="reference internal" href="student-leave-request/admin-student-leave.html">Admin Side Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_student-leave-request_student-leave"><a class="reference internal" href="student-leave-request/student-leave.html">How to Student &amp; Parents can Apply for Leave Request</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_online-appointment-main"><a class="reference internal" href="#">Online Appointment</a><ul>
+<li class="toctree-l3 o_menu_applications_online-appointment_how-to-create"><a class="reference internal" href="online-appointment/how-to-create.html">How to Create Online Appointment</a></li>
+<li class="toctree-l3 o_menu_applications_online-appointment_how_to_book"><a class="reference internal" href="online-appointment/how_to_book.html">How to Book an Appointment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OMR-main"><a class="reference internal" href="#">OMR</a><ul>
+<li class="toctree-l3 o_menu_applications_OMR_omr"><a class="reference internal" href="OMR/omr.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_omr-sheet"><a class="reference internal" href="OMR/omr-sheet.html">OMR Generate Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exams"><a class="reference internal" href="OMR/exams.html">OMR Exams</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exam-workflow"><a class="reference internal" href="OMR/exam-workflow.html">Exam workflow</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_student-configuration"><a class="reference internal" href="OMR/student-configuration.html">Student Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OBE-main"><a class="reference internal" href="#">OBE</a><ul>
+<li class="toctree-l3 o_menu_applications_OBE_obe"><a class="reference internal" href="OBE/obe.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OBE_obe-attainment"><a class="reference internal" href="OBE/obe-attainment.html">Attainment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_cbcs-main"><a class="reference internal" href="#">Cbcs</a><ul>
+<li class="toctree-l3 o_menu_applications_CBCS_cbcs"><a class="reference internal" href="CBCS/cbcs.html">Cbcs Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_notice-board-main"><a class="reference internal" href="#">Notice Board</a><ul>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-admin"><a class="reference internal" href="notice-board/notice-board-admin.html">How To Configure Notice</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-student"><a class="reference internal" href="notice-board/notice-board-student.html">How to Student &amp; Parents can see Notice and Circular</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_youtube"><a class="reference internal" href="notice-board/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grade-book-main"><a class="reference internal" href="#">Grade Book</a><ul>
+<li class="toctree-l3 o_menu_applications_Gradebook_academic-year"><a class="reference internal" href="Gradebook/academic-year.html">How to create Academic Year</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_assignment-type"><a class="reference internal" href="Gradebook/assignment-type.html">How to create Assignment Type</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-scale"><a class="reference internal" href="Gradebook/grade-scale.html">How to create Grade Scale</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-table"><a class="reference internal" href="Gradebook/grade-table.html">How to create Grade Table</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-template"><a class="reference internal" href="Gradebook/grade-template.html">How to create Grade Template</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-book"><a class="reference internal" href="Gradebook/grade-book.html">How to create Grade Book</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-assignment"><a class="reference internal" href="Gradebook/grading-assignment.html">How to create Grading Assignment</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-statistics"><a class="reference internal" href="Gradebook/grade-statistics.html">Grading Statistics</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-override"><a class="reference internal" href="Gradebook/grade-override.html">How To Override Grades</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-reports"><a class="reference internal" href="Gradebook/grading-reports.html">Grading Reports</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report"><a class="reference internal" href="Gradebook/print-grade-report.html">How To Print Grade Report</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report#youtube-video"><a class="reference internal" href="Gradebook/print-grade-report.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_secure-main"><a class="reference internal" href="#">Secure Transcript</a><ul>
+<li class="toctree-l3 o_menu_applications_secure_secure-configuration"><a class="reference internal" href="secure/secure-configuration.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_secure_gradebook-secure"><a class="reference internal" href="secure/gradebook-secure.html">Secure Transcript</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_kpi-dashboard-main"><a class="reference internal" href="#">KPI Dashboard</a><ul>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to"><a class="reference internal" href="kpi-dashboard/how-to.html">How To Create Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add"><a class="reference internal" href="kpi-dashboard/how-to-add.html">How To ..</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add#youtube-video"><a class="reference internal" href="kpi-dashboard/how-to-add.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_installation-main"><a class="reference internal" href="#">Installation</a><ul>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat"><a class="reference internal" href="Installation/how-to-install-openeducat.html">Getting Source Code</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#setting-up-company"><a class="reference internal" href="Installation/how-to-install-openeducat.html#setting-up-company">Setting up Company</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-create-database"><a class="reference internal" href="Installation/how-to-install-openeducat.html#how-to-create-database">How to create Database</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-install-openeducat"><a class="reference internal" href="Installation/how-to-install-openeducat.html#how-to-install-openeducat">How to install OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#youtube-videos"><a class="reference internal" href="Installation/how-to-install-openeducat.html#youtube-videos">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-portal-main"><a class="reference internal" href="#">Student Portal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-portal_how-to"><a class="reference internal" href="student-portal/how-to.html">Student Portal in OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-portal-main"><a class="reference internal" href="#">Parent Portal</a><ul>
+<li class="toctree-l3 o_menu_applications_parent-portal_how-to"><a class="reference internal" href="parent-portal/how-to.html">Parent Portal in OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_how-to-configure-main"><a class="reference internal" href="#">How To Configure</a><ul>
+<li class="toctree-l3 o_menu_applications_how-to-configure_how-to"><a class="reference internal" href="how-to-configure/how-to.html">How To Configure</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_helpdesk-main"><a class="reference internal" href="helpdesk-main.html">Helpdesk</a><ul>
+<li class="toctree-l3 o_menu_applications_helpdesk_overview"><a class="reference internal" href="#">Overview</a><ul>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_getting_started"><a class="reference internal" href="helpdesk/overview/getting_started.html">Getting Started</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_reports"><a class="reference internal" href="helpdesk/overview/reports.html">Reports for a Better Support</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_forum_and_elearning"><a class="reference internal" href="helpdesk/overview/forum_and_elearning.html">Forum and eLearning</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_ratings"><a class="reference internal" href="helpdesk/overview/ratings.html">Ratings</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_no-code-studio-main"><a class="reference internal" href="no-code-studio-main.html">No-Code Studio</a><ul>
+<li class="toctree-l3 o_menu_applications_no-code-studio_concepts"><a class="reference internal" href="#">Concepts</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_general"><a class="reference internal" href="no-code-studio/concepts/understanding_general.html">Understanding General Concepts</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_automated_actions"><a class="reference internal" href="no-code-studio/concepts/understanding_automated_actions.html">Understanding Automated Actions</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_use_cases"><a class="reference internal" href="#">Use Cases</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_models_fields"><a class="reference internal" href="no-code-studio/use_cases/models_fields.html">Advanced Use Cases: Creating Models and Adding Fields</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_filters_status_bar"><a class="reference internal" href="no-code-studio/use_cases/filters_status_bar.html">Advanced Use Cases: Filters and Status Bar</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_automated_actions"><a class="reference internal" href="no-code-studio/use_cases/automated_actions.html">Advanced Use Cases: Automated Actions</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_how_to"><a class="reference internal" href="#">How To</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_how_to_reports"><a class="reference internal" href="no-code-studio/how_to/reports.html">Customizing Reports</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_multi-approval-main"><a class="reference internal" href="multi-approval-main.html">Approval All in One</a><ul>
+<li class="toctree-l3 o_menu_applications_multi-approval_multi-level-approval"><a class="reference internal" href="multi-approval/multi-level-approval.html">Sales multi level approval</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_marketing-automation-main"><a class="reference internal" href="marketing-automation-main.html">Automated Marketing</a><ul>
+<li class="toctree-l3 o_menu_applications_marketing_automation_advanced"><a class="reference internal" href="#">Advanced</a><ul>
+<li class="toctree-l4 o_menu_applications_marketing_automation_advanced_understanding_metrics"><a class="reference internal" href="marketing_automation/advanced/understanding_metrics.html">Understanding Metrics</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dms-main"><a class="reference internal" href="#">Document Management System</a><ul>
+<li class="toctree-l3 o_menu_applications_dms_dms"><a class="reference internal" href="dms/dms.html">Document Management System</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_social-marketing-main"><a class="reference internal" href="social-marketing-main.html">Social Media Marketing</a><ul>
+<li class="toctree-l3 o_menu_applications_social-marketing_essentials"><a class="reference internal" href="#">Essentials</a><ul>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_essentials"><a class="reference internal" href="social-marketing/essentials/social_essentials.html">Social marketing essentials</a></li>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_campaigns"><a class="reference internal" href="social-marketing/essentials/social_campaigns.html">Social marketing campaigns</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_advance-accounting-main"><a class="reference internal" href="#">Advance Accounting</a><ul>
+<li class="toctree-l3 o_menu_applications_advance-accounting_reporting"><a class="reference internal" href="advance-accounting/reporting.html">Reporting</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_whatsapp-integration-main"><a class="reference internal" href="#">WhatsApp Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Configuration"><a class="reference internal" href="whatsapp-integration/Whatsapp-Business-Configuration.html">Whatsapp Business Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Important-Notes"><a class="reference internal" href="whatsapp-integration/Whatsapp-Business-Important-Notes.html">Whatsapp Business Important Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_wordpress-oauth2-main"><a class="reference internal" href="#">WordPress OAuth2 SSO Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_wordpress-oauth2_wordpress-oauth2-configure"><a class="reference internal" href="wordpress-oauth2/wordpress-oauth2-configure.html">How to Configure WordPress SSO</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_esign-main"><a class="reference internal" href="#">E-Sign</a><ul>
+<li class="toctree-l3 o_menu_applications_esign_esign"><a class="reference internal" href="esign/esign.html">Upload document and Edit Field for sign</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#add-different-type-of-input-in-document"><a class="reference internal" href="esign/esign.html#add-different-type-of-input-in-document">Add different type of input in document</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#send-document-for-sign"><a class="reference internal" href="esign/esign.html#send-document-for-sign">Send document for sign</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#sign-the-document"><a class="reference internal" href="esign/esign.html#sign-the-document">Sign the document</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-withdraw-main"><a class="reference internal" href="#">Student Withdrawal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-withdrawal_student_withdrawal"><a class="reference internal" href="student-withdrawal/student_withdrawal.html">Student Withdrawal</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-mentor-main"><a class="reference internal" href="#">Student Mentor</a><ul>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor"><a class="reference internal" href="student-mentor/student_mentor.html"><strong>Student Mentor</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#mentorship-allocation-flow"><a class="reference internal" href="student-mentor/student_mentor.html#mentorship-allocation-flow"><strong>Mentorship Allocation Flow</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#student-configuration"><a class="reference internal" href="student-mentor/student_mentor.html#student-configuration"><strong>Student Configuration</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_desk-registry-main"><a class="reference internal" href="#">Desk-Registry</a><ul>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-configuration"><a class="reference internal" href="desk-registry/desk-configuration.html">Desk Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_overview-dashboard"><a class="reference internal" href="desk-registry/overview-dashboard.html">Dashboard Overview</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-register"><a class="reference internal" href="desk-registry/desk-register.html">Desk-Register</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-analysis"><a class="reference internal" href="desk-registry/desk-analysis.html">Desk Analysis</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_legal"><a class="reference internal" href="#">Legal</a><ul>
+<li class="toctree-l2 o_menu_legal_legal"><a class="reference internal" href="../legal/legal.html">Licenses</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+    </noscript>
+    
+    <nav id="o_menu" class="o_side_nav">
+        <div class="o_mobile-overlay" data-bs-toggle="collapse" data-bs-target="#o_menu"></div>
+        <div class="o_side_nav-inner border-end">
+                
+                <aside id="o_page_toc_in_nav" class="o_page_toc o_in_nav_toc border-bottom pt-3 pb-3" hidden><div class="o_page_toc_nav mt-1">
+    <h5>On this page</h5>
+    <ul>
+<li><a class="reference internal" href="#">Bigbluebutton</a></li>
+</ul>
+ 
+</div>
+                </aside>
+            <div id="o_main_toctree" class="o_main_toc mt-3" hidden>
+
+
+<ul class="current">
+<li class="toctree-l1 o_menu_administration"><a class="reference internal" href="../administration.html">Install and Maintain</a><ul>
+<li class="toctree-l2 o_menu_administration_install"><a class="reference internal" href="../administration/install.html">Install</a><ul>
+<li class="toctree-l3 o_menu_administration_install_online"><a class="reference internal" href="../administration/install/online.html">Online</a></li>
+<li class="toctree-l3 o_menu_administration_install_packages"><a class="reference internal" href="../administration/install/packages.html">Packaged installers</a></li>
+<li class="toctree-l3 o_menu_administration_install_source"><a class="reference internal" href="../administration/install/source.html">Source</a></li>
+<li class="toctree-l3 o_menu_administration_install_deploy"><a class="reference internal" href="../administration/install/deploy.html">System configuration</a></li>
+<li class="toctree-l3 o_menu_administration_install_cdn"><a class="reference internal" href="../administration/install/cdn.html">Set up a content delivery network (CDN)</a></li>
+<li class="toctree-l3 o_menu_administration_install_email_gateway"><a class="reference internal" href="../administration/install/email_gateway.html">Email gateway</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_maintain"><a class="reference internal" href="#">Maintain</a><ul>
+<li class="toctree-l3 o_menu_administration_maintain_domain_names"><a class="reference internal" href="../administration/maintain/domain_names.html">Domain names</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_azure_oauth"><a class="reference internal" href="../administration/maintain/azure_oauth.html">Connect Microsoft Outlook 365 to Odoo using Azure OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_google_oauth"><a class="reference internal" href="../administration/maintain/google_oauth.html">Connect Gmail to Odoo using Google OAuth</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_mailjet_api"><a class="reference internal" href="../administration/maintain/mailjet_api.html">Mailjet API</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_update"><a class="reference internal" href="../administration/maintain/update.html">Bugfix updates</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_enterprise"><a class="reference internal" href="../administration/maintain/enterprise.html">Switch from Community to Enterprise</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_hosting_changes"><a class="reference internal" href="../administration/maintain/hosting_changes.html">Change hosting solution</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_odoo_online"><a class="reference internal" href="../administration/maintain/odoo_online.html">Odoo Online database management</a></li>
+<li class="toctree-l3 o_menu_administration_maintain_on_premise"><a class="reference internal" href="../administration/maintain/on_premise.html">On-premise database management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_administration_upgrade"><a class="reference internal" href="../administration/upgrade.html">Upgrade</a></li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_getting-started"><a class="reference internal" href="#">Getting Started</a><ul>
+<li class="toctree-l2 o_menu_getting-started_getting-started"><a class="reference internal" href="../getting-started/getting-started.html">Getting Source Code</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-database"><a class="reference internal" href="../getting-started/getting-started.html#create-database">Create Database</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-company"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-company">Setting up Company</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#accounting-setup"><a class="reference internal" href="../getting-started/getting-started.html#accounting-setup">Accounting Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#install-openeducat"><a class="reference internal" href="../getting-started/getting-started.html#install-openeducat">Install OpenEduCat</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configure-website"><a class="reference internal" href="../getting-started/getting-started.html#configure-website">Configure Website</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#configuring-in-features"><a class="reference internal" href="../getting-started/getting-started.html#configuring-in-features">Configuring in Features</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-academic-year"><a class="reference internal" href="../getting-started/getting-started.html#create-academic-year">Create Academic Year</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-course"><a class="reference internal" href="../getting-started/getting-started.html#create-course">Create Course</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-subject"><a class="reference internal" href="../getting-started/getting-started.html#create-subject">Create Subject</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-batch"><a class="reference internal" href="../getting-started/getting-started.html#create-batch">Create Batch</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-faculty"><a class="reference internal" href="../getting-started/getting-started.html#create-faculty">Create Faculty</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-outgoing-email"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-outgoing-email">Setting up Outgoing Email</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#user-of-faculty"><a class="reference internal" href="../getting-started/getting-started.html#user-of-faculty">User of Faculty</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-user-for-backoffice-admin"><a class="reference internal" href="../getting-started/getting-started.html#create-user-for-backoffice-admin">Create User For Backoffice Admin</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-fees-and-fees-terms"><a class="reference internal" href="../getting-started/getting-started.html#setting-of-fees-and-fees-terms">Setting of Fees and Fees Terms</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-admission-register"><a class="reference internal" href="../getting-started/getting-started.html#create-admission-register">Create Admission Register</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#create-student-user"><a class="reference internal" href="../getting-started/getting-started.html#create-student-user">Create Student User</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setup-classroom"><a class="reference internal" href="../getting-started/getting-started.html#setup-classroom">Setup Classroom</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-up-timetable"><a class="reference internal" href="../getting-started/getting-started.html#setting-up-timetable">Setting Up TimeTable</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#allocating-assignments"><a class="reference internal" href="../getting-started/getting-started.html#allocating-assignments">Allocating Assignments</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#grading-assignments"><a class="reference internal" href="../getting-started/getting-started.html#grading-assignments">Grading Assignments</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#parent-information"><a class="reference internal" href="../getting-started/getting-started.html#parent-information">Parent Information</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#lms-setup"><a class="reference internal" href="../getting-started/getting-started.html#lms-setup">LMS Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#quiz-setup"><a class="reference internal" href="../getting-started/getting-started.html#quiz-setup">Quiz Setup</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#setting-of-translation"><a class="reference internal" href="../getting-started/getting-started.html#setting-of-translation">Setting of Translation</a></li>
+<li class="toctree-l2 o_menu_getting-started_getting-started#youtube-video"><a class="reference internal" href="../getting-started/getting-started.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current o_menu_applications"><a class="reference internal" href="../applications.html">Applications</a><ul class="current">
+<li class="toctree-l2 o_menu_applications_openeducat-main"><a class="reference internal" href="#">SIS</a><ul>
+<li class="toctree-l3 o_menu_applications_openeducat_program-openeducat"><a class="reference internal" href="openeducat/program-openeducat.html">Program Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_course-openeducat"><a class="reference internal" href="openeducat/course-openeducat.html">Course Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_subject-openeducat"><a class="reference internal" href="openeducat/subject-openeducat.html">Subject Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_academic-plan"><a class="reference internal" href="openeducat/academic-plan.html">Academic Plan Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-openeducat"><a class="reference internal" href="openeducat/student-openeducat.html">Student</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_faculty-openeducat"><a class="reference internal" href="openeducat/faculty-openeducat.html">Faculty</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_convocation-openeducat"><a class="reference internal" href="openeducat/convocation-openeducat.html">Convocation</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_class-room-openeducat"><a class="reference internal" href="openeducat/class-room-openeducat.html">Class Room Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_fees-openeducat"><a class="reference internal" href="openeducat/fees-openeducat.html">Fees Management</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_student-feedback"><a class="reference internal" href="openeducat/student-feedback.html">Student Feedback</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_basic-openeducat"><a class="reference internal" href="openeducat/basic-openeducat.html">Basic Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_dashboard-openeducate"><a class="reference internal" href="openeducat/dashboard-openeducate.html">Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_openeducat_how-to"><a class="reference internal" href="openeducat/how-to.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_enrollment-main"><a class="reference internal" href="#">Enrollment</a><ul>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-admission-register"><a class="reference internal" href="enrollment/enrollment-admission-register.html">Admission Registers</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-registration"><a class="reference internal" href="enrollment/enrollment-registration.html">Applications</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-workflow"><a class="reference internal" href="enrollment/enrollment-workflow.html">Workflow of Registration</a></li>
+<li class="toctree-l3 o_menu_applications_enrollment_enrollment-youtube"><a class="reference internal" href="enrollment/enrollment-youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-main"><a class="reference internal" href="#">Assignments</a><ul>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-type"><a class="reference internal" href="Assignments/assignment-type.html">Assignments</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assigment-submission"><a class="reference internal" href="Assignments/assigment-submission.html">Assignment Submissions</a></li>
+<li class="toctree-l3 o_menu_applications_Assignments_assignment-videos"><a class="reference internal" href="Assignments/assignment-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-rubrics-main"><a class="reference internal" href="#">Assignment Rubrics</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-template"><a class="reference internal" href="assignment-rubrics/rubrics-template.html">Rubrics Template</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment"><a class="reference internal" href="assignment-rubrics/rubrics-assignment.html">Rubrics Assignment</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-submission"><a class="reference internal" href="assignment-rubrics/rubrics-assignment-submission.html">Rubrics Assignment Submission</a></li>
+<li class="toctree-l3 o_menu_applications_assignment-rubrics_rubrics-assignment-video"><a class="reference internal" href="assignment-rubrics/rubrics-assignment-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_assignment-annotation-main"><a class="reference internal" href="#">Assignment Annotations</a><ul>
+<li class="toctree-l3 o_menu_applications_assignment-annotation_annotations"><a class="reference internal" href="assignment-annotation/annotations.html">Assignment Annotations</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_asset-request-main"><a class="reference internal" href="#">Asset Request</a><ul>
+<li class="toctree-l3 o_menu_applications_asset-request_assets"><a class="reference internal" href="asset-request/assets.html">Asset</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_asset-request-reason"><a class="reference internal" href="asset-request/asset-request-reason.html">Asset Request Reason</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_assets-request"><a class="reference internal" href="asset-request/assets-request.html">Asset Request</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_request-approval"><a class="reference internal" href="asset-request/request-approval.html">Asset Request Approval</a></li>
+<li class="toctree-l3 o_menu_applications_asset-request_youtube"><a class="reference internal" href="asset-request/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_attendance-main"><a class="reference internal" href="#">Attendance</a><ul>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-register"><a class="reference internal" href="Attendance/attendance-register.html">Attendance Register</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-sheet"><a class="reference internal" href="Attendance/attendance-sheet.html">Attendance Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-manage"><a class="reference internal" href="Attendance/attendance-manage.html">Manage Attendance</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-face-recognition"><a class="reference internal" href="Attendance/attendance-face-recognition.html">Attendance Face Recognition</a></li>
+<li class="toctree-l3 o_menu_applications_Attendance_attendance-videos"><a class="reference internal" href="Attendance/attendance-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_campus-main"><a class="reference internal" href="#">Campus</a><ul>
+<li class="toctree-l3 o_menu_applications_campus_campus_overview"><a class="reference internal" href="campus/campus_overview.html">Campus Overview</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_configuration"><a class="reference internal" href="campus/campus_configuration.html">Campus Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_allocation_workflow"><a class="reference internal" href="campus/campus_allocation_workflow.html">Hostel Allocation Workflow</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_daily_operations"><a class="reference internal" href="campus/campus_daily_operations.html">Campus Daily Operations</a></li>
+<li class="toctree-l3 o_menu_applications_campus_campus_visitor_management"><a class="reference internal" href="campus/campus_visitor_management.html">Visitor Management</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dynamic-admission-main"><a class="reference internal" href="#">Dynamic Admission</a><ul>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-template"><a class="reference internal" href="dynamic-admission/admission-template.html">Admission Template</a></li>
+<li class="toctree-l3 o_menu_applications_dynamic-admission_admission-register"><a class="reference internal" href="dynamic-admission/admission-register.html">Admission Register</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_exam-main"><a class="reference internal" href="#">Exams</a><ul>
+<li class="toctree-l3 o_menu_applications_exam_exam-configuration"><a class="reference internal" href="exam/exam-configuration.html">Configure Exam</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-session"><a class="reference internal" href="exam/exam-session.html">Exam Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-details"><a class="reference internal" href="exam/exam-details.html">Exams</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-attendees"><a class="reference internal" href="exam/exam-attendees.html">Exam Attendees</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-template"><a class="reference internal" href="exam/result-template.html">Result Template</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-register"><a class="reference internal" href="exam/marksheet-register.html">Marksheet Registers</a></li>
+<li class="toctree-l3 o_menu_applications_exam_marksheet-details"><a class="reference internal" href="exam/marksheet-details.html">Marksheet Lines</a></li>
+<li class="toctree-l3 o_menu_applications_exam_result-details"><a class="reference internal" href="exam/result-details.html">Result Lines</a></li>
+<li class="toctree-l3 o_menu_applications_exam_exam-videos"><a class="reference internal" href="exam/exam-videos.html">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_google-meet-main"><a class="reference internal" href="#">Google Meet</a><ul>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-configure"><a class="reference internal" href="google-meet/google-meet-configure.html">How To Configure Google Meet</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-openeducat-configure"><a class="reference internal" href="google-meet/google-meet-openeducat-configure.html">Google Meet Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_google-meet_google-meet-video"><a class="reference internal" href="google-meet/google-meet-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_microsoft-teams-main"><a class="reference internal" href="#">Microsoft Teams</a><ul>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-configure"><a class="reference internal" href="microsoft-teams/microsoft-teams-configure.html">How To Configure Microsoft Teams</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-openeducat-configure"><a class="reference internal" href="microsoft-teams/microsoft-teams-openeducat-configure.html">Microsoft Teams Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_microsoft-teams_microsoft-teams-video"><a class="reference internal" href="microsoft-teams/microsoft-teams-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_zoom-main"><a class="reference internal" href="#">Zoom</a><ul>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-configure"><a class="reference internal" href="Zoom/zoom-configure.html">How To Configure Zoom</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-openeducat-configure"><a class="reference internal" href="Zoom/zoom-openeducat-configure.html">Zoom Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Zoom_zoom-video"><a class="reference internal" href="Zoom/zoom-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current o_menu_applications_"><a class="current reference internal" href="#">Bigbluebutton</a><ul>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-configure"><a class="reference internal" href="Bigbluebutton/bbb-configure.html">How To Configure Bigbluebutton</a></li>
+<li class="toctree-l3 o_menu_applications_Bigbluebutton_bbb-video"><a class="reference internal" href="Bigbluebutton/bbb-video.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_skype-meet-main"><a class="reference internal" href="#">Skype Meet</a><ul>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure"><a class="reference internal" href="skype-meet/skype-meet-configure.html">Skype Meet Integration in OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_skype-meet_skype-meet-configure#youtube-video"><a class="reference internal" href="skype-meet/skype-meet-configure.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_jitsi-main"><a class="reference internal" href="#">Jitsi</a><ul>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure"><a class="reference internal" href="Jitsi/jitsi-configure.html">How To Configure Jitsi</a></li>
+<li class="toctree-l3 o_menu_applications_Jitsi_jitsi-configure#youtube-video"><a class="reference internal" href="Jitsi/jitsi-configure.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_quiz-main"><a class="reference internal" href="#">Quiz</a><ul>
+<li class="toctree-l3 o_menu_applications_quiz_quiz"><a class="reference internal" href="quiz/quiz.html">Question Bank</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#quiz-exams"><a class="reference internal" href="quiz/quiz.html#quiz-exams">Quiz / Exams</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#anti-cheating"><a class="reference internal" href="quiz/quiz.html#anti-cheating">Anti Cheating</a></li>
+<li class="toctree-l3 o_menu_applications_quiz_quiz#configuration"><a class="reference internal" href="quiz/quiz.html#configuration">Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_library-main"><a class="reference internal" href="#">Library</a><ul>
+<li class="toctree-l3 o_menu_applications_library_library-configuration"><a class="reference internal" href="library/library-configuration.html">Library Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-creation"><a class="reference internal" href="library/media-creation.html">Media</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-unit"><a class="reference internal" href="library/media-unit.html">Media Unit</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-card-allocation"><a class="reference internal" href="library/library-card-allocation.html">Library Cards</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-movement"><a class="reference internal" href="library/media-movement.html">Media Movements</a></li>
+<li class="toctree-l3 o_menu_applications_library_media-request"><a class="reference internal" href="library/media-request.html">Media Requests</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-dashboard"><a class="reference internal" href="library/library-dashboard.html">Library Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-barcode"><a class="reference internal" href="library/library-barcode.html">Barcode Scanning</a></li>
+<li class="toctree-l3 o_menu_applications_library_library-videos"><a class="reference internal" href="library/library-videos.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_digital-library-main"><a class="reference internal" href="#">Digital Library</a><ul>
+<li class="toctree-l3 o_menu_applications_digital-library_category"><a class="reference internal" href="digital-library/category.html">How To Create Category</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_material"><a class="reference internal" href="digital-library/material.html">How To Create Material</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book"><a class="reference internal" href="digital-library/read-book.html">Book Read</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_read-book#listen-audiobook"><a class="reference internal" href="digital-library/read-book.html#listen-audiobook">Listen AudioBook</a></li>
+<li class="toctree-l3 o_menu_applications_digital-library_youtube"><a class="reference internal" href="digital-library/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_timetable-main"><a class="reference internal" href="#">Timetable</a><ul>
+<li class="toctree-l3 o_menu_applications_timetable_timetable-sessions"><a class="reference internal" href="timetable/timetable-sessions.html">Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_constraint"><a class="reference internal" href="timetable/constraint.html">Constraint</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_lesson-planning"><a class="reference internal" href="timetable/lesson-planning.html">Lesson Planning</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session"><a class="reference internal" href="timetable/generate-session.html">Generate Sessions</a></li>
+<li class="toctree-l3 o_menu_applications_timetable_generate-session#youtube-video"><a class="reference internal" href="timetable/generate-session.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_thesis-main"><a class="reference internal" href="#">Thesis</a><ul>
+<li class="toctree-l3 o_menu_applications_thesis_configuration"><a class="reference internal" href="thesis/configuration.html">Thesis Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_registration"><a class="reference internal" href="thesis/registration.html">Thesis Registration</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_progress-report"><a class="reference internal" href="thesis/progress-report.html">Progress Reports</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_extension-request"><a class="reference internal" href="thesis/extension-request.html">Extension Requests</a></li>
+<li class="toctree-l3 o_menu_applications_thesis_submission"><a class="reference internal" href="thesis/submission.html">Submission</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_transportation-main"><a class="reference internal" href="#">Transportation</a><ul>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-routes"><a class="reference internal" href="transportation/transportation-routes.html">Configure Routes</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-stops"><a class="reference internal" href="transportation/transportation-stops.html">Configure Stops</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-trips"><a class="reference internal" href="transportation/transportation-trips.html">Trips</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-vehicles"><a class="reference internal" href="transportation/transportation-vehicles.html">Vehicles</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-plans"><a class="reference internal" href="transportation/transportation-plans.html">Configure Plans</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-route-register"><a class="reference internal" href="transportation/transportation-route-register.html">Configure Route Register</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement"><a class="reference internal" href="transportation/transportation-agreement.html">Configure Transportation Agreement</a></li>
+<li class="toctree-l3 o_menu_applications_transportation_transportation-agreement#youtube-video"><a class="reference internal" href="transportation/transportation-agreement.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lms-main"><a class="reference internal" href="#">LMS</a><ul>
+<li class="toctree-l3 o_menu_applications_lms_lms-course"><a class="reference internal" href="lms/lms-course.html">Course</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#h5p"><a class="reference internal" href="lms/lms-course.html#h5p"><strong>H5P</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-course#configuration"><a class="reference internal" href="lms/lms-course.html#configuration"><strong>Configuration</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale"><a class="reference internal" href="lms/lms-sale.html">LMS Sale</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-sale#sell-your-course"><a class="reference internal" href="lms/lms-sale.html#sell-your-course"><strong>Sell Your Course</strong></a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-blog"><a class="reference internal" href="lms/lms-blog.html">Blog</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-forum"><a class="reference internal" href="lms/lms-forum.html">Forum</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-gamification"><a class="reference internal" href="lms/lms-gamification.html">Gamification</a></li>
+<li class="toctree-l3 o_menu_applications_lms_lms-survey"><a class="reference internal" href="lms/lms-survey.html">Survey</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-main"><a class="reference internal" href="#">Parent</a><ul>
+<li class="toctree-l3 o_menu_applications_parent_parent-details"><a class="reference internal" href="parent/parent-details.html">Parent</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_discipline-main"><a class="reference internal" href="#">Discipline</a><ul>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-misbehaviour-category"><a class="reference internal" href="discipline/discipline-misbehaviour-category.html">Configure Misbehaviour Categories</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record"><a class="reference internal" href="discipline/discipline-record.html">Discipline Records</a></li>
+<li class="toctree-l3 o_menu_applications_discipline_discipline-record#youtube-video"><a class="reference internal" href="discipline/discipline-record.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-attendances-main"><a class="reference internal" href="#">Student Attendances</a><ul>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk"><a class="reference internal" href="student-attendances/student-attendance-kiosk.html">Student Attendance Kiosk Mode</a></li>
+<li class="toctree-l3 o_menu_applications_student-attendances_student-attendance-kiosk#youtube-video"><a class="reference internal" href="student-attendances/student-attendance-kiosk.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grievance-main"><a class="reference internal" href="#">Grievance</a><ul>
+<li class="toctree-l3 o_menu_applications_grievance_gms-category"><a class="reference internal" href="grievance/gms-category.html">Grievance Category</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_gms-team"><a class="reference internal" href="grievance/gms-team.html">Grievance Teams</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_grievence-request"><a class="reference internal" href="grievance/grievence-request.html">Grievance Request</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_take-action"><a class="reference internal" href="grievance/take-action.html">Take Action</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_workflow"><a class="reference internal" href="grievance/workflow.html">Workflow of Grievance</a></li>
+<li class="toctree-l3 o_menu_applications_grievance_youtube"><a class="reference internal" href="grievance/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_lesson-main"><a class="reference internal" href="#">Lesson Planning</a><ul>
+<li class="toctree-l3 o_menu_applications_lesson-planning_lesson-planning"><a class="reference internal" href="lesson-planning/lesson-planning.html">Lesson Planning</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_live-classroom-main"><a class="reference internal" href="#">Live Classroom</a><ul>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-classroom"><a class="reference internal" href="live-classroom/live-classroom.html">Live Classroom</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attendance"><a class="reference internal" href="live-classroom/live-attendance.html">Live Attendance</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-assignment"><a class="reference internal" href="live-classroom/live-assignment.html">Live Assignments</a></li>
+<li class="toctree-l3 o_menu_applications_live-classroom_live-attentiveness"><a class="reference internal" href="live-classroom/live-attentiveness.html">Live Attentiveness</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_placement-main"><a class="reference internal" href="#">Placement</a><ul>
+<li class="toctree-l3 o_menu_applications_placement_job-details"><a class="reference internal" href="placement/job-details.html">Job</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details"><a class="reference internal" href="placement/placement-details.html">Placements</a></li>
+<li class="toctree-l3 o_menu_applications_placement_placement-details#youtube-videos"><a class="reference internal" href="placement/placement-details.html#youtube-videos">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_alumni-main"><a class="reference internal" href="#">Alumni</a><ul>
+<li class="toctree-l3 o_menu_applications_alumni_alumni"><a class="reference internal" href="alumni/alumni.html">Alumni Group</a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job"><a class="reference internal" href="alumni/alumni.html#alumni-job"><strong>Alumni Job</strong></a></li>
+<li class="toctree-l3 o_menu_applications_alumni_alumni#alumni-job-portal"><a class="reference internal" href="alumni/alumni.html#alumni-job-portal"><strong>Alumni Job Portal</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-progression-main"><a class="reference internal" href="#">Student Progression</a><ul>
+<li class="toctree-l3 o_menu_applications_student-progression_student-progression"><a class="reference internal" href="student-progression/student-progression.html">Student Progression</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-skill-assessment-main"><a class="reference internal" href="#">Student Skill Assessment</a><ul>
+<li class="toctree-l3 o_menu_applications_student-skill-assessment_student-skill-assessment"><a class="reference internal" href="student-skill-assessment/student-skill-assessment.html">Student Skill Assessment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-leave-request-main"><a class="reference internal" href="#">Student Leave Request</a><ul>
+<li class="toctree-l3 o_menu_applications_student-leave-request_admin-student-leave"><a class="reference internal" href="student-leave-request/admin-student-leave.html">Admin Side Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_student-leave-request_student-leave"><a class="reference internal" href="student-leave-request/student-leave.html">How to Student &amp; Parents can Apply for Leave Request</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_online-appointment-main"><a class="reference internal" href="#">Online Appointment</a><ul>
+<li class="toctree-l3 o_menu_applications_online-appointment_how-to-create"><a class="reference internal" href="online-appointment/how-to-create.html">How to Create Online Appointment</a></li>
+<li class="toctree-l3 o_menu_applications_online-appointment_how_to_book"><a class="reference internal" href="online-appointment/how_to_book.html">How to Book an Appointment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OMR-main"><a class="reference internal" href="#">OMR</a><ul>
+<li class="toctree-l3 o_menu_applications_OMR_omr"><a class="reference internal" href="OMR/omr.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_omr-sheet"><a class="reference internal" href="OMR/omr-sheet.html">OMR Generate Sheet</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exams"><a class="reference internal" href="OMR/exams.html">OMR Exams</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_exam-workflow"><a class="reference internal" href="OMR/exam-workflow.html">Exam workflow</a></li>
+<li class="toctree-l3 o_menu_applications_OMR_student-configuration"><a class="reference internal" href="OMR/student-configuration.html">Student Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_OBE-main"><a class="reference internal" href="#">OBE</a><ul>
+<li class="toctree-l3 o_menu_applications_OBE_obe"><a class="reference internal" href="OBE/obe.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_OBE_obe-attainment"><a class="reference internal" href="OBE/obe-attainment.html">Attainment</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_cbcs-main"><a class="reference internal" href="#">Cbcs</a><ul>
+<li class="toctree-l3 o_menu_applications_CBCS_cbcs"><a class="reference internal" href="CBCS/cbcs.html">Cbcs Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_notice-board-main"><a class="reference internal" href="#">Notice Board</a><ul>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-admin"><a class="reference internal" href="notice-board/notice-board-admin.html">How To Configure Notice</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_notice-board-student"><a class="reference internal" href="notice-board/notice-board-student.html">How to Student &amp; Parents can see Notice and Circular</a></li>
+<li class="toctree-l3 o_menu_applications_notice-board_youtube"><a class="reference internal" href="notice-board/youtube.html">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_grade-book-main"><a class="reference internal" href="#">Grade Book</a><ul>
+<li class="toctree-l3 o_menu_applications_Gradebook_academic-year"><a class="reference internal" href="Gradebook/academic-year.html">How to create Academic Year</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_assignment-type"><a class="reference internal" href="Gradebook/assignment-type.html">How to create Assignment Type</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-scale"><a class="reference internal" href="Gradebook/grade-scale.html">How to create Grade Scale</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-table"><a class="reference internal" href="Gradebook/grade-table.html">How to create Grade Table</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-template"><a class="reference internal" href="Gradebook/grade-template.html">How to create Grade Template</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-book"><a class="reference internal" href="Gradebook/grade-book.html">How to create Grade Book</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-assignment"><a class="reference internal" href="Gradebook/grading-assignment.html">How to create Grading Assignment</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-statistics"><a class="reference internal" href="Gradebook/grade-statistics.html">Grading Statistics</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grade-override"><a class="reference internal" href="Gradebook/grade-override.html">How To Override Grades</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_grading-reports"><a class="reference internal" href="Gradebook/grading-reports.html">Grading Reports</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report"><a class="reference internal" href="Gradebook/print-grade-report.html">How To Print Grade Report</a></li>
+<li class="toctree-l3 o_menu_applications_Gradebook_print-grade-report#youtube-video"><a class="reference internal" href="Gradebook/print-grade-report.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_secure-main"><a class="reference internal" href="#">Secure Transcript</a><ul>
+<li class="toctree-l3 o_menu_applications_secure_secure-configuration"><a class="reference internal" href="secure/secure-configuration.html">Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_secure_gradebook-secure"><a class="reference internal" href="secure/gradebook-secure.html">Secure Transcript</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_kpi-dashboard-main"><a class="reference internal" href="#">KPI Dashboard</a><ul>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to"><a class="reference internal" href="kpi-dashboard/how-to.html">How To Create Dashboard</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add"><a class="reference internal" href="kpi-dashboard/how-to-add.html">How To ..</a></li>
+<li class="toctree-l3 o_menu_applications_kpi-dashboard_how-to-add#youtube-video"><a class="reference internal" href="kpi-dashboard/how-to-add.html#youtube-video">Youtube Video</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_installation-main"><a class="reference internal" href="#">Installation</a><ul>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat"><a class="reference internal" href="Installation/how-to-install-openeducat.html">Getting Source Code</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#setting-up-company"><a class="reference internal" href="Installation/how-to-install-openeducat.html#setting-up-company">Setting up Company</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-create-database"><a class="reference internal" href="Installation/how-to-install-openeducat.html#how-to-create-database">How to create Database</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#how-to-install-openeducat"><a class="reference internal" href="Installation/how-to-install-openeducat.html#how-to-install-openeducat">How to install OpenEduCat</a></li>
+<li class="toctree-l3 o_menu_applications_Installation_how-to-install-openeducat#youtube-videos"><a class="reference internal" href="Installation/how-to-install-openeducat.html#youtube-videos">Youtube Videos</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-portal-main"><a class="reference internal" href="#">Student Portal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-portal_how-to"><a class="reference internal" href="student-portal/how-to.html">Student Portal in OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_parent-portal-main"><a class="reference internal" href="#">Parent Portal</a><ul>
+<li class="toctree-l3 o_menu_applications_parent-portal_how-to"><a class="reference internal" href="parent-portal/how-to.html">Parent Portal in OpenEduCat</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_how-to-configure-main"><a class="reference internal" href="#">How To Configure</a><ul>
+<li class="toctree-l3 o_menu_applications_how-to-configure_how-to"><a class="reference internal" href="how-to-configure/how-to.html">How To Configure</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_helpdesk-main"><a class="reference internal" href="helpdesk-main.html">Helpdesk</a><ul>
+<li class="toctree-l3 o_menu_applications_helpdesk_overview"><a class="reference internal" href="#">Overview</a><ul>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_getting_started"><a class="reference internal" href="helpdesk/overview/getting_started.html">Getting Started</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_reports"><a class="reference internal" href="helpdesk/overview/reports.html">Reports for a Better Support</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_forum_and_elearning"><a class="reference internal" href="helpdesk/overview/forum_and_elearning.html">Forum and eLearning</a></li>
+<li class="toctree-l4 o_menu_applications_helpdesk_overview_ratings"><a class="reference internal" href="helpdesk/overview/ratings.html">Ratings</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_no-code-studio-main"><a class="reference internal" href="no-code-studio-main.html">No-Code Studio</a><ul>
+<li class="toctree-l3 o_menu_applications_no-code-studio_concepts"><a class="reference internal" href="#">Concepts</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_general"><a class="reference internal" href="no-code-studio/concepts/understanding_general.html">Understanding General Concepts</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_concepts_understanding_automated_actions"><a class="reference internal" href="no-code-studio/concepts/understanding_automated_actions.html">Understanding Automated Actions</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_use_cases"><a class="reference internal" href="#">Use Cases</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_models_fields"><a class="reference internal" href="no-code-studio/use_cases/models_fields.html">Advanced Use Cases: Creating Models and Adding Fields</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_filters_status_bar"><a class="reference internal" href="no-code-studio/use_cases/filters_status_bar.html">Advanced Use Cases: Filters and Status Bar</a></li>
+<li class="toctree-l4 o_menu_applications_no-code-studio_use_cases_automated_actions"><a class="reference internal" href="no-code-studio/use_cases/automated_actions.html">Advanced Use Cases: Automated Actions</a></li>
+</ul>
+</li>
+<li class="toctree-l3 o_menu_applications_no-code-studio_how_to"><a class="reference internal" href="#">How To</a><ul>
+<li class="toctree-l4 o_menu_applications_no-code-studio_how_to_reports"><a class="reference internal" href="no-code-studio/how_to/reports.html">Customizing Reports</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_multi-approval-main"><a class="reference internal" href="multi-approval-main.html">Approval All in One</a><ul>
+<li class="toctree-l3 o_menu_applications_multi-approval_multi-level-approval"><a class="reference internal" href="multi-approval/multi-level-approval.html">Sales multi level approval</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_marketing-automation-main"><a class="reference internal" href="marketing-automation-main.html">Automated Marketing</a><ul>
+<li class="toctree-l3 o_menu_applications_marketing_automation_advanced"><a class="reference internal" href="#">Advanced</a><ul>
+<li class="toctree-l4 o_menu_applications_marketing_automation_advanced_understanding_metrics"><a class="reference internal" href="marketing_automation/advanced/understanding_metrics.html">Understanding Metrics</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_dms-main"><a class="reference internal" href="#">Document Management System</a><ul>
+<li class="toctree-l3 o_menu_applications_dms_dms"><a class="reference internal" href="dms/dms.html">Document Management System</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_social-marketing-main"><a class="reference internal" href="social-marketing-main.html">Social Media Marketing</a><ul>
+<li class="toctree-l3 o_menu_applications_social-marketing_essentials"><a class="reference internal" href="#">Essentials</a><ul>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_essentials"><a class="reference internal" href="social-marketing/essentials/social_essentials.html">Social marketing essentials</a></li>
+<li class="toctree-l4 o_menu_applications_social-marketing_essentials_social_campaigns"><a class="reference internal" href="social-marketing/essentials/social_campaigns.html">Social marketing campaigns</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_advance-accounting-main"><a class="reference internal" href="#">Advance Accounting</a><ul>
+<li class="toctree-l3 o_menu_applications_advance-accounting_reporting"><a class="reference internal" href="advance-accounting/reporting.html">Reporting</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_whatsapp-integration-main"><a class="reference internal" href="#">WhatsApp Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Configuration"><a class="reference internal" href="whatsapp-integration/Whatsapp-Business-Configuration.html">Whatsapp Business Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_whatsapp-integration_Whatsapp-Business-Important-Notes"><a class="reference internal" href="whatsapp-integration/Whatsapp-Business-Important-Notes.html">Whatsapp Business Important Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_wordpress-oauth2-main"><a class="reference internal" href="#">WordPress OAuth2 SSO Integration</a><ul>
+<li class="toctree-l3 o_menu_applications_wordpress-oauth2_wordpress-oauth2-configure"><a class="reference internal" href="wordpress-oauth2/wordpress-oauth2-configure.html">How to Configure WordPress SSO</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_esign-main"><a class="reference internal" href="#">E-Sign</a><ul>
+<li class="toctree-l3 o_menu_applications_esign_esign"><a class="reference internal" href="esign/esign.html">Upload document and Edit Field for sign</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#add-different-type-of-input-in-document"><a class="reference internal" href="esign/esign.html#add-different-type-of-input-in-document">Add different type of input in document</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#send-document-for-sign"><a class="reference internal" href="esign/esign.html#send-document-for-sign">Send document for sign</a></li>
+<li class="toctree-l3 o_menu_applications_esign_esign#sign-the-document"><a class="reference internal" href="esign/esign.html#sign-the-document">Sign the document</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-withdraw-main"><a class="reference internal" href="#">Student Withdrawal</a><ul>
+<li class="toctree-l3 o_menu_applications_student-withdrawal_student_withdrawal"><a class="reference internal" href="student-withdrawal/student_withdrawal.html">Student Withdrawal</a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_student-mentor-main"><a class="reference internal" href="#">Student Mentor</a><ul>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor"><a class="reference internal" href="student-mentor/student_mentor.html"><strong>Student Mentor</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#mentorship-allocation-flow"><a class="reference internal" href="student-mentor/student_mentor.html#mentorship-allocation-flow"><strong>Mentorship Allocation Flow</strong></a></li>
+<li class="toctree-l3 o_menu_applications_student-mentor_student_mentor#student-configuration"><a class="reference internal" href="student-mentor/student_mentor.html#student-configuration"><strong>Student Configuration</strong></a></li>
+</ul>
+</li>
+<li class="toctree-l2 o_menu_applications_desk-registry-main"><a class="reference internal" href="#">Desk-Registry</a><ul>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-configuration"><a class="reference internal" href="desk-registry/desk-configuration.html">Desk Configuration</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_overview-dashboard"><a class="reference internal" href="desk-registry/overview-dashboard.html">Dashboard Overview</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-register"><a class="reference internal" href="desk-registry/desk-register.html">Desk-Register</a></li>
+<li class="toctree-l3 o_menu_applications_desk-registry_desk-analysis"><a class="reference internal" href="desk-registry/desk-analysis.html">Desk Analysis</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_legal"><a class="reference internal" href="#">Legal</a><ul>
+<li class="toctree-l2 o_menu_legal_legal"><a class="reference internal" href="../legal/legal.html">Licenses</a></li>
+</ul>
+</li>
+</ul>
+
+            </div>
+        </div>
+    </nav>
+    <header class="o_headers"><div class="o_main_header border-bottom d-flex align-items-center">
+    <div class="o_logo_wrapper">
+      <a href="../index.html" class="o_logo">
+          <img src="../_static/img/logos/openeducat_logo.svg" height="20" alt="Odoo"/>
+          <span>docs</span>
+      </a>
+    </div>
+    <div class="d-flex flex-grow-1">
+<div id="searchbox" class="o_search_wrapper d-flex flex-grow-1" role="search">
+    <form class="o_search" action="../search.html" method="get">
+        <input type="text" name="q" id="q" class="form-control rounded-pill" placeholder="What are you looking for?">
+        <input type="hidden" name="area" value="default">
+        <input type="hidden" name="check_keywords" value="yes">
+        <button type="submit" class="btn"><i class="i-search"></i></button>
+    </form>
+</div>
+<script type="text/javascript">$('.o_search_wrapper').show(0);</script>
+        <a class="btn btn-primary fw_bold ms-auto d-none d-lg-inline-block" href="https://openeducat.org/demo">Try OpenEduCat for FREE</a>
+    </div>
+</div>
+<div class="o_subheader border-bottom d-flex">
+    <div class="o_side_nav_toggler_wrapper border-end d-flex d-lg-none">
+        <button class="h-100 border-0" type="button" data-bs-toggle="collapse" data-bs-target="#o_menu" aria-label="Toggle navigation">
+            <i class="i-sidepanel"></i>
+        </button>
+    </div>
+    <div class="d-flex justify-content-end ms-auto"><div class="o_languages">
+	<div class="dropdown">
+            <button class="btn btn-sm dropdown-toggle"
+                    id="languages"
+                    data-bs-toggle="dropdown">
+                EN 
+            </button>
+        <ul class="dropdown-menu" aria-labelledby="languages">
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/ar/applications/bigbluebutton-main.html">AR</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/es/applications/bigbluebutton-main.html">ES</a></li>
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/18.0/fr/applications/bigbluebutton-main.html">FR</a></li>
+        </ul>
+	</div>
+</div><div class="o_versions row">
+    <div class="dropdown">
+            <button class="btn btn-sm dropdown-toggle"
+                    id="versions"
+                    data-bs-toggle="dropdown">
+                OpenEduCat 18 
+            </button>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="versions">
+                <li><a class="o_switcher_item dropdown-item" href="https://doc.openeducat.org/19.0/applications/bigbluebutton-main.html">OpenEduCat 19</a></li>
+        </ul>
+    </div>
+</div>
+    </div>
+</div>
+    </header>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="Bigbluebutton/bbb-configure.html" title="How To Configure Bigbluebutton"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="Zoom/zoom-video.html" title="Youtube Video"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">Odoo 18.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../applications.html" accesskey="U">Applications</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Bigbluebutton</a></li> 
+      </ul>
+    </div>
+    <div id="wrap">
+
+        <main class="container-fluid ">
+                <article id="o_content" class="doc-body">
+                    <div role="main"> 
+  <section id="bigbluebutton">
+<h1>Bigbluebutton<a class="headerlink" href="#bigbluebutton" title="Permalink to this headline">¶</a></h1>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1 o_menu_applications_Bigbluebutton_bbb-configure"><a class="reference internal" href="#">How To Configure Bigbluebutton</a><ul>
+<li class="toctree-l2 o_menu_applications_Bigbluebutton_bbb-configure#configuration-steps-for-bigbluebutton"><a class="reference internal" href="Bigbluebutton/bbb-configure.html#configuration-steps-for-bigbluebutton">Configuration steps for Bigbluebutton</a></li>
+<li class="toctree-l2 o_menu_applications_Bigbluebutton_bbb-configure#company-level-configuration"><a class="reference internal" href="Bigbluebutton/bbb-configure.html#company-level-configuration">Company Level Configuration</a></li>
+</ul>
+</li>
+<li class="toctree-l1 o_menu_applications_Bigbluebutton_bbb-video"><a class="reference internal" href="Bigbluebutton/bbb-video.html">Youtube Video</a></li>
+</ul>
+</div>
+</section>
+
+                    </div>
+                </article>
+        </main>
+            
+            <aside id="o_page_toc" class="o_page_toc" hidden><div class="o_page_toc_nav mt-1">
+    <h5>On this page</h5>
+    <ul>
+<li><a class="reference internal" href="#">Bigbluebutton</a></li>
+</ul>
+ 
+</div>
+            </aside>
+    </div>
+    <footer><div class="o_get_help container-fluid d-lg-flex">
+    <div class="col-12 col-lg-10">
+        <h4><i class="i-o-help me-2"></i>Get Help</h4>
+        <div>
+            <a href="https://openeducat.org/help" target="_blank" class="btn btn-outline-secondary mb-2">Contact Support</a>
+            <a href="https://openeducat.org/forum/help-1" target="_blank" class="btn btn-outline-secondary mb-2">Ask the OpenEduCat Community</a>
+        </div>
+    </div>
+    <div class="col-12 col-lg-2 mt-5 mt-lg-0 text-center">
+        <a class="o_logo" href="https://openeducat.org">
+            <img src="../_static/img/logos/openeducat_logo.svg" height="20" alt="Odoo"/>
+        </a>
+    </div>
+</div>
+    </footer>
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="Bigbluebutton/bbb-configure.html" title="How To Configure Bigbluebutton"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="Zoom/zoom-video.html" title="Youtube Video"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="../index.html">Odoo 18.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="../applications.html" >Applications</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">Bigbluebutton</a></li> 
+      </ul>
+    </div>
+  </body>
+</html>

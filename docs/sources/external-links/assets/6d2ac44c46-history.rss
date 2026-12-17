@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Blindside Networks Status - Incident History</title>
+    <link>https://status.blindsidenetworks.com</link>
+    <description>Statuspage</description>
+    <pubDate>Thu, 17 Dec 2026 05:29:26 +0000</pubDate>
+    <item>
+      <title>Sharing a browser tab in Chrome</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:20&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Updates rolled out over the weekend.  Sharing of browser tab in Chrome 143 now works again.  &lt;br /&gt;&lt;br /&gt;As an added bonus, Chrome on Mac OS X now supports sharing of system audio when sharing desktop! &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 4&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:09&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We&apos;ve identified an issue in the recently released Chrome 143 that prevents sharing a browser tab in screen sharing from working in BigBlueButton.&lt;br /&gt;&lt;br /&gt;We have a fix in place and are rolling it out now.  The fix should be available to all users within the next 24 - 48 hours.&lt;br /&gt;&lt;br /&gt;As a workaround, we recommend any user wanting to share a browser tab in Chrome 143 to share application or full screen instead. &lt;/p&gt;      </description>
+      <pubDate>Mon, 08 Dec 2025 15:20:11 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/lrn3jygml425</link>
+      <guid>https://status.blindsidenetworks.com/incidents/lrn3jygml425</guid>
+    </item>
+    <item>
+      <title>Uploaded slides are cutoff on the right</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 4&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We&apos;ve rolled out an update to our servers to resolve this issue.&lt;br /&gt;&lt;br /&gt;Uploaded presentations should now be displaying normally again. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;10:42&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We have identified an issue where uploaded slides in BigBlueButton will appear cutoff on the right.  We have a fix in place and are rolling it out today.&lt;br /&gt;&lt;br /&gt;The problem should be resolved by start of classes tomorrow.&lt;br /&gt;&lt;br /&gt;For now, we recommend any presenters that are affected to use screen sharing to share their slides. &lt;/p&gt;      </description>
+      <pubDate>Thu, 04 Dec 2025 09:05:22 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/dvmndd4xcdx4</link>
+      <guid>https://status.blindsidenetworks.com/incidents/dvmndd4xcdx4</guid>
+    </item>
+    <item>
+      <title>Longer than normal recording processing time</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;20&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - All recordings previously delayed in queue have now been processed.  Recording process times are back to normal. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;20&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;19:45&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - Recordings are being processed and all are expected to complete within 12 hours. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;20&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;19:15&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Some users may notice longer than normal processing time due to an isolated issue with a third-party infrastructure provider. Only a limited number of recordings are affected, and all should complete within 24 hours. &lt;/p&gt;      </description>
+      <pubDate>Mon, 20 Oct 2025 21:13:29 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/tq03q74r6h14</link>
+      <guid>https://status.blindsidenetworks.com/incidents/tq03q74r6h14</guid>
+    </item>
+    <item>
+      <title>Screen sharing sometimes not stopping for presenters in the BigBlueButton client</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;21&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:33&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;21&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:25&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We are continuing to monitor for any further issues. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;19&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;02:14&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We&apos;ve rolled out a fix for this in our North America (USA) servers.  We are rolling out a fix to other regions.  We&apos;ll update this ticket when the updates have completed rolling out world-wide. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;13&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:07&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - We have identified an issue that sometimes prevents the educator from stopping screen sharing.  We&apos;ve already got a fix and are deploying it soon.&lt;br /&gt;&lt;br /&gt;In the meantime, here&apos;s a short video that shows how to workaround the issue and force screen sharing to stop.&lt;br /&gt;&lt;br /&gt;   https://youtu.be/lcIP90hWU08&lt;br /&gt;&lt;br /&gt;We&apos;ll update this incident when the fix is deployed to production. &lt;/p&gt;      </description>
+      <pubDate>Thu, 21 Aug 2025 13:33:55 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/wbls0cvc872f</link>
+      <guid>https://status.blindsidenetworks.com/incidents/wbls0cvc872f</guid>
+    </item>
+    <item>
+      <title>Network backbone distribution with one of our hosting providers</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;30&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:02&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Our hosting provider has indicated the issue was momentarily and now resolved.  Smooth sailing ahead for your virtual classes. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;30&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:16&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - It looks like there was an incident 20 minutes ago with one of our hosting providers in their internet backbone connectivity.  Their team is working on it and the connectivity appears to be stable now.&lt;br /&gt; &lt;br /&gt;You may have had a disruption in your BigBlueButton classes, or dropped classes.&lt;br /&gt;&lt;br /&gt;Going forward, it should be working as normal.  We&apos;re monitoring and will update this status page accordingly. &lt;/p&gt;      </description>
+      <pubDate>Wed, 30 Oct 2024 15:02:29 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/k4c4vdqw9p8c</link>
+      <guid>https://status.blindsidenetworks.com/incidents/k4c4vdqw9p8c</guid>
+    </item>
+    <item>
+      <title>West and Central Africa internet disruptions</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Apr &lt;var data-var=&apos;date&apos;&gt;19&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:39&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Mar &lt;var data-var=&apos;date&apos;&gt;15&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Much of West and Central Africa is experiencing internet outages as undersea cables have failed.  You may experience internet disruptions on any traffic routed through this area. &lt;/p&gt;      </description>
+      <pubDate>Fri, 19 Apr 2024 15:39:32 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/l8s5lpv5vp25</link>
+      <guid>https://status.blindsidenetworks.com/incidents/l8s5lpv5vp25</guid>
+    </item>
+    <item>
+      <title>Network issues in Canadian Region</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Jan &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:59&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We see the networking issues have cleared.  We will continue to monitor the servers. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jan &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:38&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are currently seeing networking issues in our Canadian region that is affecting a small number of meetings.  We are working to circumvent the networking issue. &lt;/p&gt;      </description>
+      <pubDate>Wed, 10 Jan 2024 21:59:34 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/h5ml6x6vt8f0</link>
+      <guid>https://status.blindsidenetworks.com/incidents/h5ml6x6vt8f0</guid>
+    </item>
+    <item>
+      <title>RNA1 - Recording processing delays</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;11&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:55&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - All pending recordings have been processed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;11&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:15&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - Recording processing is experiencing delays in the RNA1 region.  Recordings from Saturday at 3 PM EST onward are currently queued up to be processed.  We are continuing to monitor this issue. &lt;/p&gt;      </description>
+      <pubDate>Mon, 11 Dec 2023 18:55:40 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/2g1s74ksmkvh</link>
+      <guid>https://status.blindsidenetworks.com/incidents/2g1s74ksmkvh</guid>
+    </item>
+    <item>
+      <title>Recording Processing</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;18&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:34&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has now been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;17&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:09&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Recording processing is starting to catch up and the backlog is being cleared. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;17&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:54&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - Recording processing may be slower than usual in RNA1 and REU1 regions.  This delay could be up to 12 hours.  We are working to restore normal processing speed. &lt;/p&gt;      </description>
+      <pubDate>Wed, 18 Oct 2023 13:34:41 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/18ymkydxw3jj</link>
+      <guid>https://status.blindsidenetworks.com/incidents/18ymkydxw3jj</guid>
+    </item>
+    <item>
+      <title>Some difficulty in joining BigBlueButton sessions Monday morning, September 25, until around 11AM ET</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Sep &lt;var data-var=&apos;date&apos;&gt;26&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;10:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Hi everyone,&lt;br /&gt;&lt;br /&gt;On Monday, September 25, we detected an regression introduced in an upgrade to our infrastructure over the weekend.&lt;br /&gt;&lt;br /&gt;The regression would have manifested as, for some BigBlueButton sessions, the instructor could start and enter the sessions, but students could not join.  Under the hood, there was a race condition in the state of the live session where our infrastructure did not return the sessions as &apos;active&apos;, which is the criteria for front-ends - such as Moodle, Canvas, and Schoology - to show the Join button for students to join and enter.&lt;br /&gt;&lt;br /&gt;We began receiving reports of issues early Monday morning and, after determining the underlying cause, we reverted the upgrade at around 11:00 AM ET.  At that point, all subsequent sessions should have started/joined normally.&lt;br /&gt;&lt;br /&gt;We&apos;ve added additional checks to ensure this issue doesn&apos;t occur again, and we apologize for any disruptions this may have caused in sessions.&lt;br /&gt;&lt;br /&gt;Regards,... Blindside Networks Team &lt;/p&gt;      </description>
+      <pubDate>Tue, 26 Sep 2023 10:05:53 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/hgznbr1xkrhp</link>
+      <guid>https://status.blindsidenetworks.com/incidents/hgznbr1xkrhp</guid>
+    </item>
+    <item>
+      <title>Personal Rooms (GreenLight) authentication issues in Australia</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Jul &lt;var data-var=&apos;date&apos;&gt;31&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:45&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var=&apos;date&apos;&gt;31&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:11&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We are continuing to monitor for any further issues. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var=&apos;date&apos;&gt;31&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:34&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Personal Rooms are functional.&lt;br /&gt;We are continuing to monitor. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var=&apos;date&apos;&gt;31&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:56&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - Office 365 authenticated accounts are experiencing issues when logging into Personal Rooms.&lt;br /&gt;We are actively investigating. &lt;/p&gt;      </description>
+      <pubDate>Mon, 31 Jul 2023 20:45:38 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/6g1dzcfp8j4g</link>
+      <guid>https://status.blindsidenetworks.com/incidents/6g1dzcfp8j4g</guid>
+    </item>
+    <item>
+      <title>Login issues with Personal Rooms in north America</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Jun &lt;var data-var=&apos;date&apos;&gt;14&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;19:04&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jun &lt;var data-var=&apos;date&apos;&gt;14&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:45&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - A fix has been implemented and we are monitoring the results. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jun &lt;var data-var=&apos;date&apos;&gt;14&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:43&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - The Blindside Networks front-end GreenLight/Personal Rooms is experiencing issues with logging in.  Users currently logged in are not affected. &lt;/p&gt;      </description>
+      <pubDate>Wed, 14 Jun 2023 19:04:48 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/6f43p7k3088j</link>
+      <guid>https://status.blindsidenetworks.com/incidents/6f43p7k3088j</guid>
+    </item>
+    <item>
+      <title>Planned Database Maintenance in Asia/Pacific</title>
+      <description>
+&lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:47&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:17&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:06&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We have a maintenance window planned to perform database maintenance and upgrades for the Asia/Pacific region on Sunday, May 28. This maintenance will occur between 14:17-14:47 UTC (10:17-10:47 PM UTC+8/SGT/AWST, Monday May 29 12:17-12:47 AM UTC+10/AEST). This window is during a low usage period in this region, so we expect a minimum number of sessions to be affected.&lt;br /&gt;&lt;br /&gt;During this window, there will be a period lasting about 10 minutes where users will be unable to create or join BigBlueButton sessions, or view recordings. &lt;/p&gt;      </description>
+      <pubDate>Sun, 28 May 2023 14:47:07 +0000</pubDate>
+      <maintenanceEndDate>Sun, 28 May 2023 14:47:00 +0000</maintenanceEndDate>
+      <link>https://status.blindsidenetworks.com/incidents/ypw5h9305pt3</link>
+      <guid>https://status.blindsidenetworks.com/incidents/ypw5h9305pt3</guid>
+    </item>
+    <item>
+      <title>Planned Database Maintenance in North America</title>
+      <description>
+&lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:04&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We have a maintenance window planned to perform database maintenance and upgrades for the North America region on Sunday, May 28. This maintenance will occur between 09:00-09:30 UTC (5:00-5:30 AM EDT, 2:00-2:30 AM PDT). This window is during a low usage period in this region, so we expect a minimum number of sessions to be affected.&lt;br /&gt;&lt;br /&gt;During this window, there will be a period lasting about 10 minutes where users will be unable to create or join BigBlueButton sessions, or view recordings. &lt;/p&gt;      </description>
+      <pubDate>Sun, 28 May 2023 09:30:11 +0000</pubDate>
+      <maintenanceEndDate>Sun, 28 May 2023 09:30:00 +0000</maintenanceEndDate>
+      <link>https://status.blindsidenetworks.com/incidents/gvt9nfzq0hs2</link>
+      <guid>https://status.blindsidenetworks.com/incidents/gvt9nfzq0hs2</guid>
+    </item>
+    <item>
+      <title>Planned Database Maintenance in Canada</title>
+      <description>
+&lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;08:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;08:02&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We have a maintenance window planned to perform database maintenance and upgrades for the Canada region on Sunday, May 28. This maintenance will occur between 08:00-08:30 UTC (4:00-4:30 AM EDT, 1:00-1:30 AM PDT). This window is during a low usage period in this region, so we expect a minimum number of sessions to be affected.&lt;br /&gt;&lt;br /&gt;During this window, there will be a period lasting about 10 minutes where users will be unable to create or join BigBlueButton sessions, or view recordings. &lt;/p&gt;      </description>
+      <pubDate>Sun, 28 May 2023 08:30:13 +0000</pubDate>
+      <maintenanceEndDate>Sun, 28 May 2023 08:30:00 +0000</maintenanceEndDate>
+      <link>https://status.blindsidenetworks.com/incidents/djw93h4tbt6t</link>
+      <guid>https://status.blindsidenetworks.com/incidents/djw93h4tbt6t</guid>
+    </item>
+    <item>
+      <title>Planned Database Maintenance in Europe</title>
+      <description>
+&lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;04:31&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;28&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;04:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:03&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We have a maintenance window planned to perform database maintenance and upgrades for the European region on Sunday, May 28. This maintenance will occur between 04:00-04:30 UTC (6:00-6:30 AM CEST). This window is during a low usage period in this region, so we expect a minimum number of sessions to be affected.&lt;br /&gt;&lt;br /&gt;During this window, there will be a period lasting about 10 minutes where users will be unable to create or join BigBlueButton sessions, or view recordings. &lt;/p&gt;      </description>
+      <pubDate>Sun, 28 May 2023 04:31:07 +0000</pubDate>
+      <maintenanceEndDate>Sun, 28 May 2023 04:30:00 +0000</maintenanceEndDate>
+      <link>https://status.blindsidenetworks.com/incidents/2wjrzh3s2pgj</link>
+      <guid>https://status.blindsidenetworks.com/incidents/2wjrzh3s2pgj</guid>
+    </item>
+    <item>
+      <title>BBB 2.6 issues</title>
+      <description>
+&lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:16&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We have deployed an update on May 9th and observe that it resolved issues with duplicate messages in the chat and whiteboard annotations disappearing. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt; 5&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:55&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - Issues have been identified and patches are being deployed to address them. &lt;/p&gt; &lt;p&gt; &lt;small&gt;May &lt;var data-var=&apos;date&apos;&gt; 4&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We are tracking issues in a few sessions related to duplicate messages in the chat, whiteboard annotations disappearing, and connectivity issues.  We are working on a fix for these issues and will have it deployed shortly. &lt;/p&gt;      </description>
+      <pubDate>Wed, 10 May 2023 13:16:35 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/whk2pc8sy87b</link>
+      <guid>https://status.blindsidenetworks.com/incidents/whk2pc8sy87b</guid>
+    </item>
+    <item>
+      <title>Session in North America are expressing lower performance</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Mar &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:03&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved.  The increase in capacity has decreased the load on the existing servers. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Mar &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:08&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We&apos;ve identified an issue with provisioning of servers in our North America region.  We are increasing our capacity and should have it resolves very soon. &lt;/p&gt;      </description>
+      <pubDate>Fri, 03 Mar 2023 15:03:18 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/bdrb482xclv2</link>
+      <guid>https://status.blindsidenetworks.com/incidents/bdrb482xclv2</guid>
+    </item>
+    <item>
+      <title>Access to personal rooms in Europe not loading</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Feb &lt;var data-var=&apos;date&apos;&gt;22&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:39&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We identified a problem with delayed responses across Google Cloud regions. We made some updates to the Application and the Deployment to improve performance so the service could be recovered.&lt;br /&gt;&lt;br /&gt;The service was fully restored at 16:27 EST on Feb 21, once the changes where rolled out. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Feb &lt;var data-var=&apos;date&apos;&gt;21&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;12:38&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are seeing errors in the access for personal rooms in Europe and are investigating. &lt;/p&gt;      </description>
+      <pubDate>Wed, 22 Feb 2023 14:39:25 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/z2jf3st8ndyp</link>
+      <guid>https://status.blindsidenetworks.com/incidents/z2jf3st8ndyp</guid>
+    </item>
+    <item>
+      <title>Unable to launch meetings in North America from 8:00 to 8:30 PM ET</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Feb &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:10&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We apologize to those schools trying to launch classes at that time.  Our engineering team had resolved the issue by 8:30 PM ET, Feb 9th.  We&apos;re making changes in our processes to ensure the issue does not happen again.&lt;br /&gt;&lt;br /&gt;Starting and running of meetings in North America are proceeding normally. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Feb &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:08&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We detected an configuration issue last night (Feb 9th) that prevented launching of new meetings for customers in North America from 8:00 to 8:30 PM ET. &lt;/p&gt;      </description>
+      <pubDate>Fri, 10 Feb 2023 13:10:19 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/2xlf2xrz51mx</link>
+      <guid>https://status.blindsidenetworks.com/incidents/2xlf2xrz51mx</guid>
+    </item>
+    <item>
+      <title>Connection issues in North America</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Jan &lt;var data-var=&apos;date&apos;&gt;13&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:06&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Our service provider has confirmed a full resolution of the issue. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jan &lt;var data-var=&apos;date&apos;&gt;13&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:36&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Our service provider identified that between 16:24  - 17:01 UTC, there were networking issues.  Network stability has been observed after the initial outage.&lt;br /&gt;We are monitoring the situation and will post an update once we confirm the issue is fully resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jan &lt;var data-var=&apos;date&apos;&gt;13&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - Our hosting provider in North America is experiencing network connectivity issues. &lt;/p&gt;      </description>
+      <pubDate>Fri, 13 Jan 2023 18:06:59 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/nc7ycq4d7cv4</link>
+      <guid>https://status.blindsidenetworks.com/incidents/nc7ycq4d7cv4</guid>
+    </item>
+    <item>
+      <title>Intermittent launching of meetings in USA region.</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;02:29&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Starting and running of meetings in North America have been stable for the last two hours. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt; 2&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;23:36&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - Connections to the servers in the USA region have been stable for approximately one hour now.  We believe this issue is resolved.  We are continuing to monitor the situation. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt; 2&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;22:29&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We have detected an intermittent issue with launching of new sessions in our North America region of servers.  Engineering is working on a resolution. &lt;/p&gt;      </description>
+      <pubDate>Thu, 03 Nov 2022 02:29:38 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/5wppwv5blq3s</link>
+      <guid>https://status.blindsidenetworks.com/incidents/5wppwv5blq3s</guid>
+    </item>
+    <item>
+      <title>LTI broker not accepting requests</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;19&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;14:02&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved.  The LTI brokers have been working as expected for 20+ hours. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;18&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:52&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - A fix has been implemented and we are monitoring the results. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;18&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;01:27&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are seeing an issue with our cluster of LTI brokers regarding accepting incoming connections.  We are working on resolving the underlying issue to restore service to schools that integrate with BigBlueButton via LTI. &lt;/p&gt;      </description>
+      <pubDate>Wed, 19 Oct 2022 14:02:31 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/mfh9r97lgr15</link>
+      <guid>https://status.blindsidenetworks.com/incidents/mfh9r97lgr15</guid>
+    </item>
+    <item>
+      <title>Default locks affected for meetings originating from Canvas</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Sep &lt;var data-var=&apos;date&apos;&gt;15&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:08&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - Canvas/Instructor has released an update to revert the locking settings back to how they were handled previously.&lt;br /&gt;We have confirmed that the lock settings are back to normal now. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Sep &lt;var data-var=&apos;date&apos;&gt;15&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:56&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - As of Wednesday, Sept. 14th, we are seeing new meetings from Canvas with the following lock settings enabled by default:&lt;br /&gt;Share webcam&lt;br /&gt;See other viewers&apos; webcams&lt;br /&gt;Share microphone&lt;br /&gt;Send Public chat messages&lt;br /&gt;Send Private chat messages&lt;br /&gt;&lt;br /&gt;We are working with Instructure to further investigate the cause of the lock settings being enabled by default.&lt;br /&gt;The workaround, for now, is that moderators can manually unlock these settings once the meeting has begun. &lt;br /&gt;For more information on lock, settings see: https://support.blindsidenetworks.com/hc/en-us/articles/360024409172-Lock-viewer-s-ability-to-use-their-mic-webcam-chat-shared-notes &lt;/p&gt;      </description>
+      <pubDate>Thu, 15 Sep 2022 20:08:55 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/yqs39rf3bpvt</link>
+      <guid>https://status.blindsidenetworks.com/incidents/yqs39rf3bpvt</guid>
+    </item>
+    <item>
+      <title>Recordings are processing slowly in Asia/Pacific</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;17&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;19:35&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident is resolved, and all recordings have been processed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;17&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:42&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - We have identified the issue and a fix has been applied. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var=&apos;date&apos;&gt;17&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:35&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - There is a delay in normal processing of recordings (you may see recordings take up to 24 hours to process) in Asia/Pacific region.  We are investigating. &lt;/p&gt;      </description>
+      <pubDate>Wed, 17 Aug 2022 19:35:52 +0000</pubDate>
+      <link>https://status.blindsidenetworks.com/incidents/d3fnj8x7vnvh</link>
+      <guid>https://status.blindsidenetworks.com/incidents/d3fnj8x7vnvh</guid>
+    </item>
+  </channel>
+</rss>
