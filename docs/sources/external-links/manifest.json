@@ -32,12 +32,12 @@
       "offline_rewritten": true
     },
     {
-      "url": "https://docs.bigbluebutton.org/4.0/administration/install/",
+      "url": "https://docs.bigbluebutton.org/administration/install/",
       "status": "ARCHIVED",
       "file": "04-docs-bigbluebutton-org-4-0-administration-install-9529b9db.html",
-      "bytes": 337,
-      "sha256": "10bff3bb507b67524db68f37a090c1944a6d1897e8a6b7ba84587f917bbaf2dd",
-      "note": "",
+      "bytes": 110995,
+      "sha256": "034f54dd179fa5898393b10a39ac4f77f434b140ca3412f1aa386990da21f6ae",
+      "note": "Replaced 337-byte redirect shell with rendered DOM captured via Chrome extension 2026-12-17 (versioned URL redirects to canonical URL).",
       "http": 200,
       "offline_rewritten": true
     },
@@ -142,11 +142,12 @@
     },
     {
       "url": "https://moodle.org/mod/forum/discuss.php?d=352068",
-      "status": "FAILED",
-      "file": "",
-      "bytes": 0,
-      "sha256": "",
-      "note": "HTTPError"
+      "status": "ARCHIVED",
+      "file": "16-moodle-org-mod-forum-discuss-php-d352068-345f00bf.html",
+      "bytes": 389480,
+      "sha256": "5230269d877b6d356ed59fc1c93b73daafb07cb22c6811f55f864fb95248e2d3",
+      "note": "Captured via Chrome extension rendered DOM 2026-12-17 after Cloudflare challenge cleared (urllib fetch was blocked).",
+      "offline_rewritten": true
     },
     {
       "url": "https://newdocs.openeducat.org/integrations/bigbluebutton/",
@@ -199,9 +200,9 @@
     }
   ],
   "offline_assets": {
-    "downloaded": 292,
-    "bytes": 20671417,
-    "rewritten_refs": 423,
+    "downloaded": 192,
+    "bytes": 13112316,
+    "rewritten_refs": 689,
     "failures": [
       {
         "url": "https://github.githubassets.com",
@@ -232,11 +233,59 @@
         "error": "HTTPError"
       },
       {
-        "url": "https://openeducat.org/images/highlights/yellow_highlight.svg",
+        "url": "https://moodle.org/mod/forum/discuss.php?d=352068",
         "error": "HTTPError"
       },
       {
-        "url": "https://openeducat.org/images/highlights/blue_highlight.svg",
+        "url": "https://moodle.org/theme/yui_image.php?file=3.18.1/sprite_icons.png",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/mod/wiki/pix/attachment.png",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/172/f1?rev=1446084",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/306/f1?rev=1446090",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/448458/mod_forum/post/1422750/home.PNG",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/448458/mod_forum/post/1422750/Loading.PNG",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/448458/mod_forum/attachment/1422750/Home.PNG?forcedownload=1",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/448458/mod_forum/post/1422751/home.PNG",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/448458/mod_forum/post/1422751/Loading.PNG",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/178/f1?rev=1446120",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/1/f1?rev=1446108",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/200/f1?rev=1446102",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://moodle.org/pluginfile.php/53/group/icon/173/f1?rev=1446096",
         "error": "HTTPError"
       },
       {

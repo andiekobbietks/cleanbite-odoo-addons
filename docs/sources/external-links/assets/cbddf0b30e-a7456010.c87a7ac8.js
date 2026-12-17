@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkbigbluebutton_docs=globalThis.webpackChunkbigbluebutton_docs||[]).push([[1235],{88552(u){u.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);

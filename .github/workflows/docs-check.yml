@@ -51,4 +51,6 @@ jobs:
           test -f docs/sources/external-links/manifest.json
           test -f scripts/archive_offline.py
           test -d docs/sources/external-links/assets
+          test -f docs/sources/external-links/cleanbite-captured-pages.wacz
+          test -f scripts/build_wacz.py
           echo "Docs and images present."

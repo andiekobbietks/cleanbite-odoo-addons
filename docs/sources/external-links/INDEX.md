@@ -26,3 +26,11 @@ Original bytes as served, except the public demo secret is replaced with [REDACT
 - ARCHIVED `19-registration-portal-blindsidenetworks-com-tiers-83b2cbdf.html` (8562 bytes) <https://registration-portal.blindsidenetworks.com/tiers> - Registration Portal
 - ARCHIVED `20-status-blindsidenetworks-com-4b6ebbfe.html` (104494 bytes) <https://status.blindsidenetworks.com/> - Blindside Networks Status
 - ARCHIVED `21-www-youtube-com-watch-v-hWygLjvk4eI-555b302a.json` (827 bytes) <https://www.youtube.com/watch?v=hWygLjvk4eI>
+
+## Fixed captures (2026-12-17, via the OpenCode Chrome extension)
+
+- `04-...install-9529b9db.html` above was a 337-byte redirect shell. Replaced with the rendered DOM (110,995 bytes) from the canonical URL https://docs.bigbluebutton.org/administration/install/ and re-localised. Verified rendering offline.
+- `16-moodle-org-mod-forum-discuss-php-d352068-345f00bf.html` (389,480 bytes) is the rendered DOM of the Moodle forum thread that blocked script fetches. The FAILED line for that URL above is superseded by this file. Some Moodle icon/plugin images still fail script fetches (Cloudflare) and are missing offline; page text and layout work.
+- Original DOM captures are kept in `captured/` (`bbb4-install-dom.html`, `moodle-forum-dom.html`).
+- `cleanbite-captured-pages.wacz` (about 5.4 MB) packages those two captures plus their assets as a WARC archive with CDX index (`index.yaml`, `pages.jsonl`, `datapackage.json` inside). Structure self-verified by the builder (193 gzip members). Browser replay via ReplayWeb.page was not tested in this session; try loading the .wacz file there. Builder: `scripts/build_wacz.py`.
+- Remaining asset failures (bare-host URLs such as https://github.githubassets.com with no path, analytics/chat embed roots, one favicon path, groups manifest.json) are parser artifacts or third-party widgets, not missing page content. Full list in manifest.json under offline_assets.

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Web conferencing plugins (including BigBlueButton)</title>
+    <link>https://moodle.org/mod/forum/view.php?f=1114</link>
+    <description>
+Plugins directory: BigBlueButtonBN, Adobe Connect, &amp;nbsp;OpenMeetings
+
+
+Before starting a new discussion topic, please try a forum search.
+</description>
+    <generator>Moodle</generator>
+    <language>en</language>
+    <copyright>(c) 2026 Moodle - Open-source learning platform | Moodle.org</copyright>
+    <image>
+      <url>https://moodle.org/theme/image.php/moodleorg/core/1797426178/i/rsssitelogo</url>
+      <title>moodle</title>
+      <link>https://moodle.org</link>
+      <width>140</width>
+      <height>35</height>
+    </image>
+    <item>
+      <title>Big Blue Button Plugin: Activity marked completed even if grade to pass is enabled but grade is not set yet</title>
+      <link>https://moodle.org/mod/forum/discuss.php?d=481894&amp;parent=1908360</link>
+      <pubDate>Wed, 01 Jul 2026 17:01:51 GMT</pubDate>
+      <description>by Za Zy. &amp;nbsp;&lt;p&gt;&lt;p&gt;Hello,&lt;/p&gt;
+&lt;p&gt;I'm having big trouble with Big Blue Button &lt;a href=&quot;https://moodle.org/mod/glossary/showentry.php?eid=54&amp;amp;displayformat=dictionary&quot; title=&quot;Glossary of common terms: activities&quot; class=&quot;glossary autolink concept glossaryid5&quot; data-entryid=&quot;54&quot;&gt;activities&lt;/a&gt;. I configured a BBB activity with the following completion settings:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;student must receive a grade&lt;/li&gt;
+&lt;li&gt;student must obtain the completion pass grade (100/100)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;As soon as the BBB session finishes and the &lt;a href=&quot;https://moodle.org/mod/glossary/showentry.php?eid=30&amp;amp;displayformat=dictionary&quot; title=&quot;Glossary of common terms: server&quot; class=&quot;glossary autolink concept glossaryid5&quot; data-entryid=&quot;30&quot;&gt;server&lt;/a&gt; receives data from BBB server the activity is marked as completed even if the grade had not been set yet.&lt;/p&gt;
+&lt;p&gt;Seems that the activity is marked as completed from the BBB plugin. In the activity log I can see that completion is set by a CLI. &lt;a href=&quot;https://moodle.org/mod/glossary/showentry.php?eid=6775&amp;amp;displayformat=dictionary&quot; title=&quot;Glossary of common terms: Cron&quot; class=&quot;glossary autolink concept glossaryid5&quot; data-entryid=&quot;6775&quot;&gt;Cron&lt;/a&gt; log shows activities only from mod_bigluebuttonbn .&lt;/p&gt;
+&lt;p&gt;How to avoid this and wait for the tutor to set the grade before activity is marked as completed as per activity settings?&lt;/p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://moodle.org/mod/forum/discuss.php?d=481894&amp;parent=1908360</guid>
+    </item>
+    <item>
+      <title>New plugin: bbbext_bnx with lobby, modernized recordings, and more for BigBlueButton in Moodle</title>
+      <link>https://moodle.org/mod/forum/discuss.php?d=473798&amp;parent=1899878</link>
+      <pubDate>Wed, 20 May 2026 14:16:03 GMT</pubDate>
+      <description>by Daniel Gavriliuc. &amp;nbsp;&lt;p&gt;&lt;p&gt;So cool! Thank you, i was waiting for this &lt;img class=&quot;icon emoticon&quot; alt=&quot;smile&quot; title=&quot;smile&quot; src=&quot;https://moodle.org/theme/image.php/moodleorg/core/1797426178/s/smiley&quot; /&gt;&lt;/p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://moodle.org/mod/forum/discuss.php?d=473798&amp;parent=1899878</guid>
+    </item>
+    <item>
+      <title>How to configure the Jitsi plugin to use our jitsi server</title>
+      <link>https://moodle.org/mod/forum/discuss.php?d=468413&amp;parent=1898264</link>
+      <pubDate>Mon, 06 Apr 2026 06:57:19 GMT</pubDate>
+      <description>by Sergio Comerón. &amp;nbsp;&lt;p&gt;&lt;p&gt;Hi,&lt;/p&gt;
+&lt;p&gt;Not sure if this is exactly what's happening in your case, but this sounds like it could be related to Jicofo's &lt;code&gt;enable-auto-owner&lt;/code&gt; setting. By default it's set to &lt;code&gt;true&lt;/code&gt;, which means the first participant to join an empty room gets automatically promoted to moderator, regardless of what the JWT token says.&lt;/p&gt;
+&lt;p&gt;It might be worth checking your &lt;code&gt;/etc/jitsi/jicofo/jicofo.conf&lt;/code&gt; and setting:&lt;/p&gt;
+&lt;pre&gt;jicofo {                                                                                                                                                                         
+    conference {                                                                                                                                                                     
+      enable-auto-owner = false
+    }
+  }&lt;/pre&gt;
+&lt;p&gt;Then restart Jicofo:&lt;/p&gt;
+&lt;pre&gt;sudo systemctl restart jicofo&lt;/pre&gt;
+&lt;p&gt;I actually ran into this exact issue myself while developing the GCP auto-managed server mode for the plugin — that's how I discovered &lt;code&gt;enable-auto-owner = false&lt;/code&gt; was the key fix.&lt;/p&gt;
+&lt;p&gt;Hope it helps!&lt;/p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://moodle.org/mod/forum/discuss.php?d=468413&amp;parent=1898264</guid>
+    </item>
+    <item>
+      <title>How to configure the Jitsi plugin to use our jitsi server</title>
+      <link>https://moodle.org/mod/forum/discuss.php?d=468413&amp;parent=1898261</link>
+      <pubDate>Mon, 06 Apr 2026 01:39:53 GMT</pubDate>
+      <description>by Zubsero Luong. &amp;nbsp;&lt;p&gt;&lt;p&gt;Did you manmage to have this fixed? &lt;a href=&quot;https://moodle.org/mod/glossary/showentry.php?eid=4601&amp;amp;displayformat=dictionary&quot; title=&quot;Glossary of common terms: TIA&quot; class=&quot;glossary autolink concept glossaryid5&quot; data-entryid=&quot;4601&quot;&gt;Tia&lt;/a&gt;&lt;/p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://moodle.org/mod/forum/discuss.php?d=468413&amp;parent=1898261</guid>
+    </item>
+    <item>
+      <title>New plugin: bbbext_bnx with lobby, modernized recordings, and more for BigBlueButton in Moodle</title>
+      <link>https://moodle.org/mod/forum/discuss.php?d=473798&amp;parent=1898167</link>
+      <pubDate>Thu, 02 Apr 2026 15:12:37 GMT</pubDate>
+      <description>by Jesus Federico. &amp;nbsp;&lt;p&gt;&lt;p&gt;Hey everyone, we are back! &lt;/p&gt;
+&lt;p&gt;We've just published bbbext_bnx (BigBlueButton BN Experience) to the Moodle Plugin Directory, and wanted to share it here properly.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://moodle.org/plugins/bbbext_bnx&quot; class=&quot;_blanktarget&quot;&gt;https://moodle.org/plugins/bbbext_bnx&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you use BigBlueButton in Moodle, you've probably run into the two things that bother pretty much everyone:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The &quot;wait for moderator&quot; screen that leaves students staring at nothing, wondering if the session has even started&lt;/li&gt;
+&lt;li&gt;The recordings table that still runs on YUI and feels like it belongs in 2009&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We built the first version of bbbext_bnx to fix both of those, and to set up something bigger down the line.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What's in the first release:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pre-session lobby&lt;/strong&gt; replaces the dead-end wait screen with a proper anteroom. Students know what's happening, teachers control when people come in. It uses BBB's native lobby functionality. We're just surfacing it properly in Moodle.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Modernized recordings view&lt;/strong&gt; full HTML/&lt;a href=&quot;https://moodle.org/mod/glossary/showentry.php?eid=13&amp;amp;displayformat=dictionary&quot; title=&quot;Glossary of common terms: CSS&quot; class=&quot;glossary autolink concept glossaryid5&quot; data-entryid=&quot;13&quot;&gt;CSS&lt;/a&gt; replacement for the legacy YUI table. Sortable, searchable, paginated. Works the way you'd expect a 2025 UI to work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works technically:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;It's a standard Moodle bbbext subplugin (no core changes, no hacks). Install it, enable it, and you're done. Safe to run on production, and if you ever need to remove it, core BBB keeps working exactly as before.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What's coming:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;This release is also the foundation for a family of optional add-ons we're building on top of it  (things like multiple pre-uploaded presentations, early teacher room access, extended lock controls, session analytics, and AI integrations). You'll be able to install just the pieces you want.&lt;/p&gt;
+&lt;p&gt;We're Blindside Networks (we created BigBlueButton) so this is very much first-party work. We know where the rough edges are, and BNX is how we're fixing them on our own release cycle. While some of the features will eventually find its way into core, some of it is purpose-built for specific deployment needs, and some of it is just us testing ideas in the wild first.&lt;/p&gt;
+&lt;p&gt;Would love to hear what you think, and happy to answer questions here. If you try it out, let us know how it goes!&lt;/p&gt;
+&lt;p&gt;The Blindside Networks team&lt;/p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="true">https://moodle.org/mod/forum/discuss.php?d=473798&amp;parent=1898167</guid>
+    </item>
+  </channel>
+</rss>
