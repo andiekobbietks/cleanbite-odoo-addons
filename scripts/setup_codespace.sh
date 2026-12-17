@@ -10,17 +10,18 @@ echo "[1/5] System deps for Odoo"
 sudo apt-get update
 sudo apt-get install -y git python3-venv python3-dev build-essential libpq-dev libxml2-dev libxslt1-dev libldap2-dev libsasl2-dev libjpeg-dev libffi-dev
 
-echo "[2/5] Clone Odoo 19 (shallow) if missing"
-if [ ! -d "${WORK_DIR}/odoo/.git" ]; then
+echo "[2/5] Clone Odoo 19 (full shallow clone) if missing or incomplete"
+if [ ! -d "${WORK_DIR}/odoo/addons/hr_timesheet" ]; then
   rm -rf "${WORK_DIR}/odoo"
   git clone --depth 1 --branch 19.0 https://github.com/odoo/odoo.git "${WORK_DIR}/odoo"
 else
-  echo "Odoo repo already present"
+  echo "Odoo repo already present and complete"
 fi
 
-echo "[3/5] Clone OCA calendar (resource_booking) if missing"
-if [ ! -d "${WORK_DIR}/oca-calendar/.git" ]; then
-  git clone --depth 1 --branch 16.0 https://github.com/OCA/calendar.git "${WORK_DIR}/oca-calendar"
+echo "[3/5] Clone OCA calendar 19.0 (resource_booking) if missing"
+if [ ! -d "${WORK_DIR}/oca-calendar/resource_booking" ]; then
+  rm -rf "${WORK_DIR}/oca-calendar"
+  git clone --depth 1 --branch 19.0 https://github.com/OCA/calendar.git "${WORK_DIR}/oca-calendar"
 else
   echo "OCA calendar repo already present"
 fi

@@ -12,4 +12,5 @@ class ResConfigSettings(models.TransientModel):
     cleanbite_bbb_secret = fields.Char(
         string="BBB Shared Secret",
         config_parameter="cleanbite_bbb.secret",
+        password=True,
     )

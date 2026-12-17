@@ -14,5 +14,8 @@ class CleanbiteBbbMeetingWizard(models.TransientModel):
         self.event_id.action_cleanbite_create_bbb_meeting()
         if self.invite_by_email and self.event_id.cleanbite_client_email:
             # Demo: post a message in chatter instead of sending real email.
-            self.event_id.message_post(body=f"Demo invite prepared for {self.event_id.cleanbite_client_email}. Welcome: {self.welcome_message}")
+            try:
+                self.event_id.message_post(body=f"Demo invite prepared for {self.event_id.cleanbite_client_email}. Welcome: {self.welcome_message}")
+            except Exception:
+                pass
         return {"type": "ir.actions.act_window_close"}
