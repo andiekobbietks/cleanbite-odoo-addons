@@ -270,8 +270,29 @@ Live Odoo version (same concept, real addon route): `/cleanbite/tooltip-demo` in
 
 ![Live Odoo tooltip demo route in Codespace](docs/images/cleanbite-consultation-flow/19-odoo-tooltip-live.png)
 
+## Run the demo (Codespace)
+
+These scripts are committed in `scripts/` and are meant to run inside the Codespace (they use `.codespace/venv`, `odoo.conf`, and repo-relative paths).
+
+### `scripts/start_demo.sh` (Odoo + fake BBB)
+- What it does: starts PostgreSQL (`docker compose up -d db`, ignores if already running), starts the fake BBB API (`demo/cleanbite-bbb-demo/fake_bbb_api.py`) on port 8765 if not already running, then starts Odoo 19 on port 8069.
+- Odoo step: activates `.codespace/venv`, runs `odoo-bin -c odoo.conf -d cleanbite_demo -i cleanbite_bbb --stop-after-init` (installs/upgrades the module), then `exec`s `odoo-bin -c odoo.conf -d cleanbite_demo`.
+- Logs/ports: fake BBB log `/tmp/cleanbite_fake_bbb.log` (port 8765), Odoo on 8069. PostgreSQL expected on `127.0.0.1:5432`.
+- Use when: you want the CleanBite Odoo demo running (after a Codespace restart).
+
+### `scripts/run_replay_server.sh` (offline WACZ replay via pywb)
+- What it does: installs `pywb` if missing, copies `docs/sources/external-links/cleanbite-captured-pages.wacz` into `.codespace/pywb/collections/archive/archives/`, extracts `data.warc.gz` from the WACZ, initialises/indexes a pywb collection on first run, then starts `wayback` on port 8080 if not already responding.
+- Logs/ports: pywb log `/tmp/pywb.log` (port 8080).
+- Replay URL format: `http://127.0.0.1:8080/archive/<timestamp>/<original-url>` (example: `http://127.0.0.1:8080/archive/20261217000000/https://docs.bigbluebutton.org/administration/install/`).
+- Stop: `pkill -f "[w]ayback"` (safer than `pkill -f wayback` in an SSH command line, which can match itself).
+- Use when: you need the archived external pages replayed locally in the Codespace.
+
+Notes (measured): Codespace processes do not survive container restart. Port 8080 may need to be made visible from the VS Code Ports tab (CLI forwarding can fail with 404).
+
 ## Contents
 - `ROADMAP.md` - missing-field UX problem, public evidence, and CleanBite demo roadmap.
+- `scripts/start_demo.sh` - start PostgreSQL, fake BBB API, and Odoo demo in Codespace.
+- `scripts/run_replay_server.sh` - install/index/start pywb replay for the captured WACZ in Codespace.
 - `docs/odoo20-ai-clinical-gated-note.md` - Odoo 20 AI video transcript (cleaned) + CleanBite gated-phase interpretation.
 - `docs/openeducat-bbb-ui-workflows.md` - OpenEduCat BBB UI workflow screenshots (attributed) mapped to CleanBite use.
 - `docs/cleanbite-bbb-ui-workflows-branded.md` - Generic then CleanBite branded flow (synthetic data), with before/after mapping.
