@@ -1,4 +1,5 @@
 import hashlib
+import os
 import urllib.parse
 import urllib.request
 import time
@@ -32,6 +33,18 @@ class CalendarEvent(models.Model):
         base = self.env["ir.config_parameter"].sudo().get_param("cleanbite_bbb.url", "http://127.0.0.1:8765/bigbluebutton/")
         return base.rstrip("/") + "/"
 
+    def _cleanbite_bbb_public_base(self):
+        # Codespaces exposes forwarded ports through a public HTTPS hostname.
+        # Keep API calls on localhost, but give browser users reachable join links.
+        configured = self.env["ir.config_parameter"].sudo().get_param("cleanbite_bbb.public_url")
+        if configured:
+            return configured.rstrip("/") + "/"
+        codespace = os.environ.get("CODESPACE_NAME")
+        forwarding_domain = os.environ.get("GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN")
+        if codespace and forwarding_domain:
+            return f"https://{codespace}-8765.{forwarding_domain}/bigbluebutton/"
+        return self._cleanbite_bbb_base()
+
     def _cleanbite_checksum(self, action, params):
         # Demo checksum (fake). Real BBB uses shared secret + query string.
         secret = self.env["ir.config_parameter"].sudo().get_param("cleanbite_bbb.secret", "demo-secret")
@@ -50,6 +63,7 @@ class CalendarEvent(models.Model):
             checksum = rec._cleanbite_checksum("create", params)
             params["checksum"] = checksum
             base = rec._cleanbite_bbb_base()
+            public_base = rec._cleanbite_bbb_public_base()
             url = base + "api/create?" + urllib.parse.urlencode(params)
             # Call fake/real BBB endpoint. If unreachable, still create local links for demo.
             try:
@@ -69,8 +83,8 @@ class CalendarEvent(models.Model):
             att_params["checksum"] = rec._cleanbite_checksum("join", att_params)
             rec.write({
                 "cleanbite_bbb_meeting_id": meeting_id,
-                "cleanbite_bbb_moderator_link": base + "api/join?" + urllib.parse.urlencode(mod_params),
-                "cleanbite_bbb_attendee_link": base + "api/join?" + urllib.parse.urlencode(att_params),
+                "cleanbite_bbb_moderator_link": public_base + "api/join?" + urllib.parse.urlencode(mod_params),
+                "cleanbite_bbb_attendee_link": public_base + "api/join?" + urllib.parse.urlencode(att_params),
                 "cleanbite_meeting_status": "ready",
             })
         return True
