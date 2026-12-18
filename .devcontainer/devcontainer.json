@@ -7,7 +7,10 @@
       "version": "latest"
     }
   },
-  "forwardPorts": [8069],
+  "forwardPorts": [
+    8069,
+    8765
+  ],
   "postCreateCommand": "bash scripts/setup_codespace.sh",
   "customizations": {
     "vscode": {
