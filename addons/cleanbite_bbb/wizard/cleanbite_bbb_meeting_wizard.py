@@ -6,7 +6,11 @@ class CleanbiteBbbMeetingWizard(models.TransientModel):
     _description = "Create CleanBite BBB meeting (demo)"
 
     event_id = fields.Many2one("calendar.event", required=True)
-    invite_by_email = fields.Boolean(default=True)
+    invite_by_email = fields.Boolean(
+        string="Prepare invitation note in Chatter",
+        help="This demo posts an invitation note to the Odoo record. It does not send an email.",
+        default=True,
+    )
     welcome_message = fields.Char(default="Welcome to your CleanBite consultation. Your dietitian will admit you shortly.")
 
     def action_create_meeting(self):
