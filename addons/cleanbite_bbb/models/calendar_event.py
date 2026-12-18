@@ -1,6 +1,7 @@
 import hashlib
 import urllib.parse
 import urllib.request
+import time
 import xml.etree.ElementTree as ET
 
 from odoo import api, fields, models
@@ -39,7 +40,7 @@ class CalendarEvent(models.Model):
 
     def action_cleanbite_create_bbb_meeting(self):
         for rec in self:
-            meeting_id = rec.cleanbite_bbb_meeting_id or f"cleanbite-{rec.id or 'new'}-{int(fields.Datetime.now().timestamp())}"
+            meeting_id = rec.cleanbite_bbb_meeting_id or f"cleanbite-{rec.id or 'new'}-{int(time.time())}"
             params = {
                 "name": rec.name or "CleanBite consultation",
                 "meetingID": meeting_id,
