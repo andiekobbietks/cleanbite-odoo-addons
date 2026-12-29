@@ -9,7 +9,10 @@ Private working repo for CleanBite greenfield Odoo addons and planning notes.
 
 ## Current status
 - Repo created: 2026-12-16.
-- No addon code yet. Planning/docs started.
+- `addons/cleanbite_bbb/` exists (demo Odoo 19 addon: BBB settings, create meeting, join links, follow-up).
+- Codespace demo scripts exist (`scripts/start_demo.sh`, fake BBB demo).
+- Demo handover docs exist: SOP, bug template, issue list, project board, open questions, synthetic schema/generator.
+- Synthetic data only. No real patient data. No clinical go-live.
 
 ## How the repos work together (orchestration)
 This repo is the main place for CleanBite-specific work. The other forks are reference/source repos.
@@ -269,6 +272,27 @@ Working overlay added to this repo's mock: `docs/cleanbite-bbb-ui-mock/index.htm
 Live Odoo version (same concept, real addon route): `/cleanbite/tooltip-demo` in `cleanbite_bbb` uses Odoo 19 design tokens read from this Codespace instance (`$o-community-color` / `$o-brand-primary` `#71639e`, `$o-border-radius` `4px`, source: `.codespace/odoo/addons/web/static/src/scss/primary_variables.scss`). Verified in the running Codespace by Playwright hover capture (tooltip visible, text "Create a BigBlueButton room for this appointment"). Port set back to private after capture.
 
 ![Live Odoo tooltip demo route in Codespace](docs/images/cleanbite-consultation-flow/19-odoo-tooltip-live.png)
+
+## Demo handover (Cohort 1)
+
+Use these files for the Niyo/CleanBite 4-week sprint (synthetic data only):
+
+- `docs/demo/SOP-CleanBite-BBB-Cohort.md` - step-by-step SOP for learners (setup, fake data, BBB flow, evidence, review, handover).
+- `docs/demo/BUG-REPORT-TEMPLATE.md` - copy/paste bug report format.
+- `docs/demo/COHORT-ISSUES.md` - starter issues to load into GitHub.
+- `docs/demo/PROJECT-BOARD.md` - GitHub Project board columns/fields and Definition of Done.
+- `docs/demo/OPEN-QUESTIONS.md` - decisions still needed before PRD/build.
+- `docs/demo/SYNTHETIC-DATA-SCHEMA-v0.1.json` - schema for fake-data generator (from `cleanbite_bbb` fields).
+- `scripts/generate_synthetic_cleanbite_data.py` - CLI to generate fake CSV rows.
+- `demo/synthetic_clients.csv` - sample fake data (20 rows).
+
+Generate more fake data:
+
+```powershell
+python scripts/generate_synthetic_cleanbite_data.py --rows 200 --out demo/synthetic_clients.csv
+```
+
+Production SOPs are separate: `docs/prod/README.md`.
 
 ## Run the demo (Codespace)
 
