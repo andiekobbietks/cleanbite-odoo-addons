@@ -10,7 +10,8 @@ These SOPs are for the future production BBB addon (separate from demo evidence)
 4. **PROD-SOP-04 Access & RBAC** - MFA, least privilege, revoke access.
 5. **PROD-SOP-05 Monitoring & incidents** - logs, alerts, outage/breach response.
 6. **PROD-SOP-06 Data retention & deletion** - no real data in demo; gated rules for production.
-7. **PROD-SOP-07 Release & change control** - version tag, release note, tested artifact only.
+7. **PROD-SOP-07 Release & change control** - version tag, release note, tested artifact only.  
+   - Runbook: `docs/prod/PROD-SOP-07-release-deploy-runbook.md`
 
 ## Rule
 Do not copy demo evidence or synthetic demo data into the production repo as real data.
