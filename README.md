@@ -306,10 +306,11 @@ Notes (measured): Codespace processes do not survive container restart. Port 808
 - `docs/sources/external-links/` - Offline copies of external source pages linked from the docs, with manifest and index. CSS, JS and media are localised under `assets/` by `scripts/archive_offline.py` so static pages render offline. Demo secret redacted where present.
 - `scripts/` - Reproducible helper scripts (capture, archive, replay, probes). Demo secret is read from the `BBB_DEMO_SECRET` environment variable only, never stored in the repo.
 - `docs/openeducat-community-ui-reference/` - extracted OpenEduCat Community (LGPL) UI assets for reference (not BBB Enterprise module).
-- `docs/SOP-CleanBite-BBB-Cohort.md` - simple cohort SOP (synthetic data only).
-- `docs/BUG-REPORT-TEMPLATE.md` - bug report template for cohort issues.
-- `docs/COHORT-ISSUES.md` - starter issue list for cohort handover.
-- `docs/PROJECT-BOARD.md` - GitHub Project board columns/fields.
-- `docs/SYNTHETIC-DATA-SCHEMA-v0.1.json` - synthetic data schema v0.1 (from addon code).
-- `docs/OPEN-QUESTIONS.md` - open questions before PRD/build.
+- `docs/demo/SOP-CleanBite-BBB-Cohort.md` - simple cohort SOP (synthetic data only).
+- `docs/demo/BUG-REPORT-TEMPLATE.md` - bug report template for cohort issues.
+- `docs/demo/COHORT-ISSUES.md` - starter issue list for cohort handover.
+- `docs/demo/PROJECT-BOARD.md` - GitHub Project board columns/fields.
+- `docs/demo/SYNTHETIC-DATA-SCHEMA-v0.1.json` - synthetic data schema v0.1 (from addon code).
+- `docs/demo/OPEN-QUESTIONS.md` - open questions before PRD/build.
+- `docs/prod/README.md` - production SOP placeholders (separate from demo).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
