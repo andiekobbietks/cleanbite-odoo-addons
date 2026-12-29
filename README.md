@@ -1,6 +1,8 @@
 # CleanBite Odoo Addons
 
-Private working repo for CleanBite greenfield Odoo addons and planning notes.
+Working repo for CleanBite greenfield Odoo addons, demo docs, and sprint planning notes.
+
+Public repo note: contains synthetic/demo material only. No real patient data, secrets, or private commercial terms.
 
 ## Purpose
 - Build a CleanBite prototype workflow on Odoo (waitlist -> CRM -> booking -> meeting -> follow-up).
