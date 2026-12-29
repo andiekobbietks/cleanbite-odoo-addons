@@ -337,4 +337,5 @@ Notes (measured): Codespace processes do not survive container restart. Port 808
 - `docs/demo/SYNTHETIC-DATA-SCHEMA-v0.1.json` - synthetic data schema v0.1 (from addon code).
 - `docs/demo/OPEN-QUESTIONS.md` - open questions before PRD/build.
 - `docs/prod/README.md` - production SOP placeholders (separate from demo).
+- `docs/reference/opencode-desktop-update-flow.md` - OpenCode desktop update flow reference (code map + update button locations).
 - `.github/workflows/docs-check.yml` - CI check for required docs and screenshot files.
