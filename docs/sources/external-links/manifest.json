@@ -1,5 +1,5 @@
 {
-  "fetched_utc": "2026-12-17T08:34:10.911016+00:00",
+  "fetched_utc": "2026-12-29T14:16:16.107269+00:00",
   "sources": [
     {
       "url": "https://bigbluebutton.org/free-bigbluebutton-service-for-moodle/",
@@ -197,12 +197,88 @@
       "sha256": "e5f06c59a421b65862370f35595be83acec4a5de66d45a542eed4b36c3a6926e",
       "note": "Video page; saved oEmbed metadata JSON instead of the video page.",
       "http": 200
+    },
+    {
+      "url": "https://docs.bigbluebutton.org/development/api/",
+      "status": "ARCHIVED",
+      "file": "22-docs-bigbluebutton-org-development-api-8bbc4418.html",
+      "bytes": 422188,
+      "sha256": "5fe7ddd54a6290b0d149c210ccebb274c5873f030434ca273c797bfde3f17460",
+      "note": "",
+      "http": 200,
+      "title": "API Reference | BigBlueButton",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://docs.bigbluebutton.org/administration/customize/",
+      "status": "ARCHIVED",
+      "file": "23-docs-bigbluebutton-org-administration-customize-4feb63f7.html",
+      "bytes": 458821,
+      "sha256": "eec9a9f7446c2126e2deab5b1fcecfcbbb37ffad68111a6d22ee03705c7472b1",
+      "note": "",
+      "http": 200,
+      "title": "Server Customization | BigBlueButton",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-synthetic-data-html",
+      "status": "ARCHIVED",
+      "file": "24-www-gov-uk-government-publications-ai-insights-ai-insights-synthetic-d-641c3b8d.html",
+      "bytes": 79944,
+      "sha256": "cc7ec94961514f2d7d61bd0e6ef931ad040c3f59ddc04be8695f38c69fd2db14",
+      "note": "",
+      "http": 200,
+      "title": "AI Insights: Synthetic Data (HTML) - GOV.UK",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/ai-insights",
+      "status": "ARCHIVED",
+      "file": "25-www-gov-uk-government-publications-ai-insights-4072845f.html",
+      "bytes": 136604,
+      "sha256": "bfdf37b88a492cd68dd67135b11e26b5883884a371506519437b988a2130c7a1",
+      "note": "",
+      "http": 200,
+      "title": "AI Insights - GOV.UK",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://gtr.ukri.org/projects?ref=10196229",
+      "status": "ARCHIVED",
+      "file": "26-gtr-ukri-org-projects-ref-10196229-dfb86ff5.html",
+      "bytes": 2035,
+      "sha256": "c3f011609d5b3ba93122c590227ea215a1c973e48f02089c67f82a963681a706",
+      "note": "SPA shell archived (HTTP 202/JS-rendered). Rendered details verified via browser: Niyo's She Builds AI Accelerator, ref 10196229, \u00a3299,999, Innovate UK, Active, Collaborative R&D, 1 Aug 2026-31 Jan 2028, Lead NIYO LABS LTD, PM Oyinkansola Adebayo. See rendered capture note if added.",
+      "http": 202,
+      "title": "GtR (SPA shell)",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://niyo.co/group/niyo-bootcamps",
+      "status": "ARCHIVED",
+      "file": "27-niyo-co-group-niyo-bootcamps-934fccf4.html",
+      "bytes": 967706,
+      "sha256": "a6ed762992ea8ae3a7c6f6f8ab307f360fc933b73f798355c2cfa08913fd475f",
+      "note": "",
+      "http": 200,
+      "title": "Niyo \u00b7 Step into AI with She Builds",
+      "offline_rewritten": true
+    },
+    {
+      "url": "https://gtr.ukri.org/find-research-and-innovation/project/b2f8e214-8cd5-40a9-8867-3c4b06314b86",
+      "status": "ARCHIVED",
+      "file": "26b-gtr-ukri-org-projects-ref-10196229-rendered-dfb86ff5.txt",
+      "bytes": 1641,
+      "sha256": "d0935931ea41ca57291bb749f235f300b0554c7e1ee9a5eadb743ba0e2dae52a",
+      "note": "Rendered text capture from browser snapshot (SPA). Companion to 26 HTML shell.",
+      "http": 200,
+      "title": "Niyo's She Builds AI Accelerator - Project - GTR - UKRI (rendered capture)"
     }
   ],
   "offline_assets": {
-    "downloaded": 192,
-    "bytes": 13112316,
-    "rewritten_refs": 689,
+    "downloaded": 154,
+    "bytes": 20612872,
+    "rewritten_refs": 333,
     "failures": [
       {
         "url": "https://github.githubassets.com",
@@ -234,14 +310,6 @@
       },
       {
         "url": "https://moodle.org/mod/forum/discuss.php?d=352068",
-        "error": "HTTPError"
-      },
-      {
-        "url": "https://moodle.org/theme/yui_image.php?file=3.18.1/sprite_icons.png",
-        "error": "HTTPError"
-      },
-      {
-        "url": "https://moodle.org/mod/wiki/pix/attachment.png",
         "error": "HTTPError"
       },
       {
@@ -295,6 +363,26 @@
       {
         "url": "https://us.i.posthog.com",
         "error": "HTTPError"
+      },
+      {
+        "url": "https://www.gov.uk/search/opensearch.xml",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://fonts.googleapis.com",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://fonts.gstatic.com",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://niyo.co/shots/cyber-explorers.mp4",
+        "error": "too_large_13516591"
+      },
+      {
+        "url": "https://niyo.co/shots/team-bolaji.webp",
+        "error": "URLError"
       }
     ]
   }

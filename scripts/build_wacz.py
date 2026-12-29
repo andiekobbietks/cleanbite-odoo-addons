@@ -31,6 +31,12 @@ MAX_TOTAL = 40 * 1024 * 1024
 PAGES = [
     ("https://docs.bigbluebutton.org/administration/install/", CAP / "bbb4-install-dom.html"),
     ("https://moodle.org/mod/forum/discuss.php?d=352068", CAP / "moodle-forum-dom.html"),
+    ("https://docs.bigbluebutton.org/development/api/", ARCH / "22-docs-bigbluebutton-org-development-api-8bbc4418.html"),
+    ("https://docs.bigbluebutton.org/administration/customize/", ARCH / "23-docs-bigbluebutton-org-administration-customize-4feb63f7.html"),
+    ("https://www.gov.uk/government/publications/ai-insights/ai-insights-synthetic-data-html", ARCH / "24-www-gov-uk-government-publications-ai-insights-ai-insights-synthetic-d-641c3b8d.html"),
+    ("https://www.gov.uk/government/publications/ai-insights", ARCH / "25-www-gov-uk-government-publications-ai-insights-4072845f.html"),
+    ("https://gtr.ukri.org/projects?ref=10196229", ARCH / "26-gtr-ukri-org-projects-ref-10196229-dfb86ff5.html"),
+    ("https://niyo.co/group/niyo-bootcamps", ARCH / "27-niyo-co-group-niyo-bootcamps-934fccf4.html"),
 ]
 
 ASSET_ATTRS = ("src", "href", "poster", "data-src")
@@ -201,7 +207,7 @@ def main():
     ) + "\n"
     datapackage = json.dumps({
         "name": "cleanbite-captured-pages",
-        "title": "CleanBite captured source pages (BBB install docs, Moodle forum thread)",
+        "title": "CleanBite captured source pages (BBB docs, Moodle forum, GOV.UK AI Insights, Niyo/UKRI)",
         "resources": [{"name": "data", "path": "data.warc.gz", "mediatype": "application/warc"}],
     }, indent=2) + "\n"
     index_yaml = "\n".join(cdx_lines) + "\n"

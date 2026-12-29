@@ -1,0 +1,22 @@
+Source (rendered): https://gtr.ukri.org/projects?ref=10196229
+Captured via OpenCode browser snapshot: 2026-12-29 (rendered SPA; HTML shell archived separately)
+
+Project: Niyo's She Builds AI Accelerator
+Funded value: £299,999
+Funded period: 1 August 2026 to 31 January 2028
+Funder: Innovate UK
+Project status: Active
+Project category: Collaborative R&D
+Project reference: 10196229
+Lead participant: NIYO LABS LTD.
+Project manager: Oyinkansola Adebayo
+
+Abstract (as rendered):
+The She Builds accelerator is an inclusive AI skills and innovation programme designed to connect highly educated women in the West Midlands with opportunities in the region's growing AI and digital economy.
+The programme will design and deliver new AI-focused Level 7 equivalent training modules that combine technical learning with applied professional practice.
+A core feature of the project is a collaborative industry accelerator model where participants work in multidisciplinary teams to solve real challenges faced by businesses.
+The programme will also introduce new partnership mechanisms between educators and employers to strengthen connections between talent development and industry innovation.
+Participants will gain practical workplace experience through internships, consultancy projects and industry placements, ensuring they apply their learning in real-world environments.
+By combining AI curriculum development, employer collaboration and hands-on innovation projects, the She Builds accelerator will create a practical pathway for women to enter and progress in AI-enabled careers.
+
+Last updated (page): 2 December 2026

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGp2to0IB743fdlcyDlsVR0AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMJT7SsD3dLdS7usv7AgEQgDvKP++qTaguKzBImXCV5jggKITFDm4I2G4v0YVO/9BBjKIV7xOya3rZAXCPMQ1x8La50G1boxDrZki7eQ==",
+          "iv":"A6xK8ACv/wAAAg4Y",
+          "context":"h4CMkcwEj9nG4dfsz54gpAeK5FaYjUbPX98H61C2xOQ1A+Keot1cTwXp66OYfDapgIy56/v2ncDT0gbMZMR5ormx65UiLjokOLhdcS9zb7VvQ2E45mKcnC0HhHdmA0A2BcFo/KAaPPfMowl6wo0mFYfA9g2dfDHYDvioQzUMgk2VvPdCEeqvbUGG8m2VNqvUDnK+w+LtX+ewjg9dwNoJB2krgKAZl7dVQAldcYpIIwmwlDMExFQr4aMwxYtDJZSCstWpCaU35s9ftHMh9KOIXiKYgYCVmnl83aEF5UIyDRI4qLxvQ0L9oKMU6gPVF65KTEjakj/sgif2iFJNXdEar2Eb98WNc2MMjfVHEldMdrHTj0gu5bZilpSnEz9tESZAnpmv7Qh7L58s2l3QlmatlsP3STQ+m11zAKA="
+};
+    </script>
+    <script src="assets/69e2ed8aef-challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>
