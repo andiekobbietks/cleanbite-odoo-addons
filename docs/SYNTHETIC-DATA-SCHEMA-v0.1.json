@@ -1,0 +1,72 @@
+{
+  "schema_name": "cleanbite_bbb_synthetic_data",
+  "version": "0.1",
+  "status": "draft",
+  "source": "Extracted from addons/cleanbite_bbb code (models/views/wizard). Not a full Odoo/BBB API schema.",
+  "rules": {
+    "synthetic_only": true,
+    "allow_real_personal_data": false,
+    "email_domain": "example.test",
+    "phone_pattern": "+44 7700 90####",
+    "notes": "No real names, contact details, health histories, or live submissions."
+  },
+  "entities": {
+    "bbb_settings": {
+      "source": "res.config.settings / ir.config_parameter",
+      "fields": {
+        "cleanbite_bbb_url": {"type": "string", "required": true, "example": "https://meet.cleanbite.example.test/bigbluebutton/", "synthetic": "example URL only"},
+        "cleanbite_bbb_secret": {"type": "string", "required": true, "secret": true, "example": "demo-secret", "synthetic": "never real secret"}
+      }
+    },
+    "consultation_appointment": {
+      "source": "calendar.event (extended)",
+      "fields": {
+        "external_id": {"type": "string", "required": true, "example": "CB-DEMO-0001"},
+        "name": {"type": "string", "required": true, "example": "Initial dietitian consultation (synthetic)"},
+        "cleanbite_client_name": {"type": "string", "required": true, "example": "Jordan Mensah"},
+        "cleanbite_client_email": {"type": "string", "required": true, "format": "email", "example": "jordan.mensah.1@example.test"},
+        "cleanbite_client_phone": {"type": "string", "required": true, "example": "+44 7700 900001"},
+        "cleanbite_health_goal": {"type": "string", "required": true, "example": "Type 2 diabetes support"},
+        "start": {"type": "datetime", "required": true, "example": "2027-03-01 10:00"},
+        "stop": {"type": "datetime", "required": true, "example": "2027-03-01 10:45"},
+        "dietitian_name": {"type": "string", "required": false, "example": "Amina Okafor"},
+        "cleanbite_meeting_status": {"type": "enum", "required": true, "values": ["none", "ready", "done"], "default": "none"},
+        "cleanbite_bbb_meeting_id": {"type": "string", "required": false, "example": "cleanbite-demo-0001"},
+        "cleanbite_bbb_moderator_link": {"type": "url", "required": false, "synthetic": "fake/demo link only"},
+        "cleanbite_bbb_attendee_link": {"type": "url", "required": false, "synthetic": "fake/demo link only"},
+        "cleanbite_followup_note": {"type": "text", "required": false, "example": "Discussed simple meal plan. Synthetic note."}
+      }
+    },
+    "meeting_wizard": {
+      "source": "cleanbite.bbb.meeting.wizard",
+      "fields": {
+        "event_id": {"type": "ref", "required": true},
+        "invite_by_email": {"type": "boolean", "default": true},
+        "welcome_message": {"type": "string", "default": "Welcome to your CleanBite consultation. Your dietitian will admit you shortly."}
+      }
+    }
+  },
+  "cli_interface": {
+    "command": "python scripts/generate_synthetic_cleanbite_data.py",
+    "args": {
+      "--rows": "number of rows (default 20)",
+      "--out": "output CSV path",
+      "--seed": "random seed for repeatable output",
+      "--schema": "schema version/path (future)"
+    }
+  },
+  "mcp_tool_shape_future": {
+    "name": "generate_cleanbite_synthetic_data",
+    "input": {
+      "rows": "integer",
+      "seed": "integer",
+      "out": "string path",
+      "schema_version": "0.1"
+    },
+    "output": {
+      "path": "absolute file path",
+      "rows_written": "integer",
+      "schema_version": "string"
+    }
+  }
+}
